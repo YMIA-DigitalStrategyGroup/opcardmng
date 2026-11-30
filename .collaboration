@@ -428,7 +428,17 @@
   },
   {
     "ModuleName": "PageReport/P番伝票(仕組)_修正版",
-    "ModuleType": 17
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-11-30T09:17:49.5515495+09:00",
+    "ModuleType": 17,
+    "ToRemoveFiles": [
+      "Reports\\材料売上伝票\\P番伝票(仕組)_修正版.json",
+      "Reports\\材料売上伝票\\P番伝票(仕組)_修正版.rdlx"
+    ]
   },
   {
     "ModuleName": "PCPage/材料売上伝票一覧_新",
