@@ -130,17 +130,7 @@
   },
   {
     "ModuleName": "PCPage/FGC_ログイン",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-11-30T09:11:10.0805398+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\ビルトイン ページ\\FGC_ログイン.json",
-      "Pages\\ビルトイン ページ\\FGC_ログイン.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "PCPage/FGC_接続タイムアウト",
@@ -274,17 +264,7 @@
   },
   {
     "ModuleName": "PCPage/ログインバーコード印刷",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-11-30T09:30:09.368689+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\ログインバーコード印刷.json",
-      "Pages\\ログインバーコード印刷.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "MasterPCPage/FGC_ユーザーマスターページ",
@@ -496,12 +476,6 @@
   },
   {
     "ModuleName": "Image/Remacs_Logo.png",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-11-30T09:11:00.5500419+09:00",
     "ModuleType": 38
   },
   {

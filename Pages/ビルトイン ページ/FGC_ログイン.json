@@ -49,7 +49,7 @@
     "Count": 56
   },
   "Values": {
-    "5,21": "OPカード発注管理",
+    "2,20": "OPカード発注管理",
     "13,21": "ユーザー名",
     "17,21": "パスワード",
     "23,21": "ログイン",
@@ -60,6 +60,12 @@
     "30,29": 123456
   },
   "AttachInfos": {
+    "7,19": {
+      "CellType": {
+        "$type": "Forguncy.ImageCellType, ServerDesignerCommon",
+        "ImagePath": "Remacs_Logo.png"
+      }
+    },
     "14,21": {
       "CellType": {
         "$type": "Forguncy.TextCellType, ServerDesignerCommon",
@@ -139,45 +145,50 @@
         "Formatter": 0
       },
       {
+        "FontFamily": 1,
         "FontSize": 26.666666666666664,
-        "FontWeight": 1,
-        "Foreground": 2,
-        "HorizontalAlignment": 3
+        "FontWeight": 2,
+        "Foreground": 3,
+        "HorizontalAlignment": 4
       },
       {
-        "Foreground": 4,
+        "FontFamily": 1
+      },
+      {
+        "Foreground": 5,
         "Formatter": 0
       },
       {
-        "Formatter": 5
+        "Formatter": 6
       },
       {
-        "Foreground": 4,
-        "HorizontalAlignment": 6
+        "Foreground": 5,
+        "HorizontalAlignment": 7
       },
       {
-        "Foreground": 7,
-        "HorizontalAlignment": 3,
+        "Foreground": 8,
+        "HorizontalAlignment": 4,
         "Underline": true
       },
       {
         "FontSize": 13.333333015441895,
-        "Foreground": 4,
-        "HorizontalAlignment": 8
+        "Foreground": 5,
+        "HorizontalAlignment": 9
       },
       {
         "FontSize": 13.333333015441895,
-        "Foreground": 4
+        "Foreground": 5
       },
       {
         "FontSize": 13.333333015441895,
-        "Foreground": 4,
-        "HorizontalAlignment": 6
+        "Foreground": 5,
+        "HorizontalAlignment": 7
       }
     ],
     "Types": {
       "Strs": [
         "[AUTO]General",
+        "Body",
         "Bold",
         "Background 1 0",
         "Center",
@@ -185,26 +196,26 @@
         "@",
         "Left",
         "Accent 1 0",
-        "Right",
-        "Body"
+        "Right"
       ]
     },
     "CellStyles": {
       "0,0": 0,
-      "5,21": 1,
-      "13,21": 2,
-      "14,21": 3,
-      "17,21": 2,
-      "18,21": 3,
-      "21,21": 4,
-      "26,21": 5,
-      "28,19": 6,
-      "28,29": 7,
-      "30,21": 6,
-      "30,29": 8
+      "2,20": 1,
+      "7,19": 2,
+      "13,21": 3,
+      "14,21": 4,
+      "17,21": 3,
+      "18,21": 4,
+      "21,21": 5,
+      "26,21": 6,
+      "28,19": 7,
+      "28,29": 8,
+      "30,21": 7,
+      "30,29": 9
     },
     "SheetStyle": {
-      "FontFamily": 9
+      "FontFamily": 1
     }
   },
   "Spans": [
@@ -217,7 +228,8 @@
     "30,21,2,7",
     "26,21,1,14",
     "21,21,1,14",
-    "5,21,4,14"
+    "7,19,3,18",
+    "2,20,4,16"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -257,4 +269,4 @@
       "Size": "360,385"
     }
   ]
-}//YDJBBDhHU1IN1Y9QK6C94VM7d4Fx3sylc6wLQ7WR9gkThmnS/JEuLM4Ed16NXd32MumiUujy/yOJSt1Eu5KlcCIWvAZuqSJ8QYbulUM7zqpFmDT8Pub1DWrJC4x6zlrV1RvYA4rZhk0NTp5DvTN+xrQadCrO0lTOEZIJijpvQbaNFla5NrAEC0kdNtp+QYmKy/mqeCm/wz9ROF9D9pQAjSgorD16+pH5AEXGG7ma0lBJ0juHFgqMbUqZ5gX9peoSiXBZvQ1nyEVA3dBvkf9pdGt4pXTWf4sqcVxZmDyyz3espmUeRfefzvkAEybooR7VSeRdIzbH//4c37J1KaYj4ZbNdetXbqxEZ73ppw25cMjQfSHO9tl9cFuEBShmDQR7qtzYxdlPUcqiz/m6n7T01j0iVGMCpsw/K0/AfT3txLqiPRcl7t799R1ERM5OlQ/04MxRrYIWvldWnSLfOgk6oNS45LWfLeu/5fThQfKkKFWDHAMvuUivLlCU/ksAfFsfEF1cQFE3Wyt0+QVvBRDUCqVxLF3QJ1vqxgvPA1e2QPC+ktXU+bDOlT3xIgPw+roqGGLFI5Ba3IlWx8uowKGSM93SIAK5oXckxeCQ4Y7huKrtu8KtzV1SMwrQEIrX3a4PcSChy0nD77nt1lKGdnGBwSVACe5EdTs8m3FuoAqyncwBv3Se3uiXBtXUA2I3Dy7MZ26O3nIzIJyIjoTvmvDLTOh4lbBmttoJlHE3JV1aMCiyAHn5yvj+6uHbfyyET6oNwBFY8cnHtgEoTn1u60zNVOdaZ2Tuv3NWG2fC9IfpOPgozxO6s5tatzHz3eQ0rpR6leC9KHupxsv+Yr1Nbcd0ty86P4Li+Cp2N5K/aHewOx9HBHuWWtjIivoN54si94vhXj+zzT6m9YfpKmg47izyMg==|920
+}//Ap136IIvzY+I7hyXC65hQhxJNCirL+FwrGyTo7hlDZGmbv2yPu0IY7I6W1va7+uPt898yxhNTDSJjtg4SYrLhiT4vdYV1ISqOFWnHbkG09W6QdmXmb786q8wuuwz1Q7l1zhKK2T/bS6L/Nzf/ibN6ywSjeLMGA3K/o7jg+KiJ2GyB+R68RYaPfBTXWtW1d3HJjJBdKfFiVyZ3XuV+lgiKFmflVq069JPJtDpVXftGrTUilbqYEfJ9D+orN+Y6+00/1TK5/uVP4h5NiwpO7LjZpjaUG9GEDS7f/gfJPgEOnUyc9YWQjNlY2Hi9giFetC6k8NzueSCm/iMOufqchPlW1uO0+Zw59DvXiBJ+9vzpsjSMe7JzspDTJHVpseqhAptT+P5mDwul1B/1MRTZquvQ9hctwWrmlCegHYaRFGnXR5O9FuyTcLr6TJbskrXhYtzVOGyZtU6wJcgP0B0pgOisXCKi2Aq93OQVDnsF30O7v8UnfR4NHBH+aD43XICtB0ndnc86gj8lEX+WP0oVHu153NrBigd+ru99nyifHon1LAvd4CMGuOZ33J7yQ+hX90QAus3dY+/DD5vOOwENuuMdDFBefUfNJpoWZ4kJfNzh0i/VCFTkMwn+Aowvy+2FeWts76o61KnEOqutI2nBzcqDkojy1XHIgjbfV3XjIxZ16ab3llQ+sOLIk0VxC8aF85Z+pPo2V21l+MEE5jghY9F/DIzKECLhEYUHLCq2o98BHoSByJY88YiIph4YiLX2hbI/3dcEPKZw5tS/StP8hd658w1Os+bybn4yQ6VAYCUahAJKYlMSstU30ek340mOf25Yj91zC0IdIgowBMIfU9FO36jxtkKlPnSlUEk+5AEQGMGcWPxaHoojn7nbmnP3ZwDXyPV7axi6rjzff4YXGrTJw==|920
