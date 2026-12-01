@@ -552,5 +552,15 @@
   {
     "ModuleName": "Table/ymia_t_ttatekaem",
     "ModuleType": 7
+  },
+  {
+    "ModuleName": "Table/t_shukka_yotei",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T14:18:57.7157881+09:00",
+    "ModuleType": 7
   }
 ]
