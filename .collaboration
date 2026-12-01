@@ -430,7 +430,17 @@
   },
   {
     "ModuleName": "PageReport/P番伝票(単品)",
-    "ModuleType": 17
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T13:51:29.0844449+09:00",
+    "ModuleType": 17,
+    "ToRemoveFiles": [
+      "Reports\\材料売上伝票\\P番伝票(単品).json",
+      "Reports\\材料売上伝票\\P番伝票(単品).rdlx"
+    ]
   },
   {
     "ModuleName": "Reports/材料売上伝票",
