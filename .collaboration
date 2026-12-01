@@ -9,7 +9,16 @@
   },
   {
     "ModuleName": "Table/ymia_t_opcard_hachu",
-    "ModuleType": 7
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T14:15:47.4499386+09:00",
+    "ModuleType": 7,
+    "ToRemoveFiles": [
+      "Tables\\SQLServer\\ymia_t_opcard_hachu.json"
+    ]
   },
   {
     "ModuleName": "Table/ymia_t_opcard_chuzan",
@@ -78,11 +87,29 @@
   },
   {
     "ModuleName": "TableView/ymia_v_mhinban_lastest",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T14:15:47.4499699+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\Remacs\\ymia_v_mhinban_lastest.json"
+    ]
   },
   {
     "ModuleName": "TableView/ymia_v_hinban_leadtime",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T14:15:47.4499801+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\Remacs\\ymia_v_hinban_leadtime.json"
+    ]
   },
   {
     "ModuleName": "Pages/ビルトイン ページ",
@@ -398,7 +425,16 @@
   },
   {
     "ModuleName": "TableView/ymia_v_thatchum",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T14:15:47.4499916+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\Remacs\\ymia_v_thatchum.json"
+    ]
   },
   {
     "ModuleName": "PCPage/P番部品構成情報",
@@ -410,7 +446,16 @@
   },
   {
     "ModuleName": "TableView/ymia_v_tjuchum",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T14:15:47.4497704+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\材料売上伝票\\ymia_v_tjuchum.json"
+    ]
   },
   {
     "ModuleName": "Tables/材料売上伝票",
