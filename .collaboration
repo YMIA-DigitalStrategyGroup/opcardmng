@@ -475,12 +475,12 @@
   },
   {
     "ModuleName": "PageReport/P番伝票(単品)",
-    "State": 1,
+    "State": 4,
     "LockedBy": {
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-01T13:51:29.0844449+09:00",
+    "LockDateTime": "2026-12-01T17:29:34.6659625+09:00",
     "ModuleType": 17,
     "ToRemoveFiles": [
       "Reports\\材料売上伝票\\P番伝票(単品).json",
