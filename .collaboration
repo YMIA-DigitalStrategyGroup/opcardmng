@@ -562,5 +562,15 @@
     },
     "LockDateTime": "2026-12-01T14:18:57.7157881+09:00",
     "ModuleType": 7
+  },
+  {
+    "ModuleName": "ServerCommand/申請No採番",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-01T16:10:57.3740075+09:00",
+    "ModuleType": 15
   }
 ]
