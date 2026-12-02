@@ -296,7 +296,17 @@
   },
   {
     "ModuleName": "PCPage/発注書画面_複数",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-02T10:26:57.823533+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\発注書発行\\発注書画面_複数.json",
+      "Pages\\発注書発行\\発注書画面_複数.rd"
+    ]
   },
   {
     "ModuleName": "PCPage/ログインバーコード印刷",
