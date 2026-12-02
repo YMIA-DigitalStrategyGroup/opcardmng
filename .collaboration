@@ -14,7 +14,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-01T14:15:47.4499386+09:00",
+    "LockDateTime": "2026-12-02T10:24:00.5606339+09:00",
     "ModuleType": 7,
     "ToRemoveFiles": [
       "Tables\\SQLServer\\ymia_t_opcard_hachu.json"
@@ -58,7 +58,16 @@
   },
   {
     "ModuleName": "Table/ymia_t_opcard_param",
-    "ModuleType": 7
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-02T10:24:00.560668+09:00",
+    "ModuleType": 7,
+    "ToRemoveFiles": [
+      "Tables\\SQLServer\\ymia_t_opcard_param.json"
+    ]
   },
   {
     "ModuleName": "Tables/生産管理システム",
@@ -92,7 +101,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-01T14:15:47.4499699+09:00",
+    "LockDateTime": "2026-12-02T10:24:00.5606722+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\Remacs\\ymia_v_mhinban_lastest.json"
@@ -105,7 +114,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-01T14:15:47.4499801+09:00",
+    "LockDateTime": "2026-12-02T10:24:00.560686+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\Remacs\\ymia_v_hinban_leadtime.json"
@@ -421,7 +430,16 @@
   },
   {
     "ModuleName": "TableView/ymia_v_thatchu",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-02T10:24:00.5606964+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\Remacs\\ymia_v_thatchu.json"
+    ]
   },
   {
     "ModuleName": "TableView/ymia_v_thatchum",
@@ -430,7 +448,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-01T14:15:47.4499916+09:00",
+    "LockDateTime": "2026-12-02T10:24:00.5606895+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\Remacs\\ymia_v_thatchum.json"
