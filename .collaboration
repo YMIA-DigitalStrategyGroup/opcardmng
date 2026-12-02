@@ -288,7 +288,17 @@
   },
   {
     "ModuleName": "PCPage/発注書一覧画面",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-02T10:32:25.7897577+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\発注書発行\\発注書一覧画面.json",
+      "Pages\\発注書発行\\発注書一覧画面.rd"
+    ]
   },
   {
     "ModuleName": "PCPage/メール送信画面",
@@ -301,7 +311,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-02T10:26:57.823533+09:00",
+    "LockDateTime": "2026-12-02T10:32:25.7893252+09:00",
     "ModuleType": 1,
     "ToRemoveFiles": [
       "Pages\\発注書発行\\発注書画面_複数.json",
@@ -431,7 +441,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-11-30T17:28:46.3769297+09:00",
+    "LockDateTime": "2026-12-02T10:32:25.7900261+09:00",
     "ModuleType": 1,
     "ToRemoveFiles": [
       "Pages\\発注書発行\\発注書一覧画面_VIEW版.json",
