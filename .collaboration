@@ -662,13 +662,13 @@
     "ModuleType": 7
   },
   {
-    "ModuleName": "PCPage/ページ2",
+    "ModuleName": "PCPage/物品購入確認画面",
     "State": 3,
     "LockedBy": {
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-03T13:18:36.6474996+09:00",
+    "LockDateTime": "2026-12-03T13:19:06.9969323+09:00",
     "ModuleType": 1
   }
 ]
