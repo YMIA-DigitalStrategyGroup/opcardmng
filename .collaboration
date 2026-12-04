@@ -690,5 +690,15 @@
     },
     "LockDateTime": "2026-12-04T13:21:45.4000124+09:00",
     "ModuleType": 15
+  },
+  {
+    "ModuleName": "Table/mtanka",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-04T17:45:27.0278747+09:00",
+    "ModuleType": 7
   }
 ]
