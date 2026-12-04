@@ -280,7 +280,17 @@
   },
   {
     "ModuleName": "PCPage/生産管理_注文残画面",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-04T11:19:16.1814567+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\生産管理_注文残画面.json",
+      "Pages\\生産管理_注文残画面.rd"
+    ]
   },
   {
     "ModuleName": "Pages/発注書発行",
