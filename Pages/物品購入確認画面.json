@@ -1,0 +1,454 @@
+{
+  "Rows": {
+    "RowColumnAttachedInfos": {
+      "6": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 25.0
+        }
+      },
+      "7": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 25.0
+        }
+      }
+    },
+    "InLogicalVisibleIndexes": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44
+    ],
+    "Count": 45
+  },
+  "Cols": {
+    "InLogicalVisibleIndexes": [
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99
+    ],
+    "Count": 100
+  },
+  "Values": {
+    "2,3": "登録確定",
+    "6,3": "申請No.",
+    "6,7": "納期",
+    "6,13": "納入先名",
+    "6,28": "品番",
+    "6,36": "品名",
+    "6,49": "単価",
+    "6,55": "数量",
+    "6,59": "金額"
+  },
+  "AttachInfos": {
+    "2,3": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.ConditionCommand, ServerDesignerCommon",
+            "ConditionAndCommandPairList": [
+              {
+                "ConfirmDialogSettings": {
+                  "Title": "確認",
+                  "FormulaText": "登録を確定しますか？",
+                  "YesButtonText": "はい",
+                  "NoButtonText": "いいえ",
+                  "ConfirmIcon": 1
+                },
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.RequestServerCommand, ServerDesignerCommon",
+                    "ServerCommandName": "物品購入更新",
+                    "Parameters": [
+                      {
+                        "$type": "Forguncy.Model.RequestServerCommandObjectParam, ServerDesignerCommon",
+                        "ParamName": "申請番号",
+                        "Value": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=物品購入確認画面!D8"
+                        }
+                      }
+                    ],
+                    "RefreshAfterFinish": true,
+                    "CheckDataValidation": true
+                  },
+                  {
+                    "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
+                    "MessageFormula": "登録しました！"
+                  }
+                ],
+                "ID": "53ca6bf0-ff64-4c58-bfd2-22606d59367b"
+              }
+            ]
+          }
+        ],
+        "Text": "登録確定",
+        "TemplateKey": "_RS_Normal_Style2"
+      }
+    },
+    "6,2": {
+      "ListViewInfo": {
+        "Name": "リストビュー1",
+        "TableName": "ymia_t_ttatekaem",
+        "RowIndex": 6,
+        "ColumnIndex": 2,
+        "RowCount": 25,
+        "ColumnCount": 63,
+        "TopCondition": null,
+        "ListViewStyleName": "_RS_Medium7",
+        "ShowColumnHeaderInDesigner": true,
+        "IsRowHeaderVisible": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "ColumnOperation": 2
+      }
+    },
+    "7,3": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "SHINSEI_NBR",
+        "GUID": "dc9b7317-fb7d-4f56-a238-a4b1d4797e39"
+      }
+    },
+    "7,7": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "DATE",
+        "GUID": "ae6a5f94-45a8-4809-a98d-4c3c0a33eb75"
+      }
+    },
+    "7,13": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "KONYUSAKI_NAME",
+        "GUID": "4ad09822-8e65-4658-a977-b1ee292263d1"
+      }
+    },
+    "7,28": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "HINBAN",
+        "GUID": "0ea769b1-5381-46a8-b102-ffb78f2abb8a"
+      }
+    },
+    "7,36": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "HINMEI_YOTO",
+        "GUID": "50e7b434-7bab-41c6-8b6d-1f8eb2185f1c"
+      }
+    },
+    "7,49": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "TANKA",
+        "GUID": "8b8a1449-078d-49d1-8690-c3f5d28a452f"
+      }
+    },
+    "7,55": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "SURYO",
+        "GUID": "e8ef1378-5f73-4f8b-ab54-c75f1fe4c062"
+      }
+    },
+    "7,59": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "KINGAKU",
+        "GUID": "1a8dfc28-8b06-49c8-8acb-16fd534d0e5f"
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "Background": 0,
+        "FontFamily": 1,
+        "Foreground": 2
+      },
+      {
+        "FontFamily": 1
+      },
+      {
+        "FontFamily": 1,
+        "Formatter": 3
+      },
+      {
+        "FontFamily": 1,
+        "Formatter": 4,
+        "HorizontalAlignment": 5
+      },
+      {
+        "FontFamily": 1,
+        "Formatter": 6,
+        "HorizontalAlignment": 7
+      },
+      {
+        "FontFamily": 1,
+        "Formatter": 8,
+        "HorizontalAlignment": 9
+      },
+      {
+        "FontFamily": 1,
+        "Formatter": 4,
+        "HorizontalAlignment": 9
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Accent 6 60",
+        "Body",
+        "Text 1 0",
+        "[AUTO]General",
+        "0",
+        "Center",
+        "yyyy/m/d",
+        "Left",
+        "#,##0_ ;[Red]-#,##0",
+        "Right"
+      ]
+    },
+    "CellStyles": {
+      "2,3": 0,
+      "2,4": 1,
+      "2,5": 1,
+      "2,6": 1,
+      "2,7": 1,
+      "2,8": 1,
+      "2,9": 1,
+      "3,3": 1,
+      "3,4": 1,
+      "3,5": 1,
+      "3,6": 1,
+      "3,7": 1,
+      "3,8": 1,
+      "3,9": 1,
+      "6,3": 1,
+      "6,4": 1,
+      "6,5": 1,
+      "6,6": 1,
+      "6,7": 2,
+      "6,8": 1,
+      "6,9": 1,
+      "6,10": 1,
+      "6,11": 1,
+      "6,12": 1,
+      "6,13": 1,
+      "6,14": 1,
+      "6,15": 1,
+      "6,16": 1,
+      "6,17": 1,
+      "6,18": 1,
+      "6,19": 1,
+      "6,20": 1,
+      "6,21": 1,
+      "6,22": 1,
+      "6,23": 1,
+      "6,24": 1,
+      "6,25": 1,
+      "6,26": 1,
+      "6,27": 1,
+      "6,28": 2,
+      "6,29": 1,
+      "6,30": 1,
+      "6,31": 1,
+      "6,32": 1,
+      "6,33": 1,
+      "6,34": 1,
+      "6,35": 1,
+      "6,36": 2,
+      "6,37": 1,
+      "6,38": 1,
+      "6,39": 1,
+      "6,40": 1,
+      "6,41": 1,
+      "6,42": 1,
+      "6,43": 1,
+      "6,44": 1,
+      "6,45": 1,
+      "6,46": 1,
+      "6,47": 1,
+      "6,48": 1,
+      "6,49": 2,
+      "6,50": 1,
+      "6,51": 1,
+      "6,52": 1,
+      "6,53": 1,
+      "6,54": 1,
+      "6,55": 3,
+      "6,56": 1,
+      "6,57": 1,
+      "6,58": 1,
+      "6,59": 2,
+      "6,60": 1,
+      "6,61": 1,
+      "6,62": 1,
+      "6,63": 1,
+      "6,64": 1,
+      "7,3": 1,
+      "7,4": 1,
+      "7,5": 1,
+      "7,6": 1,
+      "7,7": 4,
+      "7,8": 1,
+      "7,9": 1,
+      "7,10": 1,
+      "7,11": 1,
+      "7,12": 1,
+      "7,13": 1,
+      "7,14": 1,
+      "7,15": 1,
+      "7,16": 1,
+      "7,17": 1,
+      "7,18": 1,
+      "7,19": 1,
+      "7,20": 1,
+      "7,21": 1,
+      "7,22": 1,
+      "7,23": 1,
+      "7,24": 1,
+      "7,25": 1,
+      "7,26": 1,
+      "7,27": 1,
+      "7,28": 1,
+      "7,29": 1,
+      "7,30": 1,
+      "7,31": 1,
+      "7,32": 1,
+      "7,33": 1,
+      "7,34": 1,
+      "7,35": 1,
+      "7,36": 1,
+      "7,37": 1,
+      "7,38": 1,
+      "7,39": 1,
+      "7,40": 1,
+      "7,41": 1,
+      "7,42": 1,
+      "7,43": 1,
+      "7,44": 1,
+      "7,45": 1,
+      "7,46": 1,
+      "7,47": 1,
+      "7,48": 1,
+      "7,49": 5,
+      "7,50": 1,
+      "7,51": 1,
+      "7,52": 1,
+      "7,53": 1,
+      "7,54": 1,
+      "7,55": 6,
+      "7,56": 1,
+      "7,57": 1,
+      "7,58": 1,
+      "7,59": 5,
+      "7,60": 1,
+      "7,61": 1,
+      "7,62": 1,
+      "7,63": 1,
+      "7,64": 1
+    },
+    "SheetStyle": {
+      "FontFamily": 1
+    }
+  },
+  "Spans": [
+    "2,3,2,7",
+    "8,2,23,63",
+    "6,3,1,4",
+    "6,7,1,6",
+    "6,13,1,15",
+    "6,28,1,8",
+    "6,36,1,13",
+    "6,49,1,6",
+    "6,55,1,4",
+    "6,59,1,6",
+    "7,3,1,4",
+    "7,7,1,6",
+    "7,13,1,15",
+    "7,28,1,8",
+    "7,36,1,13",
+    "7,49,1,6",
+    "7,55,1,4",
+    "7,59,1,6"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": [],
+    "RelatedDataTableName": "ymia_t_ttatekaem"
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  },
+  "BackgroundPictures": [
+    {
+      "FitToBrowserWidth": true,
+      "FitToBrowserHeight": true,
+      "Repeat": true,
+      "Name": "6891be50-12cd-484a-bd42-f718138816d7.png",
+      "DisplayName": "背景画像1",
+      "ForguncyPictureName": "RepeatBackground/Sources/08.png",
+      "ForguncyPictureSourceType": 3,
+      "Stretch": 0,
+      "StyleInfo": {
+        "Fill": null
+      },
+      "IsAutomaticFill": false,
+      "Size": "20,20"
+    }
+  ]
+}//YeYYpXOb9aHGxBrRqBrPcLCa17OEamE+sb5L9UdkY/w0uDf9OvJB5gIF1qf/2yqtmNtZCuaWdy5290GQT8vVggYB00Suvw3nckqm70GOfi/A60pCWh2f+unTr90+s4pbolreyKLtHmVDNqlfEGZodPMBshdOkPlZTSr03qf1cISQ94UZuf6bO526g0tr/0oPMybJMYk9ODkhsfhmwfVLx6K5WdyCZ3yQllVgmRzBVCWaEwwKURAcQsBcXYD2e6MKNH6ca27VLTZQ0ylGaLFpUpYuETSLFdVW6K2dTDyPW/S3IIipC+oygnKLdB3tGEBHq8vA3tCYenzc759B4bW8b9xQ86WGaGIsGDOhzyypubY0phGU516cgkIR2ZpfC+4tmHn6SN2hsFoLszNSWvOxANcBDf6Aq21uL2uRB/TkENZWA0wBZoZ/fTwbSbzyxpdXup/tC/MInjK7xtxXDL3Dq0GYoboaTAFAWMETn6cpDGpMQfXtWIS1so7cZ7ByJp4mPkMM9tBwxlEkhexnn0MxhuX9dyxqC9EK5d3Lfhn0MdNLRniDdTFgckjyYyfo82JVzA3eh465FOyJfimCeuy7B2f2nDKRSfTZIh+CRE2iv2eUwM+3jWJtlJCF2ueDRNIYgYRC1idLHqLr+fpygbViz/v7/ITb/lNglUaj0LEVbR4pn5UCwPVE2bSzxZoy3jx5x6pOe7hlli4HvqiKz6XNLqEa8H6zF9Roxo4jWjyFV3Ctlfmgwi6bUmIySOfU0pZaurgmjd519w9B7d+7SgEnx8LLd7sZjjSbgrzy03tRB88OtQeH7vgL7CgxPOfmeXa7/GTwekVa//LbEHVbkKqofXcqvJ+GcDgfxDI+Qq9629srDLoS3kwlUy3cs/tRnsRlbCM8kpVBonEoKariUazyww==|920

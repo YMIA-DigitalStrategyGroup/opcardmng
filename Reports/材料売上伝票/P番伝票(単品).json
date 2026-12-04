@@ -8,245 +8,272 @@
         "TableName": "ymia_v_tjuchum",
         "BindingInfos": [
           {
-            "GUID": "c4348295-3040-4342-b1ea-8061b3bc8166",
+            "GUID": "ff5375fe-fe8d-4096-87ed-f28aa42b28cb",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "受注No（工事№）",
-              "GUID": "e199fa13-bb57-4fbd-9e34-0986158fbc13"
+              "GUID": "3fbd5098-8e5d-4224-944e-fbda5dbed330"
             },
             "ColumnName": "受注No_工事__"
           },
           {
-            "GUID": "b3ec4e04-14cd-46b3-9583-680dc3df9041",
+            "GUID": "9f186ddf-eff5-4b32-ba95-a33639d7ceac",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "明細No",
+              "GUID": "1e0bc4e8-f632-4d18-a845-55f036aca91b"
+            },
+            "ColumnName": "明細No"
+          },
+          {
+            "GUID": "8eaaafe9-cadc-4840-a06e-63ce6c11f8c4",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "注文番号",
-              "GUID": "0a087063-35ea-4a88-b369-53a540bd718c"
+              "GUID": "e6b0039f-cba2-49df-9269-3df2ae96c1b1"
             },
             "ColumnName": "注文番号"
           },
           {
-            "GUID": "62949dd0-2785-4d62-8d1b-c95350b27885",
+            "GUID": "79fa9249-e48d-4800-abcf-037006890c67",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "売上先コード",
-              "GUID": "f0c16361-f44e-4a61-975d-57cbb1388fec"
+              "GUID": "c8789a0c-0abc-4359-87f2-98708a9295f0"
             },
             "ColumnName": "売上先コード"
           },
           {
-            "GUID": "b0e35c7e-c10b-4945-8458-26df91fc81d9",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "受注日",
-              "GUID": "72803570-455e-466c-817d-e33339be0a03"
-            },
-            "ColumnName": "受注日"
-          },
-          {
-            "GUID": "6001e312-af7a-4515-8acf-5efffa1161ac",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "出荷予定日",
-              "GUID": "e07ad280-da13-489f-afe4-4b2d164c04e6"
-            },
-            "ColumnName": "出荷予定日"
-          },
-          {
-            "GUID": "d1b03f27-2abb-4e5f-8de5-c0bd87a7c7b5",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "ヘッダー製番（機械工番）",
-              "GUID": "9a5c521d-68d1-4481-9aee-f2058ec90e0b"
-            },
-            "ColumnName": "ヘッダー製番_機械工番_"
-          },
-          {
-            "GUID": "c0aa840b-45b4-429e-98ff-569a24f9db1b",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "手配工番",
-              "GUID": "b6957d02-87e3-422b-9d5b-561c2a1bcd81"
-            },
-            "ColumnName": "手配工番"
-          },
-          {
-            "GUID": "f90b60f6-e5d4-458a-b4a3-7ae62dbcbf40",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "品番（部品コード）",
-              "GUID": "bc23e644-9bf4-4d7e-b218-2a96c25dba62"
-            },
-            "ColumnName": "品番_部品コード_"
-          },
-          {
-            "GUID": "2ec2cb94-02cf-45d7-a876-98b45821a3ae",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "数量",
-              "GUID": "ea9f5775-ff23-4a41-8ad8-0baacb585df9"
-            },
-            "ColumnName": "数量"
-          },
-          {
-            "GUID": "47fd5737-9baa-43b7-ad82-4a33cb21f9d9",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "販売単価",
-              "GUID": "25892555-c339-411c-8034-5a41a92636d1"
-            },
-            "ColumnName": "販売単価"
-          },
-          {
-            "GUID": "ff667568-f08a-4f7e-b3a3-c98a0051a193",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "販売金額",
-              "GUID": "fa797c3e-7134-451c-9db3-fb4d30d4b03d"
-            },
-            "ColumnName": "販売金額"
-          },
-          {
-            "GUID": "83b4e97d-c1ae-4373-85a7-cba8e7c3fd4d",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "明細製番",
-              "GUID": "72940a1f-994c-4aa4-81eb-899a072232e7"
-            },
-            "ColumnName": "明細製番"
-          },
-          {
-            "GUID": "d1b8f783-4c4b-43a0-a6ba-309e1cb49a8a",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "売上先住所",
-              "GUID": "b1e99a98-f68b-41e1-acb1-d0affe97100b"
-            },
-            "ColumnName": "売上先住所"
-          },
-          {
-            "GUID": "9a67cc40-dc6a-4da5-b6c1-79751da0e0e2",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "売上先郵便番号",
-              "GUID": "80f25536-1c6f-457b-9c4a-a17ee3eb88c7"
-            },
-            "ColumnName": "売上先郵便番号"
-          },
-          {
-            "GUID": "fb2c7a4c-c8ba-4f05-b1eb-533d35b3df91",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "部品名称",
-              "GUID": "f0783673-4724-4372-8ffb-c15f894d0b48"
-            },
-            "ColumnName": "部品名称"
-          },
-          {
-            "GUID": "609edf27-26a3-46a2-bde1-795f8dcb7812",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "規格・寸法",
-              "GUID": "5ef228e1-8375-4004-8711-3b8d573ca4fe"
-            },
-            "ColumnName": "規格_寸法"
-          },
-          {
-            "GUID": "dcc5b4a6-5d4f-438d-8a98-642f71155d7f",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "ロケーション（棚番）",
-              "GUID": "d79c102d-f5d5-4e08-b1b9-4408b9d73b13"
-            },
-            "ColumnName": "ロケーション_棚番_"
-          },
-          {
-            "GUID": "4c104b1c-f182-4ae7-a754-53cf21188487",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "単位名称",
-              "GUID": "6a129908-a473-4d05-bfad-497b1fcb5794"
-            },
-            "ColumnName": "単位名称"
-          },
-          {
-            "GUID": "b2caa510-f47f-4b39-a0aa-553fa005321a",
+            "GUID": "944d8413-78c5-4b2b-842b-66f00b46e778",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "売上先名称",
-              "GUID": "b196648b-b2e3-4838-aaf3-2fe065497c61"
+              "GUID": "aade50f7-8a9a-4d93-91ef-8a6fc9921654"
             },
             "ColumnName": "売上先名称"
           },
           {
-            "GUID": "bad8f912-746d-4472-b446-fc2ec867796c",
+            "GUID": "62d9012c-c2fa-4405-aa2e-ef3db138a0e4",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "売上先郵便番号",
+              "GUID": "4ecd638e-5aec-424e-aaa2-2aa366c68301"
+            },
+            "ColumnName": "売上先郵便番号"
+          },
+          {
+            "GUID": "63e4bbdc-0003-4300-b653-f0104881b43d",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "売上先住所",
+              "GUID": "91863c87-60db-48d6-8351-30344b830bfd"
+            },
+            "ColumnName": "売上先住所"
+          },
+          {
+            "GUID": "ba2b9867-57fa-4ef8-9e9d-3103b9fecb9a",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "納入先コード",
-              "GUID": "4b89b3a2-4259-4cf5-b0ee-b2c90667e857"
+              "GUID": "026cd953-a108-49f9-a624-fa643680d67d"
             },
             "ColumnName": "納入先コード"
           },
           {
-            "GUID": "c76b87c1-c74c-44e4-a0a8-9a10b8956928",
+            "GUID": "0626b49c-53ae-4445-8577-fff008f92a62",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "納入先名称",
-              "GUID": "fa020387-ab9f-4256-87c1-3fec0fa331d0"
+              "GUID": "ee18262f-c4df-4b2f-8c0d-38115d600a4f"
             },
             "ColumnName": "納入先名称"
           },
           {
-            "GUID": "51042957-420d-4be1-a789-ff3c0d6ae0ed",
-            "BindingInfo": {
-              "TableName": "ymia_v_tjuchum",
-              "ColumnName": "納入先郵便番号",
-              "GUID": "ab2b5fc6-3739-49af-a309-2c2386f2d5f0"
-            },
-            "ColumnName": "納入先郵便番号"
-          },
-          {
-            "GUID": "b186e599-0d00-4e2b-b4c4-ab3872fbac1b",
+            "GUID": "6b10f25e-1a15-47be-871c-cee9916fbed2",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "納入先住所",
-              "GUID": "c5ca0808-79e6-40e1-b6c3-bf5f26e22c74"
+              "GUID": "7b38b99b-c43b-40c8-87bb-453b7e682075"
             },
             "ColumnName": "納入先住所"
           },
           {
-            "GUID": "6248166f-8aea-4353-96ed-75497b8178f3",
+            "GUID": "9e5a9bb6-ec2c-45f5-b794-49f4d51d9d5c",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "納入先郵便番号",
+              "GUID": "d32b8c20-be24-4340-b61d-d389a64cd0af"
+            },
+            "ColumnName": "納入先郵便番号"
+          },
+          {
+            "GUID": "b760f0df-2921-4233-81e7-f29e44bbe54b",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "納入先電話番号",
-              "GUID": "2bc2b34e-6749-4ba3-a7a5-4b090d746537"
+              "GUID": "39c23f16-9cec-485f-9ceb-d2b0b0f5a856"
             },
             "ColumnName": "納入先電話番号"
           },
           {
-            "GUID": "7749437f-8adf-4965-a624-ed13e4ad8ba2",
+            "GUID": "8b019a2c-a59d-4bf5-a842-9fcfb4470c1d",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "受注物件名",
-              "GUID": "e939a079-0559-4db8-b607-fbc5dba0b153"
+              "GUID": "52be64f9-d20b-4847-b28c-36e174743eb7"
             },
             "ColumnName": "受注物件名"
           },
           {
-            "GUID": "2d382e1b-74bb-4d50-a1ce-05174d8cd443",
+            "GUID": "102a3ecf-f997-42de-8ab3-07e2183f416a",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "受注日",
+              "GUID": "7703fec6-0e20-4bfc-9f23-3dd48cc07c01"
+            },
+            "ColumnName": "受注日"
+          },
+          {
+            "GUID": "1533289d-431e-4ea6-ae95-767c48d73917",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "出荷予定日",
+              "GUID": "7ebe8dbe-2653-4c85-9cc6-bf49c281b3ab"
+            },
+            "ColumnName": "出荷予定日"
+          },
+          {
+            "GUID": "357d3775-80db-42d3-89a7-949851d3683b",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "希望納期",
+              "GUID": "ad0abe6c-b343-41db-a98d-5f9123b7fec4"
+            },
+            "ColumnName": "希望納期"
+          },
+          {
+            "GUID": "9d2cd839-7409-4370-bfc3-0ff00a02fa69",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "ヘッダー製番（機械工番）",
+              "GUID": "9c21c3e5-8298-4b50-87f1-0ccb24f0d626"
+            },
+            "ColumnName": "ヘッダー製番_機械工番_"
+          },
+          {
+            "GUID": "7d4eec6e-01a1-4f3c-b4b4-a96ae123379a",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "手配工番",
+              "GUID": "a7e3413a-7f15-4d30-8049-d4d1ac3da058"
+            },
+            "ColumnName": "手配工番"
+          },
+          {
+            "GUID": "6e5d89e8-fba1-4952-8418-ff052a7bdce0",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "品番（部品コード）",
+              "GUID": "ef0f8f2d-0af3-417b-9fc9-7eba0ab4fecb"
+            },
+            "ColumnName": "品番_部品コード_"
+          },
+          {
+            "GUID": "a4f747fb-7106-4f96-9956-b028b26b17dc",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "分類区分",
+              "GUID": "48018396-d010-46c2-a077-484f23226675"
+            },
+            "ColumnName": "分類区分"
+          },
+          {
+            "GUID": "89b85f01-433c-493a-9fc0-434235bc1474",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "数量",
+              "GUID": "5da67a6b-1546-4c6e-9934-effc09bce366"
+            },
+            "ColumnName": "数量"
+          },
+          {
+            "GUID": "34832432-cb38-450d-972d-9765adc8d1a6",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "販売単価",
+              "GUID": "ddbb86c7-e202-485d-8a10-07dbfcc8158d"
+            },
+            "ColumnName": "販売単価"
+          },
+          {
+            "GUID": "3d8dca84-c0b4-4809-8882-bcd0bf001ef9",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "販売金額",
+              "GUID": "91f185e1-84e5-4963-a9fa-f5054b0cd37b"
+            },
+            "ColumnName": "販売金額"
+          },
+          {
+            "GUID": "91b2be09-201d-4c8f-8178-6206877cb81b",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "明細製番",
+              "GUID": "8b64f8ae-acc9-4be4-91e7-82bc0231bc21"
+            },
+            "ColumnName": "明細製番"
+          },
+          {
+            "GUID": "9a76cd63-e0f9-4a71-a5c2-c3481977a21e",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "部品名称",
+              "GUID": "61b1308a-8f7f-4e4e-a86c-ae59d5f7c25f"
+            },
+            "ColumnName": "部品名称"
+          },
+          {
+            "GUID": "668a15d5-3f4d-46f8-b7e6-06031d847434",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "規格・寸法",
+              "GUID": "ef9fdda7-924e-417f-aba0-9892db005f22"
+            },
+            "ColumnName": "規格_寸法"
+          },
+          {
+            "GUID": "b1e0da3f-0bac-438e-9c37-8463d489285b",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "ロケーション（棚番）",
+              "GUID": "911e39b9-21b7-48bf-b383-808b1c0a4a4c"
+            },
+            "ColumnName": "ロケーション_棚番_"
+          },
+          {
+            "GUID": "f2f65683-90e8-4683-bc19-cbc76139fa27",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "最新改訂通番",
-              "GUID": "f5c4f3e6-6a3a-4dba-a3a9-483114785db0"
+              "GUID": "993ece9d-1450-451a-8dbf-3bbfe0dc912b"
             },
             "ColumnName": "最新改訂通番"
           },
           {
-            "GUID": "fecdc754-3161-440b-9519-bad60a95bd4d",
+            "GUID": "aa03cb35-edfd-4bd3-9dcc-c1c2b4ba94f0",
+            "BindingInfo": {
+              "TableName": "ymia_v_tjuchum",
+              "ColumnName": "単位名称",
+              "GUID": "61e9f1d3-aff0-4ad1-9bb9-fa0f39999efe"
+            },
+            "ColumnName": "単位名称"
+          },
+          {
+            "GUID": "88bb0439-afc4-4f1f-89e9-0c155fdf4cb0",
             "BindingInfo": {
               "TableName": "ymia_v_tjuchum",
               "ColumnName": "伝票番号",
-              "GUID": "1b238ad3-7a76-480c-89d6-7f752b7a82f5"
+              "GUID": "61336934-c6bd-4f84-9f63-1e2b1628e1ac"
             },
             "ColumnName": "伝票番号"
           }
@@ -271,31 +298,34 @@
       ],
       "ColumnsType": [
         "integer",
+        "integer",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
+        "string",
         "string",
         "string",
         "date-time",
         "date-time",
+        "date-time",
         "string",
         "string",
         "string",
+        "integer",
         "number",
         "number",
         "number",
-        "string",
-        "string",
-        "string",
-        "string",
-        "string",
-        "string",
-        "string",
-        "string",
-        "string",
-        "string",
         "string",
         "string",
         "string",
         "string",
         "integer",
+        "string",
         "integer"
       ]
     },

@@ -61,51 +61,6 @@
           "DesignLengthInPixel": 29.0
         }
       },
-      "29": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 37.0
-        }
-      },
-      "30": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 37.0
-        }
-      },
-      "31": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 37.0
-        }
-      },
-      "32": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 37.0
-        }
-      },
-      "33": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 12.0
-        }
-      },
-      "34": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 20.0
-        }
-      },
-      "35": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 20.0
-        }
-      },
-      "36": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 20.0
-        }
-      },
-      "68": {
-        "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 20.0
-        }
-      },
       "12": {
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 29.0
@@ -190,6 +145,51 @@
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 29.0
         }
+      },
+      "29": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 37.0
+        }
+      },
+      "30": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 37.0
+        }
+      },
+      "31": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 37.0
+        }
+      },
+      "32": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 37.0
+        }
+      },
+      "33": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 12.0
+        }
+      },
+      "34": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "35": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "36": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
+      },
+      "68": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 20.0
+        }
       }
     },
     "InLogicalVisibleIndexes": [
@@ -198,12 +198,51 @@
       2,
       3,
       4,
-      5
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68
     ],
     "Count": 69
   },
   "Cols": {
     "RowColumnAttachedInfos": {
+      "3": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 26.0
+        }
+      },
+      "11": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 30.0
+        }
+      },
       "34": {
         "GridRowColumnDefinition": {
           "DesignLengthInPixel": 33.0
@@ -336,23 +375,21 @@
     "10,29": "希望納期",
     "10,34": "曜日",
     "10,35": "会社",
-    "10,41": "生産管理_注文NO",
-    "10,54": "合計発注数",
-    "10,68": "生産注文番号（仮）",
-    "10,109": "Excel出力",
-    "11,117": "更新",
-    "11,120": "削除",
+    "10,42": "合計発注数",
+    "10,56": "生産注文番号（仮）",
+    "10,86": "Excel出力",
+    "11,94": "更新",
+    "11,97": "削除",
     "35,1": "データ更新",
     "35,13": "Excel出力",
     "35,22": "処理済",
     "35,29": "処理　取消"
   },
   "Formulas": {
-    "11,41": "IF(ISERROR(BQ12),\"\",BQ12)",
     "11,34": "TEXT(AD12,\"aaa\")",
     "1,29": "TEXT(Z2,\"yyMMdd\")",
     "11,35": "ODATA(\"mcalendarm/$count?$filter=HOLIDAY eq \"&IF(ISBLANK(AD12),\"null\",TEXT(AD12,\"yyyy-MM-ddThh:mm:ssZ\")))",
-    "11,54": "IF(AZ12=\"\",AW12,AW12*AZ12)"
+    "11,42": "IF(AN12=\"\",AK12,AK12*AN12)"
   },
   "AttachInfos": {
     "0,1": {
@@ -374,6 +411,7 @@
         "$type": "Forguncy.RadioGroupCellType, ServerDesignerCommon",
         "Style": 1,
         "LayoutMode": 1,
+        "ItemSpace": 8,
         "Items": [
           {
             "Value": "処理済",
@@ -382,6 +420,10 @@
           {
             "Value": "未処理",
             "DisplayValue": "未処理"
+          },
+          {
+            "Value": "納入待ち",
+            "DisplayValue": "納入待ち"
           }
         ],
         "CommandList": [
@@ -400,7 +442,7 @@
                 "SerializeProperty": "=一覧ページ!C6"
               }
             },
-            "ID": "8772507176fa4402824f55656416dda7"
+            "ID": "89ad8f9c385e4d6faecd653024410e7c"
           }
         ]
       }
@@ -475,7 +517,7 @@
                     "ID": "0cdfff97f73249c8851a4c7ce7d5fc35"
                   }
                 ],
-                "ID": "2c1c7ed3-cdd8-4429-810c-339b23bc8220"
+                "ID": "43c1d0dd-ab19-437e-8af1-ebc03244dbe9"
               },
               {
                 "CommandList": [
@@ -541,7 +583,7 @@
                     "ID": "be37499c84b645de9a6e6f36472a01e1"
                   }
                 ],
-                "ID": "2837bdf0-4dc7-4597-8590-34b8a622f570"
+                "ID": "b91fd353-f6ec-4819-9144-47a1faf60b72"
               }
             ]
           }
@@ -601,7 +643,7 @@
                     "MessageFormula": "データを更新しました！！"
                   }
                 ],
-                "ID": "12da74b2-6c83-4ebc-abcf-18fac7af82f9"
+                "ID": "acb6e29c-ef1c-4c74-b0b1-67974bde8194"
               }
             ]
           }
@@ -634,25 +676,89 @@
                 },
                 "CommandList": [
                   {
+                    "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+                    "TableName": "ymia_t_ttatekaem",
+                    "UpdateType": "delete",
+                    "ShowConfirm": false,
+                    "RowsToUpdate": 1,
+                    "RowsToUpdateCondition": {
+                      "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                      "CompareType": 2,
+                      "ColumnBindingInfo": {
+                        "TableName": "ymia_t_ttatekaem",
+                        "ColumnName": "SHINSEI_NBR",
+                        "GUID": "466ff27d-0aa5-48c3-b996-7217ae358d1d"
+                      },
+                      "Value": "0"
+                    }
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+                    "TableName": "ymia_t_ttatekae",
+                    "UpdateType": "delete",
+                    "ShowConfirm": false,
+                    "RowsToUpdate": 1,
+                    "RowsToUpdateCondition": {
+                      "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                      "CompareType": 2,
+                      "ColumnBindingInfo": {
+                        "TableName": "ymia_t_ttatekae",
+                        "ColumnName": "SHINSEI_NBR",
+                        "GUID": "b9bf282c-6daa-44b7-bb91-a9e188d79a02"
+                      },
+                      "Value": "0"
+                    }
+                  },
+                  {
                     "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
                     "ListviewName": "リストビュー2",
                     "UpdateType": 2,
-                    "UpdateRowType": 2
+                    "UpdateRowType": 2,
+                    "Disabled": true
+                  },
+                  {
+                    "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                    "ParameterName": "申請No",
+                    "TableValue": {
+                      "TableName": "tsaiban",
+                      "OnlyGetValue": true,
+                      "TableValueType": 0,
+                      "BindingInfos": [
+                        {
+                          "GUID": "d9f81620-19e9-4c46-a8c5-1d0fda7b9792",
+                          "BindingInfo": {
+                            "TableName": "tsaiban",
+                            "ColumnName": "SEQ_NBR",
+                            "GUID": "f582b2a0-22a2-49e6-b7eb-417a54c78e59"
+                          },
+                          "ColumnName": "SEQ_NBR"
+                        }
+                      ],
+                      "SqlCondition": {
+                        "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                        "ColumnBindingInfo": {
+                          "TableName": "tsaiban",
+                          "ColumnName": "BANGO_SHURUI_KUBUN",
+                          "GUID": "82443424-f498-4df6-8576-7e1654136b47"
+                        },
+                        "Value": "1"
+                      }
+                    },
+                    "ID": "6722941332f845ff93e4f7e510106b2d"
+                  },
+                  {
+                    "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                    "ParameterName": "申請No",
+                    "ParameterValue": {
+                      "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                      "SerializeProperty": "=一覧ページ!申請No+1"
+                    },
+                    "ID": "fc4be2ea6e6647dbbadfbb6de7ff12d9"
                   },
                   {
                     "$type": "PassListviewDataCommand.PassListviewDataCommand, PassListviewDataCommand",
                     "PassRowMode": 1,
                     "PassValueItems": [
-                      {
-                        "SourceCell": {
-                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!E12"
-                        },
-                        "TargetCell": {
-                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!I41"
-                        }
-                      },
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -666,7 +772,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!BY12"
+                          "SerializeProperty": "=一覧ページ!BM12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -676,7 +782,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!CE12"
+                          "SerializeProperty": "=一覧ページ!BS12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -686,11 +792,21 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!BC12"
+                          "SerializeProperty": "=一覧ページ!AQ12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!BB41"
+                          "SerializeProperty": "=一覧ページ!BE41"
+                        }
+                      },
+                      {
+                        "SourceCell": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=一覧ページ!AD12"
+                        },
+                        "TargetCell": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=一覧ページ!I41"
                         }
                       }
                     ],
@@ -704,19 +820,376 @@
                     }
                   },
                   {
+                    "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+                    "TableName": "tsaiban",
+                    "ShowConfirm": false,
+                    "RowsToUpdate": 1,
+                    "RowsToUpdateCondition": {
+                      "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                      "ColumnBindingInfo": {
+                        "TableName": "tsaiban",
+                        "ColumnName": "BANGO_SHURUI_KUBUN",
+                        "GUID": "f1000d32-1908-42b3-8534-e52db7933708"
+                      },
+                      "Value": "1"
+                    },
+                    "UpdateBindingValues": [
+                      {
+                        "BindingInfo": {
+                          "TableName": "tsaiban",
+                          "ColumnName": "SEQ_NBR",
+                          "GUID": "b389dc69-31b1-4379-b805-257d6212e7cb"
+                        },
+                        "Value": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=一覧ページ!申請No"
+                        }
+                      }
+                    ]
+                  },
+                  {
                     "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
                     "ParameterName": "行番号",
-                    "ParameterValue": "1",
-                    "ID": "d1974fa499d94ff79a628466520e3d0b"
+                    "ParameterValue": "0",
+                    "ID": "b629a8f53a134db9a88b347740126a74"
+                  },
+                  {
+                    "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                    "ParameterName": "部門コード",
+                    "TableValue": {
+                      "TableName": "mshain",
+                      "OnlyGetValue": true,
+                      "TableValueType": 0,
+                      "BindingInfos": [
+                        {
+                          "GUID": "f96c54cd-8427-4846-8fa9-f5424034b6dc",
+                          "BindingInfo": {
+                            "TableName": "mshain",
+                            "ColumnName": "BUMON_CODE",
+                            "GUID": "24bbe87b-4a05-47f8-b96d-4da0338d17b2"
+                          },
+                          "ColumnName": "BUMON_CODE"
+                        }
+                      ],
+                      "SqlCondition": {
+                        "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                        "ColumnBindingInfo": {
+                          "TableName": "mshain",
+                          "ColumnName": "SHAIN_CODE",
+                          "GUID": "90e1d976-20f9-4265-8478-bb69401fd7d0"
+                        },
+                        "Value": "999D4610"
+                      },
+                      "TopCount": "1"
+                    },
+                    "ID": "af95ff09144b4e64bfff2ce485718775"
+                  },
+                  {
+                    "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                    "ParameterName": "所属コード",
+                    "TableValue": {
+                      "TableName": "mname",
+                      "OnlyGetValue": true,
+                      "TableValueType": 0,
+                      "BindingInfos": [
+                        {
+                          "GUID": "81ff1582-084b-4f94-bc6d-fac270b3719f",
+                          "BindingInfo": {
+                            "TableName": "mname",
+                            "ColumnName": "MEISHO_CODE",
+                            "GUID": "f4bf39e5-13b5-49a6-b0bf-729e567cc851"
+                          },
+                          "ColumnName": "MEISHO_CODE"
+                        }
+                      ],
+                      "SqlCondition": {
+                        "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+                        "SubConditions": [
+                          {
+                            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                            "ColumnBindingInfo": {
+                              "TableName": "mname",
+                              "ColumnName": "MEISHO_KUBUN",
+                              "GUID": "198dab4d-3b89-4b61-a80c-de5ff80e5909"
+                            },
+                            "Value": "61"
+                          },
+                          {
+                            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                            "ColumnBindingInfo": {
+                              "TableName": "mname",
+                              "ColumnName": "ZOKUSEI1",
+                              "GUID": "3ee6523d-6ffe-4693-80f0-1d60e78be9fc"
+                            },
+                            "Value": "MEB004"
+                          }
+                        ]
+                      },
+                      "TopCount": "1"
+                    },
+                    "ID": "a2413c1f9498491da310b863106509bd"
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+                    "TableName": "ymia_t_ttatekae",
+                    "UpdateType": "add",
+                    "ShowConfirm": false,
+                    "UpdateBindingValues": [
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "SHINSEI_NBR",
+                          "GUID": "adbf7254-d8fc-41aa-991f-4a4a59e4a52b"
+                        },
+                        "Value": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=一覧ページ!申請No"
+                        }
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "SHOZOKU_CODE",
+                          "GUID": "a90224d7-6496-4a7d-9f97-736963289b2c"
+                        },
+                        "Value": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=一覧ページ!所属コード"
+                        }
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "SHAIN_CODE",
+                          "GUID": "57aeba4b-1373-407f-bd67-fd9774bf7b1f"
+                        },
+                        "Value": "%CurrentUser%"
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "SHINSEI_KUBUN",
+                          "GUID": "4156c8e5-7359-45d5-8b1d-f616b413d96d"
+                        },
+                        "Value": "0"
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "DELETE_FLG",
+                          "GUID": "e1eb2feb-50c5-48dc-8387-9794cafba8cf"
+                        },
+                        "Value": "0"
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "SHINSEI_DATE",
+                          "GUID": "071125cb-6bb4-49c3-a3ce-ed7959a22689"
+                        },
+                        "Value": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=TODAY()"
+                        }
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "TOROKU_TIMESTAMP",
+                          "GUID": "34a725c4-989b-4eb1-9f51-f88433cd6ae2"
+                        },
+                        "Value": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=NOW()"
+                        }
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "TOROKUSHA_CODE",
+                          "GUID": "649de16d-49f2-447f-a45e-0a9d30f5a7ca"
+                        },
+                        "Value": "%CurrentUser%"
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "KOSHIN_TIMESTAMP",
+                          "GUID": "798b13ba-1bdc-42a2-9b5c-1c7a34c75783"
+                        },
+                        "Value": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=NOW()"
+                        }
+                      },
+                      {
+                        "BindingInfo": {
+                          "TableName": "ymia_t_ttatekae",
+                          "ColumnName": "KOSHINSHA_CODE",
+                          "GUID": "ff54e93c-640d-4403-8864-08d5414bf881"
+                        },
+                        "Value": "%CurrentUser%"
+                      }
+                    ]
                   },
                   {
                     "$type": "Forguncy.Model.LoopCommand, ServerDesignerCommon",
                     "LoopInfo": {
                       "$type": "Forguncy.Model.ListviewKindLoopInfo, ServerDesignerCommon",
-                      "ListviewName": "リストビュー2",
-                      "ListViewLoopMode": 1
+                      "ListviewName": "リストビュー2"
                     },
                     "CommandList": [
+                      {
+                        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                        "ParameterName": "行番号",
+                        "ParameterValue": {
+                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                          "SerializeProperty": "=一覧ページ!行番号+1"
+                        },
+                        "ID": "b735199d3f0f4009bbcf5419195c9975"
+                      },
+                      {
+                        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                        "ParameterName": "品番",
+                        "TableValue": {
+                          "TableName": "vw_mhinban",
+                          "TableValueType": 1,
+                          "BindingInfos": [
+                            {
+                              "GUID": "233ed130-bff9-4d2f-aa25-6b0f244cb4b9",
+                              "BindingInfo": {
+                                "TableName": "vw_mhinban",
+                                "ColumnName": "ZUBAN",
+                                "GUID": "2745ff6f-b60c-498e-b0c8-b62b3814e14c"
+                              },
+                              "ColumnName": "図版"
+                            },
+                            {
+                              "GUID": "4628e343-cffd-4c86-b891-bf2669533495",
+                              "BindingInfo": {
+                                "TableName": "vw_mhinban",
+                                "ColumnName": "HINMEI",
+                                "GUID": "61bec97d-0962-47b4-a32b-f536e88a4d00"
+                              },
+                              "ColumnName": "品名"
+                            },
+                            {
+                              "GUID": "d0b6a3d4-8e22-470e-a21a-b6c83753221d",
+                              "BindingInfo": {
+                                "TableName": "vw_mhinban",
+                                "ColumnName": "ZAISHITSU",
+                                "GUID": "23cf678d-1bb0-4cb8-80ae-bce739f17114"
+                              },
+                              "ColumnName": "材質"
+                            },
+                            {
+                              "GUID": "f40978be-4e97-4543-9b2e-2ae73d8ce370",
+                              "BindingInfo": {
+                                "TableName": "vw_mhinban",
+                                "ColumnName": "KIKAKU",
+                                "GUID": "4f39e450-38d7-473d-b2b3-46f9534ff6a3"
+                              },
+                              "ColumnName": "規格"
+                            },
+                            {
+                              "GUID": "878f99d1-a128-4d7a-b650-83b497602fde",
+                              "BindingInfo": {
+                                "TableName": "vw_mhinban",
+                                "ColumnName": "MAKER",
+                                "GUID": "b07d0819-d8f1-428f-baeb-736ee9979b5c"
+                              },
+                              "ColumnName": "メーカー"
+                            }
+                          ],
+                          "SqlCondition": {
+                            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                            "ColumnBindingInfo": {
+                              "TableName": "vw_mhinban",
+                              "ColumnName": "HINBAN",
+                              "GUID": "d1055682-186d-4b37-85fc-9e0f474d01fa"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AJ41"
+                            }
+                          }
+                        },
+                        "ID": "538432fe6b9f4f89a25c6c8fde52f55d"
+                      },
+                      {
+                        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                        "ParameterName": "単価",
+                        "TableValue": {
+                          "TableName": "ymia_v_mtanka_min",
+                          "OnlyGetValue": true,
+                          "TableValueType": 0,
+                          "BindingInfos": [
+                            {
+                              "GUID": "9c2af807-60a3-47d4-9032-63a96eb3f8bb",
+                              "BindingInfo": {
+                                "TableName": "ymia_v_mtanka_min",
+                                "ColumnName": "TANKA",
+                                "GUID": "043c5e8a-6575-4699-8a10-d3fede06d176"
+                              },
+                              "ColumnName": "TANKA"
+                            }
+                          ],
+                          "SqlCondition": {
+                            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                            "ColumnBindingInfo": {
+                              "TableName": "ymia_v_mtanka_min",
+                              "ColumnName": "HINBAN",
+                              "GUID": "ca304974-eae8-436a-a355-45b7d5a96ecd"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AJ41"
+                            }
+                          }
+                        },
+                        "ID": "b6779a3944cc46698e318608a9aec238"
+                      },
+                      {
+                        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+                        "ParameterName": "取引先情報",
+                        "TableValue": {
+                          "TableName": "mtorihiki",
+                          "TableValueType": 1,
+                          "BindingInfos": [
+                            {
+                              "GUID": "0a0b9878-d57a-41e5-81be-1a812611deb4",
+                              "BindingInfo": {
+                                "TableName": "mtorihiki",
+                                "ColumnName": "KIGYO_CODE",
+                                "GUID": "c3afe4d6-b6aa-4e36-a896-9d4f7cb0481b"
+                              },
+                              "ColumnName": "企業コード"
+                            },
+                            {
+                              "GUID": "246103bd-d291-4430-9e0a-ac29f52bec95",
+                              "BindingInfo": {
+                                "TableName": "mtorihiki",
+                                "ColumnName": "TORIHIKISAKI_NAME",
+                                "GUID": "152c0898-a1f6-40c3-9044-05c5a6e09a40"
+                              },
+                              "ColumnName": "取引先名称"
+                            }
+                          ],
+                          "SqlCondition": {
+                            "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                            "ColumnBindingInfo": {
+                              "TableName": "mtorihiki",
+                              "ColumnName": "TORIHIKISAKI_CODE",
+                              "GUID": "711976c0-91a3-4400-b0ba-76f821dfa000"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AA41"
+                            }
+                          }
+                        },
+                        "ID": "24c22869387d49f6b125434d1beaedae"
+                      },
                       {
                         "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
                         "ListviewName": "リストビュー2",
@@ -737,23 +1210,326 @@
                               "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
                               "SerializeProperty": "=一覧ページ!行番号"
                             }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!C41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!申請No"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!O41"
+                            },
+                            "Value": "07"
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!U41"
+                            },
+                            "Value": "K0100"
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AG41"
+                            },
+                            "Value": "1"
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BW41"
+                            },
+                            "Value": "0"
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BZ41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=NOW()"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!CC41"
+                            },
+                            "Value": "%CurrentUser%"
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!CF41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=NOW()"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!CI41"
+                            },
+                            "Value": "%CurrentUser%"
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AM41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.図版"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AP41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.品名"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AS41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.材質"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AY41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.規格"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BB41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.メーカー"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BH41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!単価"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!CL41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!取引先情報.企業コード"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!CO41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!取引先情報.取引先名称"
+                            }
                           }
                         ],
                         "UpdateRowType": 3
                       },
                       {
-                        "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
-                        "ParameterName": "行番号",
-                        "ParameterValue": {
-                          "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!行番号+1"
-                        },
-                        "ID": "6b6e0e42f08745d3940297783884c77e"
+                        "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+                        "ListviewName": "リストビュー2",
+                        "UpdateValues": [
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BK41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BE41*一覧ページ!BH41"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BN41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BK41"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BQ41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BK41*0.1"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BT41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BK41+一覧ページ!BQ41"
+                            }
+                          }
+                        ],
+                        "UpdateRowType": 3
+                      },
+                      {
+                        "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+                        "ListviewName": "リストビュー2",
+                        "UpdateValues": [
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AP41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.品名"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AM41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.図版"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AY41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.規格"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!AV41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.材質"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BB41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!品番.メーカー"
+                            }
+                          },
+                          {
+                            "Column": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!BH41"
+                            },
+                            "Value": {
+                              "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                              "SerializeProperty": "=一覧ページ!単価"
+                            }
+                          }
+                        ],
+                        "UpdateRowType": 3,
+                        "Disabled": true
                       }
                     ]
+                  },
+                  {
+                    "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+                    "ListviewName": "リストビュー2",
+                    "UpdateType": 3
+                  },
+                  {
+                    "$type": "Forguncy.Model.ShowPopupCommand, ServerDesignerCommon",
+                    "ClosePopupCallbackCommand": {
+                      "Commands": [
+                        {
+                          "$type": "Forguncy.Model.UpdateDataTableCommand, ServerDesignerCommon",
+                          "TableName": "ymia_t_opcard_hachu",
+                          "ShowConfirm": false,
+                          "UpdateBindingValues": [
+                            {
+                              "BindingInfo": {
+                                "TableName": "ymia_t_opcard_hachu",
+                                "ColumnName": "ステータス",
+                                "GUID": "df39e81c-3a22-49ce-9102-6705623e26fe"
+                              },
+                              "Value": "処理済"
+                            }
+                          ],
+                          "Disabled": true
+                        },
+                        {
+                          "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+                          "ListviewName": "リストビュー1",
+                          "UpdateType": 6,
+                          "UpdateListviewCommandRunTimeMethodSetting": {
+                            "MethodName": "ClearAllSelectedRows",
+                            "ParameterValues": {
+                              "mode": 1
+                            }
+                          }
+                        }
+                      ],
+                      "ParamProperties": {
+                        "IsOK": "ポップアップのステータスコード"
+                      }
+                    },
+                    "PageName": "物品購入確認画面",
+                    "DeleteCachedQuery": true,
+                    "LoadBindingDataOption": 2
                   }
                 ],
-                "ID": "f2e7f7ab-e06f-40dd-87a3-a3d978976b05"
+                "ID": "71b2a93b-576d-4635-b168-e705153412a6"
               }
             ]
           }
@@ -892,7 +1668,7 @@
                                 },
                                 "Value": {
                                   "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                                  "SerializeProperty": "=一覧ページ!AW12"
+                                  "SerializeProperty": "=一覧ページ!AK12"
                                 }
                               }
                             ]
@@ -934,7 +1710,7 @@
                           {
                             "Column": {
                               "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                              "SerializeProperty": "=一覧ページ!BQ12"
+                              "SerializeProperty": "=一覧ページ!BE12"
                             },
                             "Value": {
                               "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -955,7 +1731,7 @@
                       }
                     ],
                     "Comments": "注文番号が無い場合",
-                    "ID": "0f75f15b-79a8-4ff1-b8a7-6ef21011b73c"
+                    "ID": "f28b9638-198c-46f2-9c7c-aa97ad8f224c"
                   }
                 ]
               }
@@ -1009,7 +1785,7 @@
         "RowIndex": 10,
         "ColumnIndex": 1,
         "RowCount": 23,
-        "ColumnCount": 123,
+        "ColumnCount": 100,
         "OrderByCondition": {
           "OrderByColumns": [
             {
@@ -1056,7 +1832,8 @@
           ]
         },
         "ColumnOperation": 2,
-        "CommitType": 1
+        "CommitType": 1,
+        "CacheSetting": {}
       }
     },
     "11,4": {
@@ -1149,32 +1926,18 @@
     "11,36": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
-        "ColumnName": "回答納期",
-        "GUID": "6d230651-094d-4ab1-b706-4c09be01d687"
-      }
-    },
-    "11,41": {
-      "BindingInfo": {
-        "TableName": "ymia_t_opcard_hachu",
-        "ColumnName": "生産管理_注文番号",
-        "GUID": "e31d7b38-3fac-4293-affc-0090a9609a72"
-      }
-    },
-    "11,48": {
-      "BindingInfo": {
-        "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "今回発注数",
         "GUID": "d586b6dc-b5f7-4c68-a98b-1f10db2d1cd8"
       }
     },
-    "11,51": {
+    "11,39": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "ロット数",
         "GUID": "7981be4a-8534-4c39-b355-c8c676fa3bee"
       }
     },
-    "11,59": {
+    "11,47": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "発注コメント",
@@ -1192,32 +1955,135 @@
         }
       }
     },
-    "11,69": {
+    "11,57": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "社内コメント",
         "GUID": "fd2d5d26-95e8-45c8-b361-98212c527295"
       }
     },
-    "11,76": {
+    "11,64": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "仕入先コード",
-        "GUID": "6559097f-bec6-418c-8257-ca1d81220d90"
+        "GUID": "3dee6e89-ee0a-4cba-8006-9e530e293f5f"
+      },
+      "CellType": {
+        "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
+        "SelectOnly": false,
+        "MaxDropDownItemCount": 10,
+        "IsBounding": true,
+        "DataSource": "mtorihiki",
+        "ValueColumnBindingInfo": {
+          "TableName": "mtorihiki",
+          "ColumnName": "TORIHIKISAKI_CODE",
+          "GUID": "e19dcc34-f42e-4728-ad5e-a44cf85f6167"
+        },
+        "DisplayColumnBindingInfo": {
+          "TableName": "mtorihiki",
+          "ColumnName": "TORIHIKISAKI_CODE",
+          "GUID": "73a18899-d85e-41bf-a6ba-0b9bf80f0e14"
+        },
+        "DropDownSubItems": [
+          {
+            "GUID": "bec05c32dbcd4b5cac9bfacabc54d539",
+            "BindingInfo": {
+              "TableName": "mtorihiki",
+              "ColumnName": "TORIHIKISAKI_CODE",
+              "GUID": "c103ef2d-6141-4c62-ac5d-5810996b0f80"
+            },
+            "ColumnName": "取引先コード",
+            "Formatter": "@"
+          },
+          {
+            "GUID": "5cbdb03678ca4b0bafbdae9928ec005b",
+            "BindingInfo": {
+              "TableName": "mtorihiki",
+              "ColumnName": "TORIHIKISAKI_NAME",
+              "GUID": "29f06d41-49ce-4bfc-b190-0522d088d767"
+            },
+            "ColumnName": "取引先名称",
+            "Formatter": "@",
+            "WidthInfo": {
+              "AutoFit": false,
+              "FixedWidth": 400.0
+            }
+          }
+        ],
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.Commands.SetParameterCommand, ServerDesignerCommon",
+            "ParameterName": "取引先名",
+            "TableValue": {
+              "TableName": "mtorihiki",
+              "OnlyGetValue": true,
+              "TableValueType": 0,
+              "BindingInfos": [
+                {
+                  "GUID": "56692f95-6245-40a5-a6f4-acc77ec477bd",
+                  "BindingInfo": {
+                    "TableName": "mtorihiki",
+                    "ColumnName": "TORIHIKISAKI_NAME",
+                    "GUID": "21a2c652-e248-403c-84be-df707e181506"
+                  },
+                  "ColumnName": "TORIHIKISAKI_NAME"
+                }
+              ],
+              "SqlCondition": {
+                "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                "ColumnBindingInfo": {
+                  "TableName": "mtorihiki",
+                  "ColumnName": "TORIHIKISAKI_CODE",
+                  "GUID": "b9006839-d8de-4a11-aa0d-82b67208b7aa"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=一覧ページ!BM12"
+                }
+              }
+            },
+            "ID": "8b8232e984514baf9197ed1da2ce8319"
+          },
+          {
+            "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+            "ListviewName": "リストビュー1",
+            "UpdateValues": [
+              {
+                "Column": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=一覧ページ!BS12"
+                },
+                "Value": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=一覧ページ!取引先名"
+                }
+              }
+            ],
+            "UpdateRowType": 3
+          }
+        ]
       }
     },
-    "11,82": {
+    "11,70": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "仕入先名称",
-        "GUID": "0e0a6e62-1138-4395-98e5-5606d399ecb3"
+        "GUID": "b17159ea-8183-49d0-87e3-450875af953a"
+      },
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ]
       }
     },
-    "11,90": {
+    "11,78": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "購買担当",
-        "GUID": "fd7350a0-4a09-4296-af48-866011d1409f"
+        "GUID": "1b92f2f1-7d38-4756-99d5-31cd0cf7d254"
       },
       "CellType": {
         "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
@@ -1235,28 +2101,14 @@
         }
       }
     },
-    "11,94": {
-      "BindingInfo": {
-        "TableName": "ymia_t_opcard_hachu",
-        "ColumnName": "部門コード",
-        "GUID": "71df13c1-bd2b-45b7-a702-3d8f10e143d4"
-      }
-    },
-    "11,99": {
-      "BindingInfo": {
-        "TableName": "ymia_t_opcard_hachu",
-        "ColumnName": "納品先名称",
-        "GUID": "f8c5331a-5f75-4e60-8d09-7d715345ad42"
-      }
-    },
-    "11,105": {
+    "11,82": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "現場発注担当",
         "GUID": "5be93a62-fa9d-423d-9ecf-d05dd580e268"
       }
     },
-    "11,110": {
+    "11,87": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "Excel出力区分",
@@ -1279,14 +2131,14 @@
         "ee6778ca-ad3a-4d68-8e3c-0797f558e131"
       ]
     },
-    "11,115": {
+    "11,92": {
       "BindingInfo": {
         "TableName": "ymia_t_opcard_hachu",
         "ColumnName": "RecordId",
         "GUID": "213b4b01-4109-4671-9c8e-b4fa2a2cdf12"
       }
     },
-    "11,117": {
+    "11,94": {
       "CellType": {
         "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
         "CommandList": [
@@ -1307,7 +2159,7 @@
         "Text": "更新"
       }
     },
-    "11,120": {
+    "11,97": {
       "CellType": {
         "$type": "Forguncy.HyperlinkCellType, ServerDesignerCommon",
         "CommandList": [
@@ -1345,7 +2197,7 @@
                     "MessageFormula": "データを更新しました！"
                   }
                 ],
-                "ID": "af0ca2e7-e468-4bc8-83f1-d0ef42839105"
+                "ID": "08e075e0-0b93-43d4-b5a2-c3f30ce51d5e"
               }
             ]
           }
@@ -1413,7 +2265,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!AW12"
+                          "SerializeProperty": "=一覧ページ!AK12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -1423,7 +2275,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!BH12"
+                          "SerializeProperty": "=一覧ページ!AV12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -1433,7 +2285,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!BY12"
+                          "SerializeProperty": "=一覧ページ!BM12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -1443,7 +2295,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!CE12"
+                          "SerializeProperty": "=一覧ページ!BS12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -1453,7 +2305,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!CM12"
+                          "SerializeProperty": "=一覧ページ!CA12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -1483,7 +2335,7 @@
                       {
                         "SourceCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                          "SerializeProperty": "=一覧ページ!DG12"
+                          "SerializeProperty": "=一覧ページ!CJ12"
                         },
                         "TargetCell": {
                           "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
@@ -1620,7 +2472,7 @@
                     "Disabled": true
                   }
                 ],
-                "ID": "1c3ebf52-86a5-4de1-a7a8-b3e137e709f1"
+                "ID": "ff434590-e021-464f-889a-5a4f82c890be"
               }
             ]
           }
@@ -1673,7 +2525,7 @@
                     ]
                   }
                 ],
-                "ID": "a54529c6-dd04-40fc-b6b0-e8adad7efd4b"
+                "ID": "60958e6f-2019-4511-a478-234fadcc3eee"
               }
             ]
           }
@@ -1726,7 +2578,7 @@
                     ]
                   }
                 ],
-                "ID": "70627391-db2a-4ad6-a282-ccfcb86d745b"
+                "ID": "004531c4-daed-4cf5-8569-48a55c6d6d4d"
               }
             ]
           }
@@ -1748,7 +2600,8 @@
         "ShowColumnHeaderInDesigner": true,
         "ShowEditStatusIcon": true,
         "UseSimpleBar": true,
-        "ColumnOperation": 2
+        "ColumnOperation": 2,
+        "CommitType": 1
       }
     },
     "40,2": {
@@ -1873,78 +2726,99 @@
     "40,53": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "MAKER",
+        "GUID": "bc826541-c27f-4615-94a9-df7cc58e715e"
+      }
+    },
+    "40,56": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
         "ColumnName": "SURYO",
         "GUID": "ba7046d9-1211-4fd3-81cc-27e754a5e0fe"
       }
     },
-    "40,56": {
+    "40,59": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "TANKA",
         "GUID": "6ef70be9-0197-4db8-9161-72c29d60c7aa"
       }
     },
-    "40,59": {
+    "40,62": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "KINGAKU",
         "GUID": "61bc33a5-9915-469f-bc5a-e9999adcc750"
       }
     },
-    "40,62": {
+    "40,65": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "KINGAKU_YEN",
         "GUID": "123a44aa-059f-4314-86c9-1708ae41f839"
       }
     },
-    "40,65": {
+    "40,68": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "TAX",
         "GUID": "f3fbd819-4a1f-4ff9-a3cf-19e2502498f7"
       }
     },
-    "40,68": {
+    "40,71": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "KINGAKU_TOTAL",
         "GUID": "11fd0f7f-2fde-45cd-92f6-e9b7666b3b6d"
       }
     },
-    "40,71": {
+    "40,74": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "RYOSHUSHO",
         "GUID": "dc639e8d-37ad-44ef-8726-d81ec78683f4"
       }
     },
-    "40,74": {
+    "40,77": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "TOROKU_TIMESTAMP",
         "GUID": "0d9584f9-967e-41cc-82c4-44944a7e1c02"
       }
     },
-    "40,77": {
+    "40,80": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "TOROKUSHA_CODE",
         "GUID": "9e2bb0cf-3589-44c0-8ff0-4fe6e8e2d8ec"
       }
     },
-    "40,80": {
+    "40,83": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "KOSHIN_TIMESTAMP",
         "GUID": "46017d3c-960a-4d97-814e-4c0e3368e255"
       }
     },
-    "40,83": {
+    "40,86": {
       "BindingInfo": {
         "TableName": "ymia_t_ttatekaem",
         "ColumnName": "KOSHINSHA_CODE",
         "GUID": "2b9a0fb4-4a01-4b39-856f-c82587033a94"
+      }
+    },
+    "40,89": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "KIGYO_CODE",
+        "GUID": "4189ece0-1d21-47a4-9b99-e609e611a777"
+      }
+    },
+    "40,92": {
+      "BindingInfo": {
+        "TableName": "ymia_t_ttatekaem",
+        "ColumnName": "KONYUSAKI_NAME",
+        "GUID": "c4378854-f70d-4556-8e09-e024a519b743"
       }
     }
   },
@@ -2054,13 +2928,13 @@
       },
       {
         "FontFamily": 0,
-        "FontSize": 14.666666666666666,
-        "Formatter": 2,
-        "HorizontalAlignment": 16
+        "FontSize": 14.666666666666666
       },
       {
         "FontFamily": 0,
-        "FontSize": 14.666666666666666
+        "FontSize": 14.666666666666666,
+        "Formatter": 2,
+        "HorizontalAlignment": 16
       },
       {
         "FontSize": 14.666666666666666,
@@ -2227,11 +3101,6 @@
       "8,67": 0,
       "8,68": 0,
       "8,69": 0,
-      "8,70": 0,
-      "8,71": 0,
-      "8,72": 0,
-      "8,73": 0,
-      "8,74": 0,
       "8,80": 12,
       "8,81": 12,
       "8,82": 12,
@@ -2298,96 +3167,122 @@
       "10,29": 14,
       "10,34": 16,
       "10,35": 16,
-      "10,36": 16,
-      "10,41": 16,
-      "10,48": 14,
-      "10,51": 14,
-      "10,54": 14,
-      "10,59": 14,
-      "10,68": 14,
-      "10,69": 14,
-      "10,76": 14,
-      "10,82": 14,
-      "10,90": 14,
-      "10,94": 14,
-      "10,99": 14,
-      "10,105": 14,
-      "10,110": 14,
-      "10,115": 14,
-      "10,117": 14,
-      "10,120": 14,
-      "10,123": 14,
+      "10,36": 17,
+      "10,37": 2,
+      "10,38": 2,
+      "10,39": 17,
+      "10,40": 2,
+      "10,41": 2,
+      "10,42": 17,
+      "10,43": 2,
+      "10,44": 2,
+      "10,45": 2,
+      "10,46": 2,
+      "10,47": 17,
+      "10,48": 2,
+      "10,49": 2,
+      "10,50": 2,
+      "10,51": 2,
+      "10,52": 2,
+      "10,53": 2,
+      "10,54": 2,
+      "10,55": 2,
+      "10,56": 17,
+      "10,57": 17,
+      "10,58": 2,
+      "10,59": 2,
+      "10,60": 2,
+      "10,61": 2,
+      "10,62": 2,
+      "10,63": 2,
+      "10,64": 17,
+      "10,70": 17,
+      "10,78": 17,
+      "10,79": 2,
+      "10,80": 2,
+      "10,81": 2,
+      "10,82": 17,
+      "10,83": 2,
+      "10,84": 2,
+      "10,85": 2,
+      "10,86": 2,
+      "10,87": 17,
+      "10,88": 2,
+      "10,89": 2,
+      "10,90": 2,
+      "10,91": 2,
+      "10,92": 17,
+      "10,93": 2,
+      "10,94": 17,
+      "10,95": 2,
+      "10,96": 2,
+      "10,97": 17,
+      "10,98": 2,
+      "10,99": 2,
       "11,1": 14,
       "11,3": 14,
-      "11,4": 17,
-      "11,9": 18,
-      "11,13": 18,
-      "11,19": 18,
+      "11,4": 18,
+      "11,9": 17,
+      "11,13": 17,
+      "11,19": 17,
       "11,25": 19,
-      "11,29": 17,
-      "11,30": 17,
+      "11,29": 18,
+      "11,30": 18,
       "11,34": 20,
       "11,35": 21,
-      "11,36": 21,
-      "11,41": 21,
-      "11,48": 22,
+      "11,36": 22,
+      "11,37": 2,
+      "11,38": 2,
+      "11,39": 22,
+      "11,40": 2,
+      "11,41": 2,
+      "11,42": 23,
+      "11,43": 2,
+      "11,44": 2,
+      "11,45": 2,
+      "11,46": 2,
+      "11,47": 24,
+      "11,48": 2,
       "11,49": 2,
       "11,50": 2,
-      "11,51": 22,
-      "11,54": 23,
-      "11,59": 24,
+      "11,51": 2,
+      "11,52": 2,
+      "11,53": 2,
+      "11,54": 2,
+      "11,55": 2,
+      "11,56": 2,
+      "11,57": 17,
+      "11,58": 2,
+      "11,59": 2,
       "11,60": 2,
       "11,61": 2,
       "11,62": 2,
       "11,63": 2,
-      "11,64": 2,
-      "11,65": 2,
-      "11,66": 2,
-      "11,67": 2,
-      "11,68": 2,
-      "11,69": 18,
-      "11,70": 2,
-      "11,71": 2,
-      "11,72": 2,
-      "11,73": 2,
-      "11,74": 2,
-      "11,75": 2,
-      "11,76": 18,
-      "11,82": 18,
-      "11,90": 18,
+      "11,64": 17,
+      "11,70": 24,
+      "11,78": 17,
+      "11,79": 2,
+      "11,80": 2,
+      "11,81": 2,
+      "11,82": 17,
+      "11,83": 2,
+      "11,84": 2,
+      "11,85": 2,
+      "11,86": 2,
+      "11,87": 17,
+      "11,88": 2,
+      "11,89": 2,
+      "11,90": 2,
       "11,91": 2,
-      "11,92": 2,
+      "11,92": 17,
       "11,93": 2,
-      "11,94": 18,
+      "11,94": 25,
       "11,95": 2,
       "11,96": 2,
-      "11,97": 2,
+      "11,97": 25,
       "11,98": 2,
-      "11,99": 18,
+      "11,99": 2,
       "11,100": 2,
-      "11,101": 2,
-      "11,102": 2,
-      "11,103": 2,
-      "11,104": 2,
-      "11,105": 18,
-      "11,106": 2,
-      "11,107": 2,
-      "11,108": 2,
-      "11,109": 2,
-      "11,110": 18,
-      "11,111": 2,
-      "11,112": 2,
-      "11,113": 2,
-      "11,114": 2,
-      "11,115": 18,
-      "11,116": 2,
-      "11,117": 25,
-      "11,118": 2,
-      "11,119": 2,
-      "11,120": 25,
-      "11,121": 2,
-      "11,122": 2,
-      "11,123": 14,
       "22,1": 26,
       "22,2": 26,
       "22,3": 26,
@@ -2430,17 +3325,6 @@
       "22,98": 26,
       "22,99": 26,
       "22,100": 26,
-      "22,101": 26,
-      "22,102": 26,
-      "22,103": 26,
-      "22,114": 26,
-      "22,115": 26,
-      "22,116": 26,
-      "22,117": 26,
-      "22,118": 26,
-      "22,119": 26,
-      "22,120": 26,
-      "22,121": 26,
       "35,1": 27,
       "35,2": 2,
       "35,3": 2,
@@ -2633,14 +3517,77 @@
       "39,17": 29,
       "39,29": 0,
       "39,44": 0,
-      "39,68": 2,
+      "39,56": 30,
+      "39,57": 30,
+      "39,58": 30,
+      "39,59": 30,
+      "39,60": 30,
+      "39,61": 30,
+      "39,62": 30,
+      "39,63": 30,
+      "39,64": 30,
+      "39,65": 30,
+      "39,66": 30,
+      "39,67": 30,
+      "39,68": 30,
+      "39,69": 30,
+      "39,70": 30,
+      "39,71": 30,
+      "39,72": 30,
+      "39,73": 30,
+      "39,74": 30,
+      "39,75": 30,
+      "39,76": 30,
+      "39,77": 30,
+      "39,78": 30,
+      "39,79": 30,
+      "39,80": 30,
+      "39,81": 30,
+      "39,82": 30,
+      "39,83": 30,
+      "39,84": 30,
+      "39,85": 30,
+      "39,86": 30,
+      "39,87": 30,
+      "39,88": 30,
       "40,1": 2,
       "40,5": 2,
       "40,17": 29,
       "40,29": 0,
       "40,44": 0,
+      "40,56": 30,
+      "40,57": 30,
+      "40,58": 30,
+      "40,59": 30,
+      "40,60": 30,
+      "40,61": 30,
+      "40,62": 30,
+      "40,63": 30,
+      "40,64": 30,
       "40,65": 30,
-      "40,68": 2,
+      "40,66": 30,
+      "40,67": 30,
+      "40,68": 30,
+      "40,69": 30,
+      "40,70": 30,
+      "40,71": 30,
+      "40,72": 30,
+      "40,73": 30,
+      "40,74": 30,
+      "40,75": 30,
+      "40,76": 30,
+      "40,77": 30,
+      "40,78": 30,
+      "40,79": 30,
+      "40,80": 30,
+      "40,81": 30,
+      "40,82": 30,
+      "40,83": 30,
+      "40,84": 30,
+      "40,85": 30,
+      "40,86": 30,
+      "40,87": 30,
+      "40,88": 30,
       "41,1": 2,
       "41,2": 2,
       "41,3": 2,
@@ -4145,46 +5092,11 @@
     "11,25,1,4",
     "10,29,1,5",
     "11,29,1,5",
-    "10,36,1,5",
-    "11,36,1,5",
-    "10,41,1,7",
-    "11,41,1,7",
-    "10,48,1,3",
-    "11,48,1,3",
-    "10,59,1,9",
-    "11,59,1,9",
-    "10,69,1,7",
-    "11,69,1,7",
-    "10,90,1,4",
-    "11,90,1,4",
-    "10,94,1,5",
-    "11,94,1,5",
-    "10,99,1,6",
-    "11,99,1,6",
-    "10,105,1,5",
-    "11,105,1,5",
-    "10,110,1,5",
-    "11,110,1,5",
-    "10,115,1,2",
-    "11,115,1,2",
-    "10,117,1,3",
-    "11,117,1,3",
-    "10,120,1,3",
-    "11,120,1,3",
     "35,1,2,11",
     "35,13,2,6",
     "35,22,2,5",
     "35,29,2,7",
-    "11,51,1,3",
-    "10,51,1,3",
-    "11,54,1,5",
-    "10,54,1,5",
-    "11,76,1,6",
-    "10,76,1,6",
-    "11,82,1,8",
-    "10,82,1,8",
     "2,1,3,121",
-    "12,1,21,123",
     "40,2,1,3",
     "39,2,1,3",
     "40,5,1,3",
@@ -4219,15 +5131,14 @@
     "39,47,1,3",
     "40,50,1,3",
     "39,50,1,3",
-    "40,53,1,3",
-    "39,53,1,3",
+    "41,1,8,98",
+    "7,48,2,7",
     "40,56,1,3",
     "39,56,1,3",
     "40,59,1,3",
     "39,59,1,3",
     "40,62,1,3",
     "39,62,1,3",
-    "41,1,8,98",
     "40,65,1,3",
     "39,65,1,3",
     "40,68,1,3",
@@ -4242,7 +5153,43 @@
     "39,80,1,3",
     "40,83,1,3",
     "39,83,1,3",
-    "7,48,2,7"
+    "40,86,1,3",
+    "39,86,1,3",
+    "40,53,1,3",
+    "39,53,1,3",
+    "40,89,1,3",
+    "39,89,1,3",
+    "40,92,1,3",
+    "39,92,1,3",
+    "10,36,1,3",
+    "11,36,1,3",
+    "10,47,1,9",
+    "11,47,1,9",
+    "10,57,1,7",
+    "11,57,1,7",
+    "10,78,1,4",
+    "11,78,1,4",
+    "11,39,1,3",
+    "10,39,1,3",
+    "11,42,1,5",
+    "10,42,1,5",
+    "10,82,1,5",
+    "11,82,1,5",
+    "10,87,1,5",
+    "11,87,1,5",
+    "10,92,1,2",
+    "11,92,1,2",
+    "10,94,1,3",
+    "11,94,1,3",
+    "10,97,1,3",
+    "11,97,1,3",
+    "12,1,21,100",
+    "40,95,1,3",
+    "39,95,1,3",
+    "11,70,1,8",
+    "10,70,1,8",
+    "11,64,1,6",
+    "10,64,1,6"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -4349,4 +5296,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//5nSgI0+gvmwpt5Fgb5T5R4pHaN/HhpgHRfuT7jD6ULmGinBqJ80UvGLb2X2snkJsgaQehK6h2BQj3E0ckfu7ZfIypjgpfhkHbIVjp5UZ+FvCfj46IhSkfeY7gra+ZUF7/FF2wr9IGoT+Ei0fnQnxxypSDjsN4726MQwve4CmvIoOQUNH3GHc+Nww3fAKputCk8exnSXHf8sRs68H8nQ5tmjE3bcSw1nGWZbqFAYHpTpZ2GKOVGfQQA6Udc4euUm5koyLDj5saPKU/2QvAq2CUWrreN9rnhsY3ZZjVi0CaTT8Yt0Sd8IlnhaNqtvbvyPnVt8TX/XEpbQgXBSGqpBnbjtiSk4o8DXtcww+XszKeInkPD1u0GGCJsODmJqn2wa6oK8Q+Wz6KdZZQs6rZu1sisaJrmrPt8f73yojhbWTlpjF/i9RIzt7X06OZ3laI/OGju7Z1CEWLcuM3d0j3m74TOxB+14l5C0bG8G8I1q2FOV2heyroSVSukdptPeO1a2N9CVc+bgLRzL3+biuW/lDwwbCeVjRiHkVz9Uo3/VzVPqF885nQqz+5EfNPephQV5oWnt8eD5/OjRwq7hz+Uiyt7YDjWDXLCwtEbnlAx3t8h6CAJTZKwRXeAgpkGdMFFnZfD3dcazX0a7R3ALDMtrPN9sxdZT9JQxgLTHJAst6vfs0yGBpPGqwM8ujR2QxQLSqs/IPlbneyCVDzo17BFkbGfD8qHB8nZmoWb5cojkpLRSMS2AgO7OFWb1PBLhH060g+dgpy94VJl2O0yYer6JtkVmqdHw+bp8KwBt0AdtYiN1bHygZnQm9gxegEMLyWuOQLesnCUGbquQztOLA7gtmCG1htfS2AHjhhh/UU2USfsem9AwI2+RIi8GaOQwsesNEhoN5NSN1oCfFasIZ2i/uzg==|920
+}//Xxzi09ealGPcxtXYELKThywtc5tigzVQsHIQ5qtCs+Da6xzsHf0cxuEHaozSaNaqelhCgXzjj3trcVXYXgFCd7+9ZGtzC58TQA2AUU3jTtLo+CBv0MyVceTkxzYokZRDKNlnzTRGMuscS3rlg6q1rkoTIZH6G20aJcAg7hk0Y5EXjFizkfBiLwvow3TdgSY/HwUO4HMTHJvJOju9kbbU+GLCcuspiY3ENhikcfX6K4fPMQoltNtIboKRS5n0XHScctROQ1sZ5fo2tbgTMy2X+D/n3NBS+iGgMyJgyQz6/3DDSRSjkzJTUs3G2zu+Uwq1pFDvZ05nJW4qV4xcZizFopfzhV62RMJtnBPt57DWY2+G9MfpUJI9W4hOmuLkxhbXTyOdx0UJOCT20uS+rxZb5XMTqAgVr5kj00ahXeMkB0g9NsOU7jcGj1IpwK5WTIu1NjxEpjsX1cgepURrgmx9DQ4vdyWIvxDMXPensnfQ70GheWl0yipoZMSp0CBWnxpGvWvnwJphfkz3cYU9MphEFMRC/YrX/kiRZdVmzdZP3fs7YW9AeExOKyGim8PIKCOrrDHedtTDRsqEcdFwWPCV7AxUdEdHojJ1rO3Gj1dA4nHPccffiUgiupThYUTnYuDZi6EGikl8BSuJjzaGC8ZzWUrQxIbPd6kw4Z/MC+sJqswgyl41yr8+mziOmfFX9JNjcMQ4iPGGtHV99lOMFw/NRFAXE4xCao2rurtwhtbVh8uSIKQjYsREsEG8ObxlqWPbUH1i6ShVEVJCDMrEF1eekfqKuO8pcP2ws4qqVQOdcFLLsII3nABOUfx6Bh37nqGygTvud/5Uhcx5FMsYg9LSBn6sGjZP+MLTq+AsZTCVhmZFAqAUf5ZHVtIjQjDBJkxmPtdI2s6wMzwZNBSx0979NA==|920

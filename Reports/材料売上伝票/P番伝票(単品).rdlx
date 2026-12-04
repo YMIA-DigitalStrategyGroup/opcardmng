@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition">
-	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report11111111111111111111111111111111111111</dd:Name>
+	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report11111111111111111111111111111111111111111111111111111</dd:Name>
 	<Body>
 		<Height>29.7cm</Height>
 		<ReportItems>
@@ -10,8 +10,8 @@
 						<ReportItems>
 							<Table Name="Table1">
 								<Top>3.5in</Top>
-								<Left>0cm</Left>
-								<Width>19cm</Width>
+								<Left>0.25in</Left>
+								<Width>19.365cm</Width>
 								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -320,7 +320,7 @@
 																<PaddingTop>2pt</PaddingTop>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderStyle>
-																	<Left>Groove</Left>
+																	<Default>Groove</Default>
 																</BorderStyle>
 															</Style>
 															<CanGrow>true</CanGrow>
@@ -469,34 +469,33 @@
 										</TableRow>
 									</TableRows>
 								</Details>
-								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">18.81cm</dd:FixedHeight>
+								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">19.572cm</dd:FixedHeight>
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.519cm</Width>
+										<Width>3.586cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.564cm</Width>
+										<Width>4.651cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.204cm</Width>
+										<Width>4.285cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.461cm</Width>
+										<Width>2.509cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.394cm</Width>
+										<Width>1.42cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.858cm</Width>
+										<Width>2.914cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
 							<Textbox Name="TextBox10">
-								<Top>0cm</Top>
-								<Left>3.678cm</Left>
-								<Width>5.728cm</Width>
-								<Height>0.75cm</Height>
+								<Left>1.75in</Left>
+								<Width>2.2551in</Width>
+								<Height>0.2953in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -519,8 +518,8 @@
 								<Value>材料受入伝票</Value>
 							</Textbox>
 							<Textbox Name="TextBox11">
-								<Top>0.556cm</Top>
-								<Left>9.948cm</Left>
+								<Top>0.344cm</Top>
+								<Left>10.477cm</Left>
 								<Width>4.008cm</Width>
 								<Height>0.75cm</Height>
 								<Style>
@@ -544,8 +543,8 @@
 								<Value>（兼倉出伝票）</Value>
 							</Textbox>
 							<Textbox Name="TextBox12">
-								<Top>0.053cm</Top>
-								<Left>14.155cm</Left>
+								<Top>0cm</Top>
+								<Left>14.684cm</Left>
 								<Width>4.802cm</Width>
 								<Height>0.75cm</Height>
 								<Style>
@@ -570,10 +569,10 @@
 								<Value>="作成日" &amp; TODAY()</Value>
 							</Textbox>
 							<Textbox Name="TextBox13">
-								<Top>1.535cm</Top>
-								<Left>1.693cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.697cm</Height>
+								<Top>0.5in</Top>
+								<Left>0.25in</Left>
+								<Width>1.25in</Width>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -585,6 +584,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>4</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -592,13 +592,13 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields!売上先郵便番号.Value</Value>
+								<Value>=Fields.Item("売上先郵便番号").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox14">
-								<Top>2.328cm</Top>
-								<Left>2.778cm</Left>
-								<Width>6.204cm</Width>
-								<Height>0.75cm</Height>
+								<Top>0.75in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -610,6 +610,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>5</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -617,13 +618,13 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields!売上先住所.Value</Value>
+								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox15">
-								<Top>3.466cm</Top>
-								<Left>1.931cm</Left>
-								<Width>7.024cm</Width>
-								<Height>1.359cm</Height>
+								<Top>1.25in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -635,6 +636,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>6</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -642,13 +644,13 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields!売上先名称.Value</Value>
+								<Value>=Fields.Item("売上先名称").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox16">
-								<Top>1.719cm</Top>
-								<Left>12.806cm</Left>
-								<Width>5.305cm</Width>
-								<Height>2.285cm</Height>
+								<Top>0.5in</Top>
+								<Left>5.25in</Left>
+								<Width>2.4583in</Width>
+								<Height>1.0764in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -675,8 +677,8 @@
 							</Textbox>
 							<Textbox Name="TextBox17">
 								<Top>2.75in</Top>
-								<Left>0cm</Left>
-								<Width>1.5in</Width>
+								<Left>0.25in</Left>
+								<Width>3.175cm</Width>
 								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -760,7 +762,7 @@
 							<Textbox Name="TextBox20">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>4.9803in</Width>
+								<Width>5.374in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -783,12 +785,12 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields.Item("納入先名称").Value</Value>
+								<Value>=Fields!納入先名称.Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox21">
 								<Top>7.621cm</Top>
-								<Left>3.75in</Left>
-								<Width>3.7303in</Width>
+								<Left>4in</Left>
+								<Width>3.874in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -814,11 +816,11 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields.Item("納入先住所").Value</Value>
+								<Value>=Fields!納入先住所.Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox22">
 								<Top>2.5in</Top>
-								<Left>0cm</Left>
+								<Left>0.25in</Left>
 								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
@@ -846,8 +848,8 @@
 							</Textbox>
 							<Textbox Name="TextBox23">
 								<Top>2.5in</Top>
-								<Left>0.75in</Left>
-								<Width>1in</Width>
+								<Left>1in</Left>
+								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -932,7 +934,7 @@
 							<Textbox Name="TextBox26">
 								<Top>2.5in</Top>
 								<Left>3.75in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -985,12 +987,12 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields.Item("出荷予定日").Value</Value>
+								<Value>=Fields.Item("希望納期").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox28">
 								<Top>2.5in</Top>
 								<Left>5.75in</Left>
-								<Width>0.75in</Width>
+								<Width>1.1437in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1018,8 +1020,8 @@
 							<Textbox Name="TextBox29">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.25in</Height>
+								<Width>3.5cm</Width>
+								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1044,8 +1046,8 @@
 								<Value>=Fields.Item("注文番号").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox30">
-								<Top>1.75in</Top>
-								<Left>5.5in</Left>
+								<Top>1.6665in</Top>
+								<Left>6.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -1072,8 +1074,8 @@
 								<Value />
 							</Textbox>
 							<Textbox Name="TextBox31">
-								<Top>1.75in</Top>
-								<Left>6in</Left>
+								<Top>1.6665in</Top>
+								<Left>6.7083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -1100,8 +1102,8 @@
 								<Value />
 							</Textbox>
 							<Textbox Name="TextBox32">
-								<Top>1.75in</Top>
-								<Left>6.5in</Left>
+								<Top>1.6665in</Top>
+								<Left>7.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -1127,10 +1129,61 @@
 </ReportStyle></Custom>
 								<Value />
 							</Textbox>
+							<Textbox Name="TextBox159">
+								<Top>1.75in</Top>
+								<Left>2in</Left>
+								<Width>1.75in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+								</Style>
+								<ZIndex>25</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<Value>=("(" &amp; Fields.Item("売上先コード").Value) &amp; ")"</Value>
+							</Textbox>
+							<Textbox Name="TextBox160">
+								<Top>0cm</Top>
+								<Left>0cm</Left>
+								<Width>2.5cm</Width>
+								<Height>0.75cm</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>#f44336</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+									<VerticalAlign>Middle</VerticalAlign>
+								</Style>
+								<ZIndex>26</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<Value>=(("IIF(" &amp; Fields.Item("販売金額").Value) &amp; "&lt;0,"赤伝","")")</Value>
+							</Textbox>
 							<Textbox Name="TextBox1">
 								<Top>3in</Top>
 								<Left>2.5in</Left>
-								<Width>1.25in</Width>
+								<Width>1.5in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1144,13 +1197,11 @@
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
 									<BorderStyle>
-										<Bottom>Groove</Bottom>
-										<Left>Groove</Left>
+										<Default>Groove</Default>
 										<Right>None</Right>
-										<Top>Groove</Top>
 									</BorderStyle>
 								</Style>
-								<ZIndex>24</ZIndex>
+								<ZIndex>27</ZIndex>
 								<Custom><ReportStyle>
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
@@ -1161,18 +1212,17 @@
 						<PaperOrientation>Portrait</PaperOrientation>
 						<Width>21cm</Width>
 						<Height>29.7cm</Height>
-						<LeftMargin>1cm</LeftMargin>
-						<TopMargin>1cm</TopMargin>
-						<RightMargin>1cm</RightMargin>
-						<BottomMargin>1cm</BottomMargin>
+						<LeftMargin>0.5cm</LeftMargin>
+						<TopMargin>0.5cm</TopMargin>
+						<RightMargin>0.5cm</RightMargin>
+						<BottomMargin>0.5cm</BottomMargin>
 					</Page>
 					<Page>
 						<ReportItems>
-							<Textbox Name="TextBox92">
-								<Top>0cm</Top>
-								<Left>3.678cm</Left>
-								<Width>5.728cm</Width>
-								<Height>0.75cm</Height>
+							<Textbox Name="TextBox90">
+								<Left>1.75in</Left>
+								<Width>2.2551in</Width>
+								<Height>0.2953in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1195,18 +1245,18 @@
 								<DataElementName>TextBox10</DataElementName>
 								<Value>材料受入伝票</Value>
 							</Textbox>
-							<Textbox Name="TextBox93">
-								<Top>0.556cm</Top>
-								<Left>9.948cm</Left>
+							<Textbox Name="TextBox91">
+								<Top>0.344cm</Top>
+								<Left>10.477cm</Left>
 								<Width>4.008cm</Width>
 								<Height>0.75cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-									<FontSize>11pt</FontSize>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
 									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-									<FontWeight>700</FontWeight>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
 									<PaddingBottom>2pt</PaddingBottom>
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
@@ -1221,9 +1271,9 @@
 								<DataElementName>TextBox11</DataElementName>
 								<Value>（控）</Value>
 							</Textbox>
-							<Textbox Name="TextBox94">
-								<Top>0.053cm</Top>
-								<Left>14.155cm</Left>
+							<Textbox Name="TextBox92">
+								<Top>0cm</Top>
+								<Left>14.684cm</Left>
 								<Width>4.802cm</Width>
 								<Height>0.75cm</Height>
 								<Style>
@@ -1248,11 +1298,11 @@
 								<DataElementName>TextBox12</DataElementName>
 								<Value>="作成日" &amp; TODAY()</Value>
 							</Textbox>
-							<Textbox Name="TextBox95">
-								<Top>1.535cm</Top>
-								<Left>1.693cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.697cm</Height>
+							<Textbox Name="TextBox93">
+								<Top>0.5in</Top>
+								<Left>0.25in</Left>
+								<Width>1.25in</Width>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1264,6 +1314,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>4</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -1272,13 +1323,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox13</DataElementName>
-								<Value>=Fields!売上先郵便番号.Value</Value>
+								<Value>=Fields.Item("売上先郵便番号").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox96">
-								<Top>2.328cm</Top>
-								<Left>2.778cm</Left>
-								<Width>6.204cm</Width>
-								<Height>0.75cm</Height>
+							<Textbox Name="TextBox94">
+								<Top>0.75in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1290,6 +1341,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>5</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -1298,13 +1350,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox14</DataElementName>
-								<Value>=Fields!売上先住所.Value</Value>
+								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox97">
-								<Top>3.466cm</Top>
-								<Left>1.931cm</Left>
-								<Width>7.024cm</Width>
-								<Height>1.359cm</Height>
+							<Textbox Name="TextBox95">
+								<Top>1.25in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1316,6 +1368,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>6</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -1324,13 +1377,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox15</DataElementName>
-								<Value>=Fields!売上先名称.Value</Value>
+								<Value>=Fields.Item("売上先名称").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox98">
-								<Top>1.719cm</Top>
-								<Left>12.806cm</Left>
-								<Width>5.305cm</Width>
-								<Height>2.285cm</Height>
+							<Textbox Name="TextBox96">
+								<Top>0.5in</Top>
+								<Left>5.25in</Left>
+								<Width>2.4583in</Width>
+								<Height>1.0764in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1356,9 +1409,9 @@
   YMIアジア株式会社
       0978-68-0890</Value>
 							</Textbox>
-							<Textbox Name="TextBox99">
+							<Textbox Name="TextBox97">
 								<Top>2.75in</Top>
-								<Left>0cm</Left>
+								<Left>0.635cm</Left>
 								<Width>1.5in</Width>
 								<Height>0.5in</Height>
 								<Style>
@@ -1385,10 +1438,10 @@
 								<DataElementName>TextBox17</DataElementName>
 								<Value>送り先</Value>
 							</Textbox>
-							<Textbox Name="TextBox100">
+							<Textbox Name="TextBox98">
 								<Top>2.75in</Top>
 								<Left>1.5in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1414,10 +1467,10 @@
 								<DataElementName>TextBox18</DataElementName>
 								<Value>名称</Value>
 							</Textbox>
-							<Textbox Name="TextBox101">
+							<Textbox Name="TextBox99">
 								<Top>3in</Top>
 								<Left>1.5in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1443,10 +1496,10 @@
 								<DataElementName>TextBox19</DataElementName>
 								<Value>住所</Value>
 							</Textbox>
-							<Textbox Name="TextBox102">
+							<Textbox Name="TextBox100">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>4.9803in</Width>
+								<Width>5.374in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1470,12 +1523,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox20</DataElementName>
-								<Value>=Fields.Item("納入先名称").Value</Value>
+								<Value>=Fields!納入先名称.Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox103">
+							<Textbox Name="TextBox101">
 								<Top>7.621cm</Top>
-								<Left>3.75in</Left>
-								<Width>3.7303in</Width>
+								<Left>4in</Left>
+								<Width>3.874in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1490,6 +1543,9 @@
 									<PaddingTop>2pt</PaddingTop>
 									<BorderStyle>
 										<Default>Groove</Default>
+										<Bottom>Groove</Bottom>
+										<Right>Groove</Right>
+										<Top>Groove</Top>
 									</BorderStyle>
 								</Style>
 								<ZIndex>12</ZIndex>
@@ -1499,11 +1555,11 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox21</DataElementName>
-								<Value>=Fields.Item("納入先住所").Value</Value>
+								<Value>=Fields!納入先住所.Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox104">
+							<Textbox Name="TextBox102">
 								<Top>2.5in</Top>
-								<Left>0cm</Left>
+								<Left>0.635cm</Left>
 								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
@@ -1530,10 +1586,10 @@
 								<DataElementName>TextBox22</DataElementName>
 								<Value>伝種</Value>
 							</Textbox>
-							<Textbox Name="TextBox105">
+							<Textbox Name="TextBox103">
 								<Top>2.5in</Top>
-								<Left>0.75in</Left>
-								<Width>1in</Width>
+								<Left>1in</Left>
+								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1559,10 +1615,10 @@
 								<DataElementName>TextBox23</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox106">
+							<Textbox Name="TextBox104">
 								<Top>2.5in</Top>
 								<Left>1.75in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1588,7 +1644,7 @@
 								<DataElementName>TextBox24</DataElementName>
 								<Value>受注日</Value>
 							</Textbox>
-							<Textbox Name="TextBox107">
+							<Textbox Name="TextBox105">
 								<Top>2.5in</Top>
 								<Left>2.75in</Left>
 								<Width>1in</Width>
@@ -1618,10 +1674,10 @@
 								<DataElementName>TextBox25</DataElementName>
 								<Value>=Fields.Item("受注日").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox108">
+							<Textbox Name="TextBox106">
 								<Top>2.5in</Top>
 								<Left>3.75in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1648,7 +1704,7 @@
 								<DataElementName>TextBox26</DataElementName>
 								<Value>出荷予定日</Value>
 							</Textbox>
-							<Textbox Name="TextBox109">
+							<Textbox Name="TextBox107">
 								<Top>2.5in</Top>
 								<Left>4.75in</Left>
 								<Width>1in</Width>
@@ -1676,12 +1732,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox27</DataElementName>
-								<Value>=Fields.Item("出荷予定日").Value</Value>
+								<Value>=Fields.Item("希望納期").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox110">
+							<Textbox Name="TextBox108">
 								<Top>2.5in</Top>
 								<Left>5.75in</Left>
-								<Width>0.75in</Width>
+								<Width>1.1437in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1707,11 +1763,11 @@
 								<DataElementName>TextBox28</DataElementName>
 								<Value>注文No.</Value>
 							</Textbox>
-							<Textbox Name="TextBox111">
+							<Textbox Name="TextBox109">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.25in</Height>
+								<Width>3.5cm</Width>
+								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1736,9 +1792,9 @@
 								<DataElementName>TextBox29</DataElementName>
 								<Value>=Fields.Item("注文番号").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox112">
-								<Top>1.75in</Top>
-								<Left>5.5in</Left>
+							<Textbox Name="TextBox110">
+								<Top>1.6665in</Top>
+								<Left>6.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -1765,9 +1821,9 @@
 								<DataElementName>TextBox30</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox113">
-								<Top>1.75in</Top>
-								<Left>6in</Left>
+							<Textbox Name="TextBox111">
+								<Top>1.6665in</Top>
+								<Left>6.7083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -1794,9 +1850,9 @@
 								<DataElementName>TextBox31</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox114">
-								<Top>1.75in</Top>
-								<Left>6.5in</Left>
+							<Textbox Name="TextBox112">
+								<Top>1.6665in</Top>
+								<Left>7.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -1823,10 +1879,63 @@
 								<DataElementName>TextBox32</DataElementName>
 								<Value />
 							</Textbox>
+							<Textbox Name="TextBox113">
+								<Top>1.75in</Top>
+								<Left>2in</Left>
+								<Width>1.75in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+								</Style>
+								<ZIndex>25</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<DataElementName>TextBox159</DataElementName>
+								<Value>=("(" &amp; Fields.Item("売上先コード").Value) &amp; ")"</Value>
+							</Textbox>
+							<Textbox Name="TextBox114">
+								<Top>0cm</Top>
+								<Left>0cm</Left>
+								<Width>2.5cm</Width>
+								<Height>0.75cm</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>#f44336</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+									<VerticalAlign>Middle</VerticalAlign>
+								</Style>
+								<ZIndex>26</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<DataElementName>TextBox160</DataElementName>
+								<Value>=(("IIF(" &amp; Fields.Item("販売金額").Value) &amp; "&lt;0,"赤伝","")")</Value>
+							</Textbox>
 							<Textbox Name="TextBox115">
 								<Top>3in</Top>
 								<Left>2.5in</Left>
-								<Width>1.25in</Width>
+								<Width>1.5in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1841,19 +1950,22 @@
 									<PaddingTop>2pt</PaddingTop>
 									<BorderStyle>
 										<Default>Groove</Default>
+										<Right>None</Right>
 									</BorderStyle>
 								</Style>
-								<ZIndex>24</ZIndex>
+								<ZIndex>27</ZIndex>
 								<Custom><ReportStyle>
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
+								<DataElementName>TextBox1</DataElementName>
 								<Value>=Fields!納入先郵便番号.Value</Value>
 							</Textbox>
 							<Table Name="Table2">
 								<Top>3.5in</Top>
-								<Width>19cm</Width>
-								<Height>3.175cm</Height>
+								<Left>0.25in</Left>
+								<Width>19.365cm</Width>
+								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
@@ -1864,7 +1976,7 @@
 										<Default>Solid</Default>
 									</BorderStyle>
 								</Style>
-								<ZIndex>25</ZIndex>
+								<ZIndex>28</ZIndex>
 								<Custom><ReportStyle>
 	<StyleId>c728fbbc-6ae5-47bd-8e20-d710772a5858</StyleId>
 	<StyleName>Light Style 1 Accent 1</StyleName>
@@ -1875,7 +1987,7 @@
 									<RepeatOnNewPage>true</RepeatOnNewPage>
 									<TableRows>
 										<TableRow>
-											<Height>0.794cm</Height>
+											<Height>1.085cm</Height>
 											<TableCells>
 												<TableCell>
 													<ReportItems>
@@ -1900,7 +2012,8 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox4</DataElementName>
-															<Value>工事番号</Value>
+															<Value>工事番号
+伝票番号</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
@@ -1927,7 +2040,8 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox5</DataElementName>
-															<Value>部品番号</Value>
+															<Value>部品番号
+ロケーション</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
@@ -1954,7 +2068,8 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox6</DataElementName>
-															<Value>部品名称</Value>
+															<Value>部品名称
+規格・寸法</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
@@ -2035,174 +2150,8 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox44</DataElementName>
-															<Value>単価</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-											</TableCells>
-										</TableRow>
-										<TableRow>
-											<Height>0.794cm</Height>
-											<TableCells>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox122">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox45</DataElementName>
-															<Value>伝票番号</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox123">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox46</DataElementName>
-															<Value>ロケーション</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox124">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox47</DataElementName>
-															<Value>規格・寸法</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox125">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox48</DataElementName>
-															<Value />
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox126">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox49</DataElementName>
-															<Value />
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox127">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox50</DataElementName>
-															<Value>金額</Value>
+															<Value>単価
+金額</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
@@ -2217,7 +2166,7 @@
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox128">
+														<Textbox Name="TextBox122">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2241,7 +2190,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox129">
+														<Textbox Name="TextBox123">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2265,7 +2214,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox130">
+														<Textbox Name="TextBox124">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2290,7 +2239,7 @@
 												<TableCell>
 													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox131">
+														<Textbox Name="TextBox125">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2318,7 +2267,7 @@
 												<TableCell>
 													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox132">
+														<Textbox Name="TextBox126">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2331,7 +2280,7 @@
 																<PaddingTop>2pt</PaddingTop>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderStyle>
-																	<Left>Groove</Left>
+																	<Default>Groove</Default>
 																</BorderStyle>
 															</Style>
 															<CanGrow>true</CanGrow>
@@ -2342,7 +2291,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox133">
+														<Textbox Name="TextBox127">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2374,7 +2323,7 @@
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox137">
+														<Textbox Name="TextBox128">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2400,7 +2349,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox138">
+														<Textbox Name="TextBox129">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2425,7 +2374,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox139">
+														<Textbox Name="TextBox130">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2450,7 +2399,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox140">
+														<Textbox Name="TextBox131">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -2480,26 +2429,26 @@
 										</TableRow>
 									</TableRows>
 								</Details>
-								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">18.441cm</dd:FixedHeight>
+								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">19.685cm</dd:FixedHeight>
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.519cm</Width>
+										<Width>3.586cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.564cm</Width>
+										<Width>4.651cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.204cm</Width>
+										<Width>4.284cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.461cm</Width>
+										<Width>2.509cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.394cm</Width>
+										<Width>1.42cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.858cm</Width>
+										<Width>2.915cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
@@ -2507,18 +2456,17 @@
 						<PaperOrientation>Portrait</PaperOrientation>
 						<Width>21cm</Width>
 						<Height>29.7cm</Height>
-						<LeftMargin>1cm</LeftMargin>
-						<TopMargin>1cm</TopMargin>
-						<RightMargin>1cm</RightMargin>
-						<BottomMargin>1cm</BottomMargin>
+						<LeftMargin>0.5cm</LeftMargin>
+						<TopMargin>0.5cm</TopMargin>
+						<RightMargin>0.5cm</RightMargin>
+						<BottomMargin>0.5cm</BottomMargin>
 					</Page>
 					<Page>
 						<ReportItems>
-							<Textbox Name="TextBox68">
-								<Top>0cm</Top>
-								<Left>3.678cm</Left>
-								<Width>5.728cm</Width>
-								<Height>0.75cm</Height>
+							<Textbox Name="TextBox64">
+								<Left>1.75in</Left>
+								<Width>2.2551in</Width>
+								<Height>0.2953in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -2541,9 +2489,9 @@
 								<DataElementName>TextBox10</DataElementName>
 								<Value>納品書</Value>
 							</Textbox>
-							<Textbox Name="TextBox70">
-								<Top>0.053cm</Top>
-								<Left>14.155cm</Left>
+							<Textbox Name="TextBox66">
+								<Top>0cm</Top>
+								<Left>14.684cm</Left>
 								<Width>4.802cm</Width>
 								<Height>0.75cm</Height>
 								<Style>
@@ -2568,11 +2516,11 @@
 								<DataElementName>TextBox12</DataElementName>
 								<Value>="作成日" &amp; TODAY()</Value>
 							</Textbox>
-							<Textbox Name="TextBox71">
-								<Top>1.535cm</Top>
-								<Left>1.693cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.697cm</Height>
+							<Textbox Name="TextBox67">
+								<Top>0.5in</Top>
+								<Left>0.25in</Left>
+								<Width>1.25in</Width>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -2584,6 +2532,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>4</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -2592,13 +2541,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox13</DataElementName>
-								<Value>=Fields!売上先郵便番号.Value</Value>
+								<Value>=Fields.Item("売上先郵便番号").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox72">
-								<Top>2.328cm</Top>
-								<Left>2.778cm</Left>
-								<Width>6.204cm</Width>
-								<Height>0.75cm</Height>
+							<Textbox Name="TextBox68">
+								<Top>0.75in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -2610,6 +2559,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>5</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -2618,13 +2568,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox14</DataElementName>
-								<Value>=Fields!売上先住所.Value</Value>
+								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox73">
-								<Top>3.466cm</Top>
-								<Left>1.931cm</Left>
-								<Width>7.024cm</Width>
-								<Height>1.359cm</Height>
+							<Textbox Name="TextBox69">
+								<Top>1.25in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -2636,6 +2586,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>6</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -2644,13 +2595,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox15</DataElementName>
-								<Value>=Fields!売上先名称.Value</Value>
+								<Value>=Fields.Item("売上先名称").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox74">
-								<Top>1.719cm</Top>
-								<Left>12.806cm</Left>
-								<Width>5.305cm</Width>
-								<Height>2.285cm</Height>
+							<Textbox Name="TextBox70">
+								<Top>0.5in</Top>
+								<Left>5.25in</Left>
+								<Width>2.4583in</Width>
+								<Height>1.0764in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -2676,10 +2627,10 @@
   YMIアジア株式会社
       0978-68-0890</Value>
 							</Textbox>
-							<Textbox Name="TextBox75">
+							<Textbox Name="TextBox71">
 								<Top>2.75in</Top>
-								<Left>0cm</Left>
-								<Width>1.5in</Width>
+								<Left>0.635cm</Left>
+								<Width>1.25in</Width>
 								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2705,10 +2656,10 @@
 								<DataElementName>TextBox17</DataElementName>
 								<Value>送り先</Value>
 							</Textbox>
-							<Textbox Name="TextBox76">
+							<Textbox Name="TextBox72">
 								<Top>2.75in</Top>
 								<Left>1.5in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2734,10 +2685,10 @@
 								<DataElementName>TextBox18</DataElementName>
 								<Value>名称</Value>
 							</Textbox>
-							<Textbox Name="TextBox77">
+							<Textbox Name="TextBox73">
 								<Top>3in</Top>
 								<Left>1.5in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2763,10 +2714,10 @@
 								<DataElementName>TextBox19</DataElementName>
 								<Value>住所</Value>
 							</Textbox>
-							<Textbox Name="TextBox78">
+							<Textbox Name="TextBox74">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>4.9803in</Width>
+								<Width>5.374in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2790,12 +2741,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox20</DataElementName>
-								<Value>=Fields.Item("納入先名称").Value</Value>
+								<Value>=Fields!納入先名称.Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox79">
+							<Textbox Name="TextBox75">
 								<Top>7.621cm</Top>
-								<Left>3.75in</Left>
-								<Width>3.7303in</Width>
+								<Left>4in</Left>
+								<Width>3.874in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2810,6 +2761,9 @@
 									<PaddingTop>2pt</PaddingTop>
 									<BorderStyle>
 										<Default>Groove</Default>
+										<Bottom>Groove</Bottom>
+										<Right>Groove</Right>
+										<Top>Groove</Top>
 									</BorderStyle>
 								</Style>
 								<ZIndex>12</ZIndex>
@@ -2819,11 +2773,11 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox21</DataElementName>
-								<Value>=Fields.Item("納入先住所").Value</Value>
+								<Value>=Fields!納入先住所.Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox80">
+							<Textbox Name="TextBox76">
 								<Top>2.5in</Top>
-								<Left>0cm</Left>
+								<Left>0.635cm</Left>
 								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
@@ -2850,10 +2804,10 @@
 								<DataElementName>TextBox22</DataElementName>
 								<Value>伝種</Value>
 							</Textbox>
-							<Textbox Name="TextBox81">
+							<Textbox Name="TextBox77">
 								<Top>2.5in</Top>
-								<Left>0.75in</Left>
-								<Width>1in</Width>
+								<Left>1in</Left>
+								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2879,10 +2833,10 @@
 								<DataElementName>TextBox23</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox82">
+							<Textbox Name="TextBox78">
 								<Top>2.5in</Top>
 								<Left>1.75in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2908,7 +2862,7 @@
 								<DataElementName>TextBox24</DataElementName>
 								<Value>受注日</Value>
 							</Textbox>
-							<Textbox Name="TextBox83">
+							<Textbox Name="TextBox79">
 								<Top>2.5in</Top>
 								<Left>2.75in</Left>
 								<Width>1in</Width>
@@ -2938,10 +2892,10 @@
 								<DataElementName>TextBox25</DataElementName>
 								<Value>=Fields.Item("受注日").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox84">
+							<Textbox Name="TextBox80">
 								<Top>2.5in</Top>
 								<Left>3.75in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2968,7 +2922,7 @@
 								<DataElementName>TextBox26</DataElementName>
 								<Value>出荷予定日</Value>
 							</Textbox>
-							<Textbox Name="TextBox85">
+							<Textbox Name="TextBox81">
 								<Top>2.5in</Top>
 								<Left>4.75in</Left>
 								<Width>1in</Width>
@@ -2996,12 +2950,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox27</DataElementName>
-								<Value>=Fields.Item("出荷予定日").Value</Value>
+								<Value>=Fields.Item("希望納期").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox86">
+							<Textbox Name="TextBox82">
 								<Top>2.5in</Top>
 								<Left>5.75in</Left>
-								<Width>0.75in</Width>
+								<Width>1.1437in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -3027,11 +2981,11 @@
 								<DataElementName>TextBox28</DataElementName>
 								<Value>注文No.</Value>
 							</Textbox>
-							<Textbox Name="TextBox87">
+							<Textbox Name="TextBox83">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.25in</Height>
+								<Width>3.5cm</Width>
+								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3056,9 +3010,9 @@
 								<DataElementName>TextBox29</DataElementName>
 								<Value>=Fields.Item("注文番号").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox88">
-								<Top>1.75in</Top>
-								<Left>5.5in</Left>
+							<Textbox Name="TextBox84">
+								<Top>1.6665in</Top>
+								<Left>6.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -3085,9 +3039,9 @@
 								<DataElementName>TextBox30</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox89">
-								<Top>1.75in</Top>
-								<Left>6in</Left>
+							<Textbox Name="TextBox85">
+								<Top>1.6665in</Top>
+								<Left>6.7083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -3114,9 +3068,9 @@
 								<DataElementName>TextBox31</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox90">
-								<Top>1.75in</Top>
-								<Left>6.5in</Left>
+							<Textbox Name="TextBox86">
+								<Top>1.6665in</Top>
+								<Left>7.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -3143,10 +3097,63 @@
 								<DataElementName>TextBox32</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox91">
+							<Textbox Name="TextBox87">
+								<Top>1.75in</Top>
+								<Left>2in</Left>
+								<Width>1.75in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+								</Style>
+								<ZIndex>25</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<DataElementName>TextBox159</DataElementName>
+								<Value>=("(" &amp; Fields.Item("売上先コード").Value) &amp; ")"</Value>
+							</Textbox>
+							<Textbox Name="TextBox88">
+								<Top>0cm</Top>
+								<Left>0cm</Left>
+								<Width>2.5cm</Width>
+								<Height>0.75cm</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>#f44336</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+									<VerticalAlign>Middle</VerticalAlign>
+								</Style>
+								<ZIndex>26</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<DataElementName>TextBox160</DataElementName>
+								<Value>=(("IIF(" &amp; Fields.Item("販売金額").Value) &amp; "&lt;0,"赤伝","")")</Value>
+							</Textbox>
+							<Textbox Name="TextBox89">
 								<Top>3in</Top>
 								<Left>2.5in</Left>
-								<Width>1.25in</Width>
+								<Width>1.5in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -3161,20 +3168,22 @@
 									<PaddingTop>2pt</PaddingTop>
 									<BorderStyle>
 										<Default>Groove</Default>
+										<Right>None</Right>
 									</BorderStyle>
 								</Style>
-								<ZIndex>24</ZIndex>
+								<ZIndex>27</ZIndex>
 								<Custom><ReportStyle>
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
+								<DataElementName>TextBox1</DataElementName>
 								<Value>=Fields!納入先郵便番号.Value</Value>
 							</Textbox>
 							<Table Name="Table3">
 								<Top>3.5in</Top>
-								<Left>0cm</Left>
-								<Width>19cm</Width>
-								<Height>3.175cm</Height>
+								<Left>0.25in</Left>
+								<Width>19.365cm</Width>
+								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
@@ -3185,7 +3194,7 @@
 										<Default>Solid</Default>
 									</BorderStyle>
 								</Style>
-								<ZIndex>25</ZIndex>
+								<ZIndex>28</ZIndex>
 								<Custom><ReportStyle>
 	<StyleId>c728fbbc-6ae5-47bd-8e20-d710772a5858</StyleId>
 	<StyleName>Light Style 1 Accent 1</StyleName>
@@ -3196,11 +3205,11 @@
 									<RepeatOnNewPage>true</RepeatOnNewPage>
 									<TableRows>
 										<TableRow>
-											<Height>0.794cm</Height>
+											<Height>1.085cm</Height>
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox141">
+														<Textbox Name="TextBox132">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3221,13 +3230,14 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox4</DataElementName>
-															<Value>工事番号</Value>
+															<Value>工事番号
+伝票番号</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox142">
+														<Textbox Name="TextBox133">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3248,13 +3258,14 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox5</DataElementName>
-															<Value>部品番号</Value>
+															<Value>部品番号
+ロケーション</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox143">
+														<Textbox Name="TextBox137">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3275,13 +3286,14 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox6</DataElementName>
-															<Value>部品名称</Value>
+															<Value>部品名称
+規格・寸法</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox144">
+														<Textbox Name="TextBox138">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3308,7 +3320,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox145">
+														<Textbox Name="TextBox139">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3335,7 +3347,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox146">
+														<Textbox Name="TextBox140">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3356,174 +3368,8 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox44</DataElementName>
-															<Value>単価</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-											</TableCells>
-										</TableRow>
-										<TableRow>
-											<Height>0.794cm</Height>
-											<TableCells>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox147">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox45</DataElementName>
-															<Value>伝票番号</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox148">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox46</DataElementName>
-															<Value>ロケーション</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox149">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox47</DataElementName>
-															<Value>規格・寸法</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox150">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox48</DataElementName>
-															<Value />
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox151">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox49</DataElementName>
-															<Value />
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox152">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox50</DataElementName>
-															<Value>金額</Value>
+															<Value>単価
+金額</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
@@ -3538,7 +3384,7 @@
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox153">
+														<Textbox Name="TextBox141">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3562,7 +3408,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox154">
+														<Textbox Name="TextBox142">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3586,7 +3432,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox155">
+														<Textbox Name="TextBox143">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3611,7 +3457,7 @@
 												<TableCell>
 													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox156">
+														<Textbox Name="TextBox144">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3639,7 +3485,7 @@
 												<TableCell>
 													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox157">
+														<Textbox Name="TextBox145">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3652,7 +3498,7 @@
 																<PaddingTop>2pt</PaddingTop>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderStyle>
-																	<Left>Groove</Left>
+																	<Default>Groove</Default>
 																</BorderStyle>
 															</Style>
 															<CanGrow>true</CanGrow>
@@ -3663,7 +3509,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox158">
+														<Textbox Name="TextBox146">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3695,7 +3541,7 @@
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox159">
+														<Textbox Name="TextBox147">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3721,7 +3567,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox160">
+														<Textbox Name="TextBox148">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3746,7 +3592,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox161">
+														<Textbox Name="TextBox149">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3771,7 +3617,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox162">
+														<Textbox Name="TextBox150">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -3801,26 +3647,26 @@
 										</TableRow>
 									</TableRows>
 								</Details>
-								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">18.441cm</dd:FixedHeight>
+								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">19.687cm</dd:FixedHeight>
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.519cm</Width>
+										<Width>3.586cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.564cm</Width>
+										<Width>4.651cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.204cm</Width>
+										<Width>4.285cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.461cm</Width>
+										<Width>2.509cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.394cm</Width>
+										<Width>1.42cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.858cm</Width>
+										<Width>2.914cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
@@ -3828,18 +3674,17 @@
 						<PaperOrientation>Portrait</PaperOrientation>
 						<Width>21cm</Width>
 						<Height>29.7cm</Height>
-						<LeftMargin>1cm</LeftMargin>
-						<TopMargin>1cm</TopMargin>
-						<RightMargin>1cm</RightMargin>
-						<BottomMargin>1cm</BottomMargin>
+						<LeftMargin>0.5cm</LeftMargin>
+						<TopMargin>0.5cm</TopMargin>
+						<RightMargin>0.5cm</RightMargin>
+						<BottomMargin>0.5cm</BottomMargin>
 					</Page>
 					<Page>
 						<ReportItems>
 							<Textbox Name="TextBox2">
-								<Top>0cm</Top>
-								<Left>3.678cm</Left>
-								<Width>5.728cm</Width>
-								<Height>0.75cm</Height>
+								<Left>1.75in</Left>
+								<Width>2.2551in</Width>
+								<Height>0.2953in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3863,8 +3708,8 @@
 								<Value>受領書</Value>
 							</Textbox>
 							<Textbox Name="TextBox7">
-								<Top>0.053cm</Top>
-								<Left>14.155cm</Left>
+								<Top>0cm</Top>
+								<Left>14.684cm</Left>
 								<Width>4.802cm</Width>
 								<Height>0.75cm</Height>
 								<Style>
@@ -3890,10 +3735,10 @@
 								<Value>="作成日" &amp; TODAY()</Value>
 							</Textbox>
 							<Textbox Name="TextBox8">
-								<Top>1.535cm</Top>
-								<Left>1.693cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.697cm</Height>
+								<Top>0.5in</Top>
+								<Left>0.25in</Left>
+								<Width>1.25in</Width>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3905,6 +3750,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>4</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -3913,13 +3759,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox13</DataElementName>
-								<Value>=Fields!売上先郵便番号.Value</Value>
+								<Value>=Fields.Item("売上先郵便番号").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox9">
-								<Top>2.328cm</Top>
-								<Left>2.778cm</Left>
-								<Width>6.204cm</Width>
-								<Height>0.75cm</Height>
+								<Top>0.75in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3931,6 +3777,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>5</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -3939,13 +3786,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox14</DataElementName>
-								<Value>=Fields!売上先住所.Value</Value>
+								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox36">
-								<Top>3.466cm</Top>
-								<Left>1.931cm</Left>
-								<Width>7.024cm</Width>
-								<Height>1.359cm</Height>
+								<Top>1.25in</Top>
+								<Left>0.25in</Left>
+								<Width>3.5in</Width>
+								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3957,6 +3804,7 @@
 									<PaddingLeft>2pt</PaddingLeft>
 									<PaddingRight>2pt</PaddingRight>
 									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Left</TextAlign>
 								</Style>
 								<ZIndex>6</ZIndex>
 								<CanGrow>true</CanGrow>
@@ -3965,13 +3813,13 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox15</DataElementName>
-								<Value>=Fields!売上先名称.Value</Value>
+								<Value>=Fields.Item("売上先名称").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox37">
-								<Top>1.719cm</Top>
-								<Left>12.806cm</Left>
-								<Width>5.305cm</Width>
-								<Height>2.285cm</Height>
+								<Top>0.5in</Top>
+								<Left>5.25in</Left>
+								<Width>2.4583in</Width>
+								<Height>1.0764in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3997,10 +3845,10 @@
   YMIアジア株式会社
       0978-68-0890</Value>
 							</Textbox>
-							<Textbox Name="TextBox51">
+							<Textbox Name="TextBox45">
 								<Top>2.75in</Top>
-								<Left>0cm</Left>
-								<Width>1.5in</Width>
+								<Left>0.635cm</Left>
+								<Width>1.25in</Width>
 								<Height>0.5in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4026,10 +3874,10 @@
 								<DataElementName>TextBox17</DataElementName>
 								<Value>送り先</Value>
 							</Textbox>
-							<Textbox Name="TextBox52">
+							<Textbox Name="TextBox46">
 								<Top>2.75in</Top>
 								<Left>1.5in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4055,10 +3903,10 @@
 								<DataElementName>TextBox18</DataElementName>
 								<Value>名称</Value>
 							</Textbox>
-							<Textbox Name="TextBox53">
+							<Textbox Name="TextBox47">
 								<Top>3in</Top>
 								<Left>1.5in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4084,10 +3932,10 @@
 								<DataElementName>TextBox19</DataElementName>
 								<Value>住所</Value>
 							</Textbox>
-							<Textbox Name="TextBox54">
+							<Textbox Name="TextBox48">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>4.9803in</Width>
+								<Width>5.374in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4111,12 +3959,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox20</DataElementName>
-								<Value>=Fields.Item("納入先名称").Value</Value>
+								<Value>=Fields!納入先名称.Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox55">
+							<Textbox Name="TextBox49">
 								<Top>7.621cm</Top>
-								<Left>3.75in</Left>
-								<Width>3.7303in</Width>
+								<Left>4in</Left>
+								<Width>3.874in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4131,6 +3979,9 @@
 									<PaddingTop>2pt</PaddingTop>
 									<BorderStyle>
 										<Default>Groove</Default>
+										<Bottom>Groove</Bottom>
+										<Right>Groove</Right>
+										<Top>Groove</Top>
 									</BorderStyle>
 								</Style>
 								<ZIndex>12</ZIndex>
@@ -4140,11 +3991,11 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox21</DataElementName>
-								<Value>=Fields.Item("納入先住所").Value</Value>
+								<Value>=Fields!納入先住所.Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox56">
+							<Textbox Name="TextBox50">
 								<Top>2.5in</Top>
-								<Left>0cm</Left>
+								<Left>0.635cm</Left>
 								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
@@ -4171,10 +4022,10 @@
 								<DataElementName>TextBox22</DataElementName>
 								<Value>伝種</Value>
 							</Textbox>
-							<Textbox Name="TextBox57">
+							<Textbox Name="TextBox51">
 								<Top>2.5in</Top>
-								<Left>0.75in</Left>
-								<Width>1in</Width>
+								<Left>1in</Left>
+								<Width>0.75in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4200,10 +4051,10 @@
 								<DataElementName>TextBox23</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox58">
+							<Textbox Name="TextBox52">
 								<Top>2.5in</Top>
 								<Left>1.75in</Left>
-								<Width>1in</Width>
+								<Width>1.3937in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4229,7 +4080,7 @@
 								<DataElementName>TextBox24</DataElementName>
 								<Value>受注日</Value>
 							</Textbox>
-							<Textbox Name="TextBox59">
+							<Textbox Name="TextBox53">
 								<Top>2.5in</Top>
 								<Left>2.75in</Left>
 								<Width>1in</Width>
@@ -4259,7 +4110,7 @@
 								<DataElementName>TextBox25</DataElementName>
 								<Value>=Fields.Item("受注日").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox60">
+							<Textbox Name="TextBox54">
 								<Top>2.5in</Top>
 								<Left>3.75in</Left>
 								<Width>1in</Width>
@@ -4289,7 +4140,7 @@
 								<DataElementName>TextBox26</DataElementName>
 								<Value>出荷予定日</Value>
 							</Textbox>
-							<Textbox Name="TextBox61">
+							<Textbox Name="TextBox55">
 								<Top>2.5in</Top>
 								<Left>4.75in</Left>
 								<Width>1in</Width>
@@ -4317,9 +4168,9 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox27</DataElementName>
-								<Value>=Fields.Item("出荷予定日").Value</Value>
+								<Value>=Fields.Item("希望納期").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox62">
+							<Textbox Name="TextBox56">
 								<Top>2.5in</Top>
 								<Left>5.75in</Left>
 								<Width>0.75in</Width>
@@ -4348,11 +4199,11 @@
 								<DataElementName>TextBox28</DataElementName>
 								<Value>注文No.</Value>
 							</Textbox>
-							<Textbox Name="TextBox63">
+							<Textbox Name="TextBox57">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>2.5cm</Width>
-								<Height>0.25in</Height>
+								<Width>3.5cm</Width>
+								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -4377,9 +4228,9 @@
 								<DataElementName>TextBox29</DataElementName>
 								<Value>=Fields.Item("注文番号").Value</Value>
 							</Textbox>
-							<Textbox Name="TextBox64">
-								<Top>1.75in</Top>
-								<Left>5.5in</Left>
+							<Textbox Name="TextBox58">
+								<Top>1.6665in</Top>
+								<Left>6.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -4406,9 +4257,9 @@
 								<DataElementName>TextBox30</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox65">
-								<Top>1.75in</Top>
-								<Left>6in</Left>
+							<Textbox Name="TextBox59">
+								<Top>1.6665in</Top>
+								<Left>6.7083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -4435,9 +4286,9 @@
 								<DataElementName>TextBox31</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox66">
-								<Top>1.75in</Top>
-								<Left>6.5in</Left>
+							<Textbox Name="TextBox60">
+								<Top>1.6665in</Top>
+								<Left>7.2083in</Left>
 								<Width>0.5in</Width>
 								<Height>0.5346in</Height>
 								<Style>
@@ -4464,10 +4315,63 @@
 								<DataElementName>TextBox32</DataElementName>
 								<Value />
 							</Textbox>
-							<Textbox Name="TextBox67">
+							<Textbox Name="TextBox61">
+								<Top>1.75in</Top>
+								<Left>2in</Left>
+								<Width>1.75in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+								</Style>
+								<ZIndex>25</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<DataElementName>TextBox159</DataElementName>
+								<Value>=("(" &amp; Fields.Item("売上先コード").Value) &amp; ")"</Value>
+							</Textbox>
+							<Textbox Name="TextBox62">
+								<Top>0cm</Top>
+								<Left>0cm</Left>
+								<Width>2.5cm</Width>
+								<Height>0.75cm</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>#f44336</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+									<TextAlign>Center</TextAlign>
+									<VerticalAlign>Middle</VerticalAlign>
+								</Style>
+								<ZIndex>26</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<DataElementName>TextBox160</DataElementName>
+								<Value>=(("IIF(" &amp; Fields.Item("販売金額").Value) &amp; "&lt;0,"赤伝","")")</Value>
+							</Textbox>
+							<Textbox Name="TextBox63">
 								<Top>3in</Top>
 								<Left>2.5in</Left>
-								<Width>1.25in</Width>
+								<Width>1.5in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4482,20 +4386,22 @@
 									<PaddingTop>2pt</PaddingTop>
 									<BorderStyle>
 										<Default>Groove</Default>
+										<Right>None</Right>
 									</BorderStyle>
 								</Style>
-								<ZIndex>24</ZIndex>
+								<ZIndex>27</ZIndex>
 								<Custom><ReportStyle>
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
+								<DataElementName>TextBox1</DataElementName>
 								<Value>=Fields!納入先郵便番号.Value</Value>
 							</Textbox>
 							<Table Name="Table4">
 								<Top>3.5in</Top>
-								<Left>0cm</Left>
-								<Width>19cm</Width>
-								<Height>3.175cm</Height>
+								<Left>0.25in</Left>
+								<Width>19.365cm</Width>
+								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
 									<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
@@ -4506,7 +4412,7 @@
 										<Default>Solid</Default>
 									</BorderStyle>
 								</Style>
-								<ZIndex>25</ZIndex>
+								<ZIndex>28</ZIndex>
 								<Custom><ReportStyle>
 	<StyleId>c728fbbc-6ae5-47bd-8e20-d710772a5858</StyleId>
 	<StyleName>Light Style 1 Accent 1</StyleName>
@@ -4517,11 +4423,11 @@
 									<RepeatOnNewPage>true</RepeatOnNewPage>
 									<TableRows>
 										<TableRow>
-											<Height>0.794cm</Height>
+											<Height>1.085cm</Height>
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox163">
+														<Textbox Name="TextBox151">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4542,13 +4448,14 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox4</DataElementName>
-															<Value>工事番号</Value>
+															<Value>工事番号
+伝票番号</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox164">
+														<Textbox Name="TextBox152">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4569,13 +4476,14 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox5</DataElementName>
-															<Value>部品番号</Value>
+															<Value>部品番号
+ロケーション</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox165">
+														<Textbox Name="TextBox153">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4596,13 +4504,14 @@
 															</Style>
 															<CanGrow>true</CanGrow>
 															<DataElementName>TextBox6</DataElementName>
-															<Value>部品名称</Value>
+															<Value>部品名称
+規格・寸法</Value>
 														</Textbox>
 													</ReportItems>
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox166">
+														<Textbox Name="TextBox154">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4629,7 +4538,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox167">
+														<Textbox Name="TextBox155">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4655,39 +4564,8 @@
 													</ReportItems>
 												</TableCell>
 												<TableCell>
-													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox3">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<Value />
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-											</TableCells>
-										</TableRow>
-										<TableRow>
-											<Height>0.794cm</Height>
-											<TableCells>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox169">
+														<Textbox Name="TextBox156">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4707,115 +4585,7 @@
 																</BorderStyle>
 															</Style>
 															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox45</DataElementName>
-															<Value>伝票番号</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox170">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox46</DataElementName>
-															<Value>ロケーション</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox171">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox47</DataElementName>
-															<Value>規格・寸法</Value>
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox172">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox48</DataElementName>
-															<Value />
-														</Textbox>
-													</ReportItems>
-												</TableCell>
-												<TableCell>
-													<ReportItems>
-														<Textbox Name="TextBox173">
-															<Style>
-																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
-																<Color>=Theme.Colors!Dark1</Color>
-																<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
-																<FontSize>=Theme.Fonts!MajorFont.Size</FontSize>
-																<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
-																<PaddingBottom>2pt</PaddingBottom>
-																<PaddingLeft>2pt</PaddingLeft>
-																<PaddingRight>2pt</PaddingRight>
-																<PaddingTop>2pt</PaddingTop>
-																<BorderColor>
-																	<Default>=Theme.Colors!Dark1</Default>
-																</BorderColor>
-																<BorderStyle>
-																	<Default>Groove</Default>
-																</BorderStyle>
-															</Style>
-															<CanGrow>true</CanGrow>
-															<DataElementName>TextBox49</DataElementName>
+															<DataElementName>TextBox44</DataElementName>
 															<Value />
 														</Textbox>
 													</ReportItems>
@@ -4831,7 +4601,7 @@
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox175">
+														<Textbox Name="TextBox157">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4855,7 +4625,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox176">
+														<Textbox Name="TextBox158">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4879,7 +4649,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox177">
+														<Textbox Name="TextBox161">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4904,7 +4674,7 @@
 												<TableCell>
 													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox178">
+														<Textbox Name="TextBox162">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4932,21 +4702,20 @@
 												<TableCell>
 													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox179">
+														<Textbox Name="TextBox163">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
 																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
 																<FontSize>11pt</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
-																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
 																<PaddingBottom>2pt</PaddingBottom>
 																<PaddingLeft>2pt</PaddingLeft>
 																<PaddingRight>2pt</PaddingRight>
 																<PaddingTop>2pt</PaddingTop>
 																<VerticalAlign>Middle</VerticalAlign>
 																<BorderStyle>
-																	<Left>Groove</Left>
+																	<Default>Groove</Default>
 																</BorderStyle>
 															</Style>
 															<CanGrow>true</CanGrow>
@@ -4956,9 +4725,8 @@
 													</ReportItems>
 												</TableCell>
 												<TableCell>
-													<dd:RowSpan xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">2</dd:RowSpan>
 													<ReportItems>
-														<Textbox Name="TextBox168">
+														<Textbox Name="TextBox164">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -4966,14 +4734,19 @@
 																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
 																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
 																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
+																<Format>n0</Format>
 																<PaddingBottom>2pt</PaddingBottom>
 																<PaddingLeft>2pt</PaddingLeft>
 																<PaddingRight>2pt</PaddingRight>
 																<PaddingTop>2pt</PaddingTop>
+																<TextAlign>Right</TextAlign>
 																<BorderStyle>
-																	<Default>Groove</Default>
+																	<Left>Groove</Left>
+																	<Right>Solid</Right>
 																</BorderStyle>
 															</Style>
+															<CanGrow>true</CanGrow>
+															<DataElementName>販売単価</DataElementName>
 															<Value />
 														</Textbox>
 													</ReportItems>
@@ -4985,7 +4758,7 @@
 											<TableCells>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox181">
+														<Textbox Name="TextBox165">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -5011,7 +4784,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox182">
+														<Textbox Name="TextBox166">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -5036,7 +4809,7 @@
 												</TableCell>
 												<TableCell>
 													<ReportItems>
-														<Textbox Name="TextBox183">
+														<Textbox Name="TextBox167">
 															<Style>
 																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 																<Color>=Theme.Colors!Dark1</Color>
@@ -5059,30 +4832,58 @@
 														</Textbox>
 													</ReportItems>
 												</TableCell>
+												<TableCell>
+													<ReportItems>
+														<Textbox Name="TextBox168">
+															<Style>
+																<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+																<Color>=Theme.Colors!Dark1</Color>
+																<FontFamily>=Theme.Fonts!MinorFont.Family</FontFamily>
+																<FontSize>=Theme.Fonts!MinorFont.Size</FontSize>
+																<FontStyle>=Theme.Fonts!MinorFont.Style</FontStyle>
+																<FontWeight>=Theme.Fonts!MinorFont.Weight</FontWeight>
+																<Format>n0</Format>
+																<PaddingBottom>2pt</PaddingBottom>
+																<PaddingLeft>2pt</PaddingLeft>
+																<PaddingRight>2pt</PaddingRight>
+																<PaddingTop>2pt</PaddingTop>
+																<TextAlign>Right</TextAlign>
+																<BorderStyle>
+																	<Bottom>Groove</Bottom>
+																	<Left>Groove</Left>
+																	<Right>Solid</Right>
+																</BorderStyle>
+															</Style>
+															<CanGrow>true</CanGrow>
+															<DataElementName>販売金額</DataElementName>
+															<Value />
+														</Textbox>
+													</ReportItems>
+												</TableCell>
 											</TableCells>
 										</TableRow>
 									</TableRows>
 								</Details>
-								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">18.441cm</dd:FixedHeight>
+								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">19.713cm</dd:FixedHeight>
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.519cm</Width>
+										<Width>3.586cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.564cm</Width>
+										<Width>4.651cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.204cm</Width>
+										<Width>4.284cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.461cm</Width>
+										<Width>2.509cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.394cm</Width>
+										<Width>1.42cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.858cm</Width>
+										<Width>2.915cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
@@ -5090,18 +4891,13 @@
 						<PaperOrientation>Portrait</PaperOrientation>
 						<Width>21cm</Width>
 						<Height>29.7cm</Height>
-						<LeftMargin>1cm</LeftMargin>
-						<TopMargin>1cm</TopMargin>
-						<RightMargin>1cm</RightMargin>
-						<BottomMargin>1cm</BottomMargin>
+						<LeftMargin>0.5cm</LeftMargin>
+						<TopMargin>0.5cm</TopMargin>
+						<RightMargin>0.5cm</RightMargin>
+						<BottomMargin>0.5cm</BottomMargin>
 					</Page>
 				</Pages>
 				<DataSetName>P番_単品__DataSet</DataSetName>
-				<Grouping Name="FixedPage_グループ1">
-					<GroupExpressions>
-						<GroupExpression>=Fields.Item("明細製番").Value</GroupExpression>
-					</GroupExpressions>
-				</Grouping>
 			</FixedPage>
 		</ReportItems>
 	</Body>
@@ -5115,7 +4911,7 @@
 	<DataSources>
 		<DataSource Name="P番_単品_">
 			<ConnectionProperties>
-				<ConnectString>jsondoc=http://localhost:18986/Forguncy/ARDataSource/GetDataSource/a5680ea3-dea3-47a9-ad33-1902865772b8;schemadata={"type":"array","items":{"type":"object","properties":{"受注No_工事__":{"type":"integer"},"注文番号":{"type":"string"},"売上先コード":{"type":"string"},"受注日":{"type":"date-time"},"出荷予定日":{"type":"date-time"},"ヘッダー製番_機械工番_":{"type":"string"},"手配工番":{"type":"string"},"品番_部品コード_":{"type":"string"},"数量":{"type":"number"},"販売単価":{"type":"number"},"販売金額":{"type":"number"},"明細製番":{"type":"string"},"売上先住所":{"type":"string"},"売上先郵便番号":{"type":"string"},"部品名称":{"type":"string"},"規格_寸法":{"type":"string"},"ロケーション_棚番_":{"type":"string"},"単位名称":{"type":"string"},"売上先名称":{"type":"string"},"納入先コード":{"type":"string"},"納入先名称":{"type":"string"},"納入先郵便番号":{"type":"string"},"納入先住所":{"type":"string"},"納入先電話番号":{"type":"string"},"受注物件名":{"type":"string"},"最新改訂通番":{"type":"integer"},"伝票番号":{"type":"integer"}}}}</ConnectString>
+				<ConnectString>jsondoc=http://localhost:18986/Forguncy/ARDataSource/GetDataSource/a5680ea3-dea3-47a9-ad33-1902865772b8;schemadata={"type":"array","items":{"type":"object","properties":{"受注No_工事__":{"type":"integer"},"明細No":{"type":"integer"},"注文番号":{"type":"string"},"売上先コード":{"type":"string"},"売上先名称":{"type":"string"},"売上先郵便番号":{"type":"string"},"売上先住所":{"type":"string"},"納入先コード":{"type":"string"},"納入先名称":{"type":"string"},"納入先住所":{"type":"string"},"納入先郵便番号":{"type":"string"},"納入先電話番号":{"type":"string"},"受注物件名":{"type":"string"},"受注日":{"type":"date-time"},"出荷予定日":{"type":"date-time"},"希望納期":{"type":"date-time"},"ヘッダー製番_機械工番_":{"type":"string"},"手配工番":{"type":"string"},"品番_部品コード_":{"type":"string"},"分類区分":{"type":"integer"},"数量":{"type":"number"},"販売単価":{"type":"number"},"販売金額":{"type":"number"},"明細製番":{"type":"string"},"部品名称":{"type":"string"},"規格_寸法":{"type":"string"},"ロケーション_棚番_":{"type":"string"},"最新改訂通番":{"type":"integer"},"単位名称":{"type":"string"},"伝票番号":{"type":"integer"}}}}</ConnectString>
 				<DataProvider>JSON</DataProvider>
 			</ConnectionProperties>
 		</DataSource>
@@ -5132,17 +4928,50 @@
 				<Field Name="受注No_工事__">
 					<DataField>受注No_工事__</DataField>
 				</Field>
+				<Field Name="明細No">
+					<DataField>明細No</DataField>
+				</Field>
 				<Field Name="注文番号">
 					<DataField>注文番号</DataField>
 				</Field>
 				<Field Name="売上先コード">
 					<DataField>売上先コード</DataField>
 				</Field>
+				<Field Name="売上先名称">
+					<DataField>売上先名称</DataField>
+				</Field>
+				<Field Name="売上先郵便番号">
+					<DataField>売上先郵便番号</DataField>
+				</Field>
+				<Field Name="売上先住所">
+					<DataField>売上先住所</DataField>
+				</Field>
+				<Field Name="納入先コード">
+					<DataField>納入先コード</DataField>
+				</Field>
+				<Field Name="納入先名称">
+					<DataField>納入先名称</DataField>
+				</Field>
+				<Field Name="納入先住所">
+					<DataField>納入先住所</DataField>
+				</Field>
+				<Field Name="納入先郵便番号">
+					<DataField>納入先郵便番号</DataField>
+				</Field>
+				<Field Name="納入先電話番号">
+					<DataField>納入先電話番号</DataField>
+				</Field>
+				<Field Name="受注物件名">
+					<DataField>受注物件名</DataField>
+				</Field>
 				<Field Name="受注日">
 					<DataField>受注日</DataField>
 				</Field>
 				<Field Name="出荷予定日">
 					<DataField>出荷予定日</DataField>
+				</Field>
+				<Field Name="希望納期">
+					<DataField>希望納期</DataField>
 				</Field>
 				<Field Name="ヘッダー製番_機械工番_">
 					<DataField>ヘッダー製番_機械工番_</DataField>
@@ -5152,6 +4981,9 @@
 				</Field>
 				<Field Name="品番_部品コード_">
 					<DataField>品番_部品コード_</DataField>
+				</Field>
+				<Field Name="分類区分">
+					<DataField>分類区分</DataField>
 				</Field>
 				<Field Name="数量">
 					<DataField>数量</DataField>
@@ -5165,12 +4997,6 @@
 				<Field Name="明細製番">
 					<DataField>明細製番</DataField>
 				</Field>
-				<Field Name="売上先住所">
-					<DataField>売上先住所</DataField>
-				</Field>
-				<Field Name="売上先郵便番号">
-					<DataField>売上先郵便番号</DataField>
-				</Field>
 				<Field Name="部品名称">
 					<DataField>部品名称</DataField>
 				</Field>
@@ -5180,32 +5006,11 @@
 				<Field Name="ロケーション_棚番_">
 					<DataField>ロケーション_棚番_</DataField>
 				</Field>
-				<Field Name="単位名称">
-					<DataField>単位名称</DataField>
-				</Field>
-				<Field Name="売上先名称">
-					<DataField>売上先名称</DataField>
-				</Field>
-				<Field Name="納入先コード">
-					<DataField>納入先コード</DataField>
-				</Field>
-				<Field Name="納入先名称">
-					<DataField>納入先名称</DataField>
-				</Field>
-				<Field Name="納入先郵便番号">
-					<DataField>納入先郵便番号</DataField>
-				</Field>
-				<Field Name="納入先住所">
-					<DataField>納入先住所</DataField>
-				</Field>
-				<Field Name="納入先電話番号">
-					<DataField>納入先電話番号</DataField>
-				</Field>
-				<Field Name="受注物件名">
-					<DataField>受注物件名</DataField>
-				</Field>
 				<Field Name="最新改訂通番">
 					<DataField>最新改訂通番</DataField>
+				</Field>
+				<Field Name="単位名称">
+					<DataField>単位名称</DataField>
 				</Field>
 				<Field Name="伝票番号">
 					<DataField>伝票番号</DataField>

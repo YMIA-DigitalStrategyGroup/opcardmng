@@ -1,10 +1,10 @@
 {
   "PageType": 0,
-  "ColumnCount": 42,
-  "RowCount": 59,
+  "ColumnCount": 45,
+  "RowCount": 61,
   "Formulas": {
     "17,6": "I6",
-    "11,29": "T3",
+    "11,36": "TODAY()",
     "12,4": "I3",
     "5,30": "SUBSTITUTE(AE4,\"　\",\"\")&\" \"&SUBSTITUTE(AE5,\"　\",\"\")",
     "5,8": "ODATA(\"mtorihiki?$select=PHONE_NBR1&$filter=TORIHIKISAKI_CODE eq \"&IF(ISBLANK(I1),\"null\",\"'\"&I1&\"'\"))",
@@ -14,11 +14,13 @@
     "3,30": "ODATA(\"mtorihiki?$select=PREFECTURE&$filter=TORIHIKISAKI_CODE eq \"&IF(ISBLANK(I1),\"null\",\"'\"&I1&\"'\"))",
     "17,13": "I1",
     "17,18": "I7",
-    "21,26": "IF(T5>0,\"仮単価発注\",\"\")",
+    "21,29": "IF(T5>0,\"仮単価発注\",\"\")",
     "13,4": "I4",
-    "4,19": "PRODUCT(AG27)",
-    "47,41": "ODATA(\"ymia_m_opcard_pdfhdr?$select=発注コメント&$filter=発注番号 eq \"&IF(ISBLANK(注文番号_1),\"null\",\"'\"&注文番号_1&\"'\"))",
-    "15,4": "SUBSTITUTE(I2,\"　\",\"\")"
+    "4,19": "PRODUCT(AN27)",
+    "49,44": "ODATA(\"ymia_m_opcard_pdfhdr?$select=発注コメント&$filter=発注番号 eq \"&IF(ISBLANK(注文番号_1),\"null\",\"'\"&注文番号_1&\"'\"))",
+    "15,4": "SUBSTITUTE(I2,\"　\",\"\")",
+    "26,40": "IFERROR(LEFT(AN27,MIN(FIND({\"　\",\" \"},AN27&\"  \"))-1),AN27)",
+    "26,39": "IFERROR(LEFT(AN27,MIN(FIND({\" \",\" \"},AN27&\"  \"))-1),AN27)"
   },
   "CustomNames": [
     {
