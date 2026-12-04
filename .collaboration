@@ -682,13 +682,13 @@
     "ModuleType": 1
   },
   {
-    "ModuleName": "ServerCommand/サーバーサイドコマンド1",
+    "ModuleName": "ServerCommand/物品購入更新",
     "State": 3,
     "LockedBy": {
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-04T13:06:54.0758603+09:00",
+    "LockDateTime": "2026-12-04T13:21:45.4000124+09:00",
     "ModuleType": 15
   }
 ]
