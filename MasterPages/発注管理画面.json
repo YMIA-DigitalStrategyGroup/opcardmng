@@ -84,14 +84,44 @@
             "SelectedIconColorUseItemColor": true,
             "IconColorUseItemColor": true,
             "IsOldMenuPath": false,
-            "CommandList": [
-              {
-                "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
-                "PageName": "生産管理_注文残画面"
-              }
-            ],
             "CanVisitRoleList": [
               "FGC_Anonymous"
+            ],
+            "SubItems": [
+              {
+                "Value": "新注文残画面",
+                "Text": "新注文残画面",
+                "SelectedIconColor": "Background 1",
+                "SelectedIconColorUseItemColor": true,
+                "IconColorUseItemColor": true,
+                "IsOldMenuPath": false,
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+                    "PageName": "注文残確認Remacs"
+                  }
+                ],
+                "CanVisitRoleList": [
+                  "FGC_Anonymous"
+                ]
+              },
+              {
+                "Value": "元々注文残画面",
+                "Text": "元々注文残画面",
+                "SelectedIconColor": "Background 1",
+                "SelectedIconColorUseItemColor": true,
+                "IconColorUseItemColor": true,
+                "IsOldMenuPath": false,
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+                    "PageName": "生産管理_注文残画面"
+                  }
+                ],
+                "CanVisitRoleList": [
+                  "FGC_Anonymous"
+                ]
+              }
             ]
           },
           {
@@ -411,4 +441,4 @@
       "Size": "1900,100"
     }
   ]
-}//uRY7c6YtAty+PgnXOZV+MCew8e5R/Emx/2I53b7jjb0+mEiCmVpj4ijS1lUeyqcmxEKDi4Lk9Hwi4ZagqKeoPjYSd0vJjgh9pXvRMZRv9+s4yhR+pxLSQr4bp3alIUugqNGSQzEIUUE8NzaWhQfQyLr3DBVEXTUXpS25vjpR2mvJ5179nmucGcroMx+aZAXbybjh81nHoaQkXYtzVyweEE/aKmsNk1BZX+z1k/fjq450aJ8lw6A056AOP+yiTHWvulYFEFyq+bA1Ereo10+3tWVQLon9XW4YR9AigCdi9ZM0JmrrhleM+LFjeF/+3gIc9w7/9JxOwNLH/FqD5/UOF64X5qaAr8N4181GQ4mSrBtPAh6voiEHshF4NzH+4juk5tumPU3o5z/KunD9UNmjtCHYlP/ouJuWhK2ahccqw/Dq//lecwADgIXVS60kQsuxvaAJCrPuXYv60r77XDkH2PCu/ybv82GcM+hO4BBbxC/GW+B0aTiVX+38p2jWX2Usi5rV9MDaKjapfTyHkTGPC8W2N0KppC5audP7ty8x9qDzlwufcikmLIVbjJel8c12THcWCeR8l8Kg2Ff3vT3LbARdtbFS4qiOPgjlqnR0eP1wcsO1TK9MLD6r0hKh2t6S7b0wvfOgleuE5ABY7NJ6JzfNKSyDH7buW5dt9Py9L8iQPIr/mpfHq3Jp0LOeCairX85AetN3V7GUm58cxnPgU13M9imqj7bWhj3FX1MZykN1ELorGTHx+G7UEHHedezqkm/ZDcVkvqks8uuI0cjhSczyDxwBaFzeFhtaIiDoFZXhwItoD5IlyWHiEdDwnPmB/pyjNLd6Ov7Ecs2hMlh71uW7rULYwBiE7cpucF2Cng7NJ2/3VufE0EeiXvYW4zoNcaHZ6kRpp5YXqPqMdFmSRw==|920
+}//bw3NMx5dptK4eYLG4CcvlAkgqP6YFFOLQmg3fcKLMGgivVE1/fE49A1Lc9yt7d17BGfz3m6aO8qVmtamJ6TtwBP2B/PQAb3VoMsQGg07Wypq9OR7Tjweq7DUwlRApyaTdoNFgURgWun06DBG7DJyijVJi4aInr2cf4qF8hSdax6cHtXpdnalxxLRBIWXT44K2N3E5BiwIH+wDu8e1nmmOX3VOrpItGUexljJeNsXsfxBlhhueHVm4wZIHOIyULW9Ph4W6z0E+Ung6GonRRghBz+YcChWsj+ZYZGkeJ3ROtz1fo1PnCaXEMRb7nykhE1CIPPE5k2Tym/FmAs829hYFshzS3+RqRWs9rrWOnLyjl1cStc9mP0foN2unqUC+szwBrtnpVDerUBR9BQzRvGfuNmbp60jePf8g8bP8gH94rFXq+1PmBuBgXaCedg+mSez9xzu5mmM4mwGouE2ak0aALQ20Drz2oipLExIQfAWHfIoK0S7xxMQNpVNjyhi9r3lDa7I2pqpr+VoJ23Igfu6HuhQj4q0hydjKGnyNpYvXspEC6RK++NegFXdQD3Z5m4PiqK5bgN99nF1Z4G91oWOALqHfu4RsaXfyKcPV0yF78mxaAH0uutGlua3Vw/oWLaSanna8C++VBQx7T2owbDWcXANtt6mPwHwlilIN2AXhd4JILCwcFdkZrlJ7K0nVY6mVURlH2x7TVvzpeVOH/byJpHmqnvmgOvoAneUmTdNe6ng6Y5WSGPJ8fNrea4ZSqmfb+SGZJXs1wXmF1NIyYLIB2C0W5myYSRHw9LKJq3fNzrB/9t6xANQWVuIZtV5DW7SA4N9W9ArN8wkg2SaYnkQjalQPm0kU41BxCOIFhK5I+2KDjdEon8yMWHZ6gR+XTwpcfkxYcQtTFAXZ7Q3hp35RQ==|920
