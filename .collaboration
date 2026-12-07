@@ -494,7 +494,17 @@
   },
   {
     "ModuleName": "PCPage/物品購入確認画面",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-07T09:01:54.3228716+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\物品購入確認画面.json",
+      "Pages\\物品購入確認画面.rd"
+    ]
   },
   {
     "ModuleName": "ServerCommand/物品購入更新",
