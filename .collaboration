@@ -380,7 +380,16 @@
   },
   {
     "ModuleName": "TableView/ymia_v_thatchu",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-08T13:14:53.8189736+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\Remacs\\ymia_v_thatchu.json"
+    ]
   },
   {
     "ModuleName": "TableView/ymia_v_thatchum",
@@ -525,7 +534,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-08T13:12:45.8220277+09:00",
+    "LockDateTime": "2026-12-08T13:14:53.8171154+09:00",
     "ModuleType": 1,
     "ToRemoveFiles": [
       "Pages\\注文残\\注文残確認Remacs.json",
