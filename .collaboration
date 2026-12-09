@@ -609,5 +609,15 @@
     },
     "LockDateTime": "2026-12-09T15:26:21.081608+09:00",
     "ModuleType": 6
+  },
+  {
+    "ModuleName": "PCPage/G番一覧",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-09T15:26:39.7226921+09:00",
+    "ModuleType": 1
   }
 ]
