@@ -639,5 +639,15 @@
     },
     "LockDateTime": "2026-12-09T17:52:03.5271168+09:00",
     "ModuleType": 1
+  },
+  {
+    "ModuleName": "Table/tjuchum",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-09T18:21:27.7469007+09:00",
+    "ModuleType": 7
   }
 ]
