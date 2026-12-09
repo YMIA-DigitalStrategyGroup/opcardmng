@@ -639,5 +639,35 @@
     },
     "LockDateTime": "2026-12-09T15:42:40.4792451+09:00",
     "ModuleType": 7
+  },
+  {
+    "ModuleName": "PCPage/社内用",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-09T17:51:04.219344+09:00",
+    "ModuleType": 1
+  },
+  {
+    "ModuleName": "Pages/インポートフォルダー1",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-09T17:51:04.2195512+09:00",
+    "ModuleType": 6
+  },
+  {
+    "ModuleName": "Pages/インポートフォルダー1/工事指令書のExcel出力",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-09T17:51:04.2195633+09:00",
+    "ModuleType": 6
   }
 ]
