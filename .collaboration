@@ -733,5 +733,15 @@
     },
     "LockDateTime": "2026-12-11T09:48:02.324047+09:00",
     "ModuleType": 7
+  },
+  {
+    "ModuleName": "PCPage/注文取消し確認画面",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-11T11:49:07.5049443+09:00",
+    "ModuleType": 1
   }
 ]
