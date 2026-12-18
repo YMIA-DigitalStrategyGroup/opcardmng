@@ -14,7 +14,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-08T15:36:30.0059693+09:00",
+    "LockDateTime": "2026-12-18T09:01:56.1023011+09:00",
     "ModuleType": 7,
     "ToRemoveFiles": [
       "Tables\\SQLServer\\ymia_t_opcard_hachu.json"
@@ -92,7 +92,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-08T15:36:30.0059811+09:00",
+    "LockDateTime": "2026-12-18T09:01:56.1023324+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\Remacs\\ymia_v_mhinban_lastest.json"
@@ -105,7 +105,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-08T15:36:30.0059857+09:00",
+    "LockDateTime": "2026-12-18T09:01:56.1023346+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\Remacs\\ymia_v_hinban_leadtime.json"
@@ -446,7 +446,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-08T15:36:30.0060007+09:00",
+    "LockDateTime": "2026-12-18T09:01:56.102342+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\Remacs\\ymia_v_thatchu.json"
@@ -459,7 +459,7 @@
       "UserName": "UNITY\\999D4610",
       "Email": "example@example.com"
     },
-    "LockDateTime": "2026-12-08T15:36:30.005996+09:00",
+    "LockDateTime": "2026-12-18T09:01:56.1023391+09:00",
     "ModuleType": 23,
     "ToRemoveFiles": [
       "Tables\\Remacs\\ymia_v_thatchum.json"
@@ -606,7 +606,16 @@
   },
   {
     "ModuleName": "TableView/vw_mhinban",
-    "ModuleType": 23
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-18T09:01:56.1023501+09:00",
+    "ModuleType": 23,
+    "ToRemoveFiles": [
+      "Tables\\Remacs\\vw_mhinban.json"
+    ]
   },
   {
     "ModuleName": "TableView/ymia_v_mtanka_min",
