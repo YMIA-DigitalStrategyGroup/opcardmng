@@ -195,7 +195,7 @@
       "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
       "DefaultValue": {
         "$type": "Forguncy.DateObject, ServerDesignerCommon",
-        "Value": "2026-12-04T12:18:47.137"
+        "Value": "2026-12-18T09:01:56.507"
       },
       "DatabaseColumnType": "datetime",
       "MaxLength": -1,

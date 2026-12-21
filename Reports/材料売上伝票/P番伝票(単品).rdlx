@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition">
-	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report11111111111111111111111111111111111111111111111111111</dd:Name>
+	<dd:Name xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">Report111111111111111111111111111111111111111111111111111111111</dd:Name>
 	<Body>
 		<Height>29.7cm</Height>
 		<ReportItems>
@@ -11,7 +11,7 @@
 							<Table Name="Table1">
 								<Top>3.5in</Top>
 								<Left>0.25in</Left>
-								<Width>19.365cm</Width>
+								<Width>19.05cm</Width>
 								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -473,22 +473,22 @@
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.586cm</Width>
+										<Width>3.528cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.651cm</Width>
+										<Width>4.575cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.285cm</Width>
+										<Width>4.215cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.509cm</Width>
+										<Width>2.468cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.42cm</Width>
+										<Width>1.397cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.914cm</Width>
+										<Width>2.867cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
@@ -598,7 +598,7 @@
 								<Top>0.75in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
-								<Height>0.5in</Height>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -621,7 +621,7 @@
 								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox15">
-								<Top>1.25in</Top>
+								<Top>1in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
 								<Height>0.5in</Height>
@@ -762,7 +762,7 @@
 							<Textbox Name="TextBox20">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>5.374in</Width>
+								<Width>5.25in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -785,12 +785,12 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields!納入先名称.Value</Value>
+								<Value>=Fields.Item("納入先名称").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox21">
 								<Top>7.621cm</Top>
 								<Left>4in</Left>
-								<Width>3.874in</Width>
+								<Width>3.75in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -816,7 +816,7 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields!納入先住所.Value</Value>
+								<Value>=Fields.Item("納入先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox22">
 								<Top>2.5in</Top>
@@ -1020,7 +1020,7 @@
 							<Textbox Name="TextBox29">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>3.5cm</Width>
+								<Width>1.2539in</Width>
 								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1206,7 +1206,31 @@
 	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
-								<Value>=Fields!納入先郵便番号.Value</Value>
+								<Value>=Fields.Item("納入先郵便番号").Value</Value>
+							</Textbox>
+							<Textbox Name="TextBox3">
+								<Top>1.25in</Top>
+								<Left>4in</Left>
+								<Width>0.5in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>12pt</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+								</Style>
+								<ZIndex>28</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<Value>様</Value>
 							</Textbox>
 						</ReportItems>
 						<PaperOrientation>Portrait</PaperOrientation>
@@ -1329,7 +1353,7 @@
 								<Top>0.75in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
-								<Height>0.5in</Height>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -1353,7 +1377,7 @@
 								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox95">
-								<Top>1.25in</Top>
+								<Top>1in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
 								<Height>0.5in</Height>
@@ -1499,7 +1523,7 @@
 							<Textbox Name="TextBox100">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>5.374in</Width>
+								<Width>5.25in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1523,12 +1547,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox20</DataElementName>
-								<Value>=Fields!納入先名称.Value</Value>
+								<Value>=Fields.Item("納入先名称").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox101">
 								<Top>7.621cm</Top>
 								<Left>4in</Left>
-								<Width>3.874in</Width>
+								<Width>3.7504in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1555,7 +1579,7 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox21</DataElementName>
-								<Value>=Fields!納入先住所.Value</Value>
+								<Value>=Fields.Item("納入先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox102">
 								<Top>2.5in</Top>
@@ -1766,7 +1790,7 @@
 							<Textbox Name="TextBox109">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>3.5cm</Width>
+								<Width>3.186cm</Width>
 								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -1959,12 +1983,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox1</DataElementName>
-								<Value>=Fields!納入先郵便番号.Value</Value>
+								<Value>=Fields.Item("納入先郵便番号").Value</Value>
 							</Textbox>
 							<Table Name="Table2">
 								<Top>3.5in</Top>
 								<Left>0.25in</Left>
-								<Width>19.365cm</Width>
+								<Width>19.05cm</Width>
 								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -2433,25 +2457,49 @@
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.586cm</Width>
+										<Width>3.528cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.651cm</Width>
+										<Width>4.575cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.284cm</Width>
+										<Width>4.214cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.509cm</Width>
+										<Width>2.468cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.42cm</Width>
+										<Width>1.397cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.915cm</Width>
+										<Width>2.868cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
+							<Textbox Name="TextBox65">
+								<Top>1.25in</Top>
+								<Left>4in</Left>
+								<Width>0.5in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>12pt</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+								</Style>
+								<ZIndex>29</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<Value>様</Value>
+							</Textbox>
 						</ReportItems>
 						<PaperOrientation>Portrait</PaperOrientation>
 						<Width>21cm</Width>
@@ -2547,7 +2595,7 @@
 								<Top>0.75in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
-								<Height>0.5in</Height>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -2571,7 +2619,7 @@
 								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox69">
-								<Top>1.25in</Top>
+								<Top>1in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
 								<Height>0.5in</Height>
@@ -2717,7 +2765,7 @@
 							<Textbox Name="TextBox74">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>5.374in</Width>
+								<Width>5.25in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2741,12 +2789,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox20</DataElementName>
-								<Value>=Fields!納入先名称.Value</Value>
+								<Value>=Fields.Item("納入先名称").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox75">
 								<Top>7.621cm</Top>
 								<Left>4in</Left>
-								<Width>3.874in</Width>
+								<Width>3.7504in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -2773,7 +2821,7 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox21</DataElementName>
-								<Value>=Fields!納入先住所.Value</Value>
+								<Value>=Fields.Item("納入先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox76">
 								<Top>2.5in</Top>
@@ -2984,7 +3032,7 @@
 							<Textbox Name="TextBox83">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>3.5cm</Width>
+								<Width>3.186cm</Width>
 								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -3177,12 +3225,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox1</DataElementName>
-								<Value>=Fields!納入先郵便番号.Value</Value>
+								<Value>=Fields.Item("納入先郵便番号").Value</Value>
 							</Textbox>
 							<Table Name="Table3">
 								<Top>3.5in</Top>
 								<Left>0.25in</Left>
-								<Width>19.365cm</Width>
+								<Width>19.05cm</Width>
 								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3651,25 +3699,49 @@
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.586cm</Width>
+										<Width>3.528cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.651cm</Width>
+										<Width>4.575cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.285cm</Width>
+										<Width>4.215cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.509cm</Width>
+										<Width>2.468cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.42cm</Width>
+										<Width>1.397cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.914cm</Width>
+										<Width>2.867cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
+							<Textbox Name="TextBox169">
+								<Top>1.25in</Top>
+								<Left>4in</Left>
+								<Width>0.5in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>12pt</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+								</Style>
+								<ZIndex>29</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<Value>様</Value>
+							</Textbox>
 						</ReportItems>
 						<PaperOrientation>Portrait</PaperOrientation>
 						<Width>21cm</Width>
@@ -3765,7 +3837,7 @@
 								<Top>0.75in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
-								<Height>0.5in</Height>
+								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -3789,7 +3861,7 @@
 								<Value>=Fields.Item("売上先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox36">
-								<Top>1.25in</Top>
+								<Top>1in</Top>
 								<Left>0.25in</Left>
 								<Width>3.5in</Width>
 								<Height>0.5in</Height>
@@ -3935,7 +4007,7 @@
 							<Textbox Name="TextBox48">
 								<Top>2.75in</Top>
 								<Left>2.5in</Left>
-								<Width>5.374in</Width>
+								<Width>5.25in</Width>
 								<Height>0.25in</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -3959,12 +4031,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox20</DataElementName>
-								<Value>=Fields!納入先名称.Value</Value>
+								<Value>=Fields.Item("納入先名称").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox49">
 								<Top>7.621cm</Top>
 								<Left>4in</Left>
-								<Width>3.874in</Width>
+								<Width>3.7504in</Width>
 								<Height>0.634cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -3991,7 +4063,7 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox21</DataElementName>
-								<Value>=Fields!納入先住所.Value</Value>
+								<Value>=Fields.Item("納入先住所").Value</Value>
 							</Textbox>
 							<Textbox Name="TextBox50">
 								<Top>2.5in</Top>
@@ -4202,7 +4274,7 @@
 							<Textbox Name="TextBox57">
 								<Top>6.35cm</Top>
 								<Left>16.5cm</Left>
-								<Width>3.5cm</Width>
+								<Width>3.186cm</Width>
 								<Height>0.635cm</Height>
 								<Style>
 									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
@@ -4395,12 +4467,12 @@
 	<StyleName>Dark 1 Major</StyleName>
 </ReportStyle></Custom>
 								<DataElementName>TextBox1</DataElementName>
-								<Value>=Fields!納入先郵便番号.Value</Value>
+								<Value>=Fields.Item("納入先郵便番号").Value</Value>
 							</Textbox>
 							<Table Name="Table4">
 								<Top>3.5in</Top>
 								<Left>0.25in</Left>
-								<Width>19.365cm</Width>
+								<Width>19.05cm</Width>
 								<Height>2.672cm</Height>
 								<Style>
 									<Color>=Theme.Colors!Dark1</Color>
@@ -4865,28 +4937,53 @@
 									</TableRows>
 								</Details>
 								<dd:FixedHeight xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">19.713cm</dd:FixedHeight>
+								<dd:FixedWidth xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">19.1cm</dd:FixedWidth>
 								<dd:OverflowName xmlns:dd="http://schemas.datadynamics.com/reporting/2005/02/reportdefinition">OverflowPlaceHolder1</dd:OverflowName>
 								<TableColumns>
 									<TableColumn>
-										<Width>3.586cm</Width>
+										<Width>3.528cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.651cm</Width>
+										<Width>4.575cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>4.284cm</Width>
+										<Width>4.214cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.509cm</Width>
+										<Width>2.468cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>1.42cm</Width>
+										<Width>1.397cm</Width>
 									</TableColumn>
 									<TableColumn>
-										<Width>2.915cm</Width>
+										<Width>2.868cm</Width>
 									</TableColumn>
 								</TableColumns>
 							</Table>
+							<Textbox Name="TextBox170">
+								<Top>1.25in</Top>
+								<Left>4in</Left>
+								<Width>0.5in</Width>
+								<Height>0.25in</Height>
+								<Style>
+									<BackgroundColor>=Theme.Colors!Light1</BackgroundColor>
+									<Color>=Theme.Colors!Dark1</Color>
+									<FontFamily>=Theme.Fonts!MajorFont.Family</FontFamily>
+									<FontSize>12pt</FontSize>
+									<FontStyle>=Theme.Fonts!MajorFont.Style</FontStyle>
+									<FontWeight>=Theme.Fonts!MajorFont.Weight</FontWeight>
+									<PaddingBottom>2pt</PaddingBottom>
+									<PaddingLeft>2pt</PaddingLeft>
+									<PaddingRight>2pt</PaddingRight>
+									<PaddingTop>2pt</PaddingTop>
+								</Style>
+								<ZIndex>29</ZIndex>
+								<Custom><ReportStyle>
+	<StyleId>0b65e860-6c8c-4d79-9c06-69f939517ae6</StyleId>
+	<StyleName>Dark 1 Major</StyleName>
+</ReportStyle></Custom>
+								<Value>様</Value>
+							</Textbox>
 						</ReportItems>
 						<PaperOrientation>Portrait</PaperOrientation>
 						<Width>21cm</Width>

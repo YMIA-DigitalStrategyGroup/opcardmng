@@ -370,6 +370,7 @@
     },
     {
       "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": "MEA020",
       "DatabaseColumnType": "varchar",
       "MaxLength": 6,
       "Name": "UKEWATASHI_BASHO",

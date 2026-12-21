@@ -9,16 +9,7 @@
   },
   {
     "ModuleName": "Table/ymia_t_opcard_hachu",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T09:01:56.1023011+09:00",
-    "ModuleType": 7,
-    "ToRemoveFiles": [
-      "Tables\\SQLServer\\ymia_t_opcard_hachu.json"
-    ]
+    "ModuleType": 7
   },
   {
     "ModuleName": "Table/ymia_t_opcard_chuzan",
@@ -87,29 +78,11 @@
   },
   {
     "ModuleName": "TableView/ymia_v_mhinban_lastest",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T09:01:56.1023324+09:00",
-    "ModuleType": 23,
-    "ToRemoveFiles": [
-      "Tables\\Remacs\\ymia_v_mhinban_lastest.json"
-    ]
+    "ModuleType": 23
   },
   {
     "ModuleName": "TableView/ymia_v_hinban_leadtime",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T09:01:56.1023346+09:00",
-    "ModuleType": 23,
-    "ToRemoveFiles": [
-      "Tables\\Remacs\\ymia_v_hinban_leadtime.json"
-    ]
+    "ModuleType": 23
   },
   {
     "ModuleName": "Pages/ビルトイン ページ",
@@ -217,17 +190,7 @@
   },
   {
     "ModuleName": "PCPage/一覧ページ",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-07T16:36:38.1699101+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\一覧ページ.json",
-      "Pages\\一覧ページ.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "PCPage/発注時コメントマスタメンテ",
@@ -295,17 +258,7 @@
   },
   {
     "ModuleName": "MasterPCPage/発注管理画面",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-10T09:04:24.0947765+09:00",
-    "ModuleType": 3,
-    "ToRemoveFiles": [
-      "MasterPages\\発注管理画面.json",
-      "MasterPages\\発注管理画面.rd"
-    ]
+    "ModuleType": 3
   },
   {
     "ModuleName": "ServerCommand/PDFTEMP2PDF",
@@ -341,20 +294,7 @@
   },
   {
     "ModuleName": "Theme",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-09T18:34:44.2928081+09:00",
-    "ModuleType": 9,
-    "ToRemoveFiles": [
-      "Theme\\CellTypeStyles",
-      "Theme\\ListViewStyles",
-      "Theme\\StyleDefaultNames",
-      "Theme\\ThemeConfig",
-      "Reports\\DefaultTheme.rdlx-theme"
-    ]
+    "ModuleType": 9
   },
   {
     "ModuleName": "image/組み込み画像",
@@ -390,18 +330,7 @@
   },
   {
     "ModuleName": "UserService",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-10T17:18:14.3882243+09:00",
-    "ModuleType": 11,
-    "ToRemoveFiles": [
-      "UserServiceDB.sqlite3",
-      "CloudStorageProvider\\data.json",
-      "SecurityProviderV2\\data.json"
-    ]
+    "ModuleType": 11
   },
   {
     "ModuleName": "CustomLibrary",
@@ -437,43 +366,15 @@
   },
   {
     "ModuleName": "PCPage/発注書一覧画面_VIEW版",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T09:21:38.2731764+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\発注書発行\\発注書一覧画面_VIEW版.json",
-      "Pages\\発注書発行\\発注書一覧画面_VIEW版.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "TableView/ymia_v_thatchu",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T09:01:56.102342+09:00",
-    "ModuleType": 23,
-    "ToRemoveFiles": [
-      "Tables\\Remacs\\ymia_v_thatchu.json"
-    ]
+    "ModuleType": 23
   },
   {
     "ModuleName": "TableView/ymia_v_thatchum",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T09:01:56.1023391+09:00",
-    "ModuleType": 23,
-    "ToRemoveFiles": [
-      "Tables\\Remacs\\ymia_v_thatchum.json"
-    ]
+    "ModuleType": 23
   },
   {
     "ModuleName": "PCPage/P番部品構成情報",
@@ -505,17 +406,7 @@
   },
   {
     "ModuleName": "PageReport/P番伝票(単品)",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-10T13:48:11.1083555+09:00",
-    "ModuleType": 17,
-    "ToRemoveFiles": [
-      "Reports\\材料売上伝票\\P番伝票(単品).json",
-      "Reports\\材料売上伝票\\P番伝票(単品).rdlx"
-    ]
+    "ModuleType": 17
   },
   {
     "ModuleName": "Reports/材料売上伝票",
@@ -523,31 +414,11 @@
   },
   {
     "ModuleName": "PageReport/P番伝票(仕組)_修正版",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-10T13:49:35.2742362+09:00",
-    "ModuleType": 17,
-    "ToRemoveFiles": [
-      "Reports\\材料売上伝票\\P番伝票(仕組)_修正版.json",
-      "Reports\\材料売上伝票\\P番伝票(仕組)_修正版.rdlx"
-    ]
+    "ModuleType": 17
   },
   {
     "ModuleName": "PCPage/材料売上伝票一覧_新",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-08T15:06:45.3809296+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\材料売上伝票\\材料売上伝票一覧_新.json",
-      "Pages\\材料売上伝票\\材料売上伝票一覧_新.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "Pages/材料売上伝票",
@@ -555,16 +426,7 @@
   },
   {
     "ModuleName": "TableView/ymia_v_tjuchu",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-08T15:36:30.005953+09:00",
-    "ModuleType": 23,
-    "ToRemoveFiles": [
-      "Tables\\材料売上伝票\\ymia_v_tjuchu.json"
-    ]
+    "ModuleType": 23
   },
   {
     "ModuleName": "TableView/ymia_v_pban_naisei",
@@ -616,16 +478,7 @@
   },
   {
     "ModuleName": "TableView/vw_mhinban",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T09:01:56.1023501+09:00",
-    "ModuleType": 23,
-    "ToRemoveFiles": [
-      "Tables\\Remacs\\vw_mhinban.json"
-    ]
+    "ModuleType": 23
   },
   {
     "ModuleName": "TableView/ymia_v_mtanka_min",
@@ -657,17 +510,7 @@
   },
   {
     "ModuleName": "PCPage/注文残確認Remacs",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-08T13:14:53.8171154+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\注文残\\注文残確認Remacs.json",
-      "Pages\\注文残\\注文残確認Remacs.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "Pages/注文残",
@@ -675,102 +518,42 @@
   },
   {
     "ModuleName": "Pages/G番工事指令書",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-09T15:26:21.081608+09:00",
     "ModuleType": 6
   },
   {
     "ModuleName": "PCPage/G番一覧",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-09T15:26:39.7226921+09:00",
     "ModuleType": 1
   },
   {
     "ModuleName": "Table/tjuchu",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-09T15:42:40.4792451+09:00",
     "ModuleType": 7
   },
   {
     "ModuleName": "PCPage/G番工事指令書",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-09T17:52:03.5271168+09:00",
     "ModuleType": 1
   },
   {
     "ModuleName": "Table/tjuchum",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-09T18:21:27.7469007+09:00",
     "ModuleType": 7
   },
   {
     "ModuleName": "Table/tshodan",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-09T18:46:13.1694426+09:00",
     "ModuleType": 7
   },
   {
     "ModuleName": "PCPage/G番工事指令書_生産部用",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-10T13:11:55.6752688+09:00",
     "ModuleType": 1
   },
   {
     "ModuleName": "Table/tjuchur",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-11T09:48:02.324047+09:00",
     "ModuleType": 7
   },
   {
     "ModuleName": "PCPage/注文取消し確認画面",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-11T11:49:07.5049443+09:00",
     "ModuleType": 1
   },
   {
     "ModuleName": "TableView/ymia_v_kojishonin",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-18T14:08:38.5798292+09:00",
     "ModuleType": 23
   }
 ]

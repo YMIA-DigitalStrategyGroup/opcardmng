@@ -1,5 +1,17 @@
 {
   "Rows": {
+    "RowColumnAttachedInfos": {
+      "11": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 25.0
+        }
+      },
+      "12": {
+        "GridRowColumnDefinition": {
+          "DesignLengthInPixel": 25.0
+        }
+      }
+    },
     "InLogicalVisibleIndexes": [
       0,
       1,
@@ -10,37 +22,26 @@
   },
   "Cols": {
     "RowColumnAttachedInfos": {
-      "79": {
+      "84": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 41.0
+          "DesignLengthInPixel": 20.0
         }
       },
-      "80": {
+      "85": {
         "GridRowColumnDefinition": {
-          "DesignLengthInPixel": 41.0
+          "DesignLengthInPixel": 20.0
         }
       }
     },
     "InLogicalVisibleIndexes": [
+      1,
       2,
       3,
       4,
       5,
-      6,
-      75,
-      76,
-      77,
-      78,
-      79,
-      80,
-      81,
-      82,
-      83,
-      84,
-      85,
-      86
+      6
     ],
-    "Count": 89
+    "Count": 111
   },
   "Values": {
     "0,1": "非表示エリア",
@@ -65,7 +66,7 @@
     "7,53": "購担CD",
     "7,61": "受入済",
     "7,70": "検索",
-    "8,61": 0,
+    "7,78": "注文取消し",
     "10,7": "※初期表示は受入=未のものを表示",
     "11,2": "Z14180",
     "11,3": "Z14030",
@@ -73,20 +74,22 @@
     "11,5": "Z14050",
     "11,6": "Z14060",
     "11,7": "希望納期",
-    "11,12": "注文番号",
-    "11,19": "部品コード",
-    "11,27": "部品名称",
-    "11,35": "規格寸法",
-    "11,44": "取引先CD",
-    "11,49": "購担CD",
-    "11,52": "工事番号",
-    "11,64": "受入",
-    "11,67": "受入日",
-    "11,75": "倉出工程",
-    "11,79": "部品コード",
-    "11,80": "図面番号",
-    "11,81": "注文日",
-    "11,86": "Z14170",
+    "11,12": "納期回答",
+    "11,17": "注文番号",
+    "11,24": "部品コード",
+    "11,32": "部品名称",
+    "11,40": "規格寸法",
+    "11,49": "在庫管理区分",
+    "11,54": "取引先CD",
+    "11,59": "取引先名称",
+    "11,68": "取引先カナ名",
+    "11,75": "購担CD",
+    "11,80": "工事番号",
+    "11,86": "数量",
+    "11,91": "単価",
+    "11,96": "金額",
+    "11,101": "受入",
+    "11,104": "受入日",
     "47,8": "Excel出力"
   },
   "Formulas": {
@@ -98,7 +101,8 @@
     "3,16": "IF(LEN(P9)=8,MID(P9,7,1),\"\")",
     "3,21": "IF(LEN(P9)=8,RIGHT(P9,1),\"\")",
     "3,28": "TEXT(AN9,\"yyMMdd\")",
-    "3,35": "TEXT(AV9,\"yyMMdd\")"
+    "3,35": "TEXT(AV9,\"yyMMdd\")",
+    "12,96": "CI13*CN13"
   },
   "AttachInfos": {
     "1,42": {
@@ -215,25 +219,172 @@
                   }
                 },
                 {
-                  "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
-                  "CompareType": 6,
-                  "ColumnBindingInfo": {
-                    "TableName": "ymia_v_thatchu",
-                    "ColumnName": "TORIHIKISAKI_NAME",
-                    "GUID": "495b94dd-0b5a-4e74-93ae-28a1b0ea49d2"
-                  },
-                  "Value": {
-                    "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
-                    "SerializeProperty": "=注文残確認Remacs!AD9"
-                  }
+                  "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+                  "SubConditions": [
+                    {
+                      "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+                      "CompareType": 6,
+                      "ColumnBindingInfo": {
+                        "TableName": "ymia_v_thatchu",
+                        "ColumnName": "TORIHIKISAKI_NAME",
+                        "GUID": "495b94dd-0b5a-4e74-93ae-28a1b0ea49d2"
+                      },
+                      "Value": {
+                        "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                        "SerializeProperty": "=注文残確認Remacs!AD9"
+                      },
+                      "LeftBracket": 1
+                    },
+                    {
+                      "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+                      "CompareType": 6,
+                      "ColumnBindingInfo": {
+                        "TableName": "ymia_v_thatchu",
+                        "ColumnName": "TORIHIKISAKI_NAME_KATA_MT",
+                        "GUID": "845da321-9a6e-4228-a620-6aee7ec34463"
+                      },
+                      "Value": {
+                        "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                        "SerializeProperty": "=注文残確認Remacs!AD9"
+                      },
+                      "RightBracket": 1
+                    }
+                  ],
+                  "RelationType": 1
                 }
               ]
             },
-            "ID": "e0b2df5433404a74a47d36a8956e3ee3"
+            "ID": "7c94d54a060345c3b34f8c9a6f8f6e9a"
           }
         ],
         "Text": "検索",
-        "TemplateKey": "_RS_Normal_Style2"
+        "TemplateKey": "_RS_Normal_Style2",
+        "Icon": {
+          "Name": "Application/046_search_7.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    },
+    "7,78": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.ShowPopupCommand, ServerDesignerCommon",
+            "PageName": "注文取消し確認画面",
+            "PassValues": [
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!R13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!I4"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!BC13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!I7"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!BH13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!U7"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!Y13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!I10"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!AG13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!U10"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!AO13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!I12"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!CN13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!I15"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!CI13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!T15"
+                }
+              },
+              {
+                "Source": {
+                  "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                  "SerializeProperty": "=注文残確認Remacs!CS13"
+                },
+                "TargetCell": {
+                  "SerializeProperty": "=注文取消し確認画面!I17"
+                }
+              }
+            ],
+            "DeleteCachedQuery": true,
+            "LoadBindingDataOption": 1
+          }
+        ],
+        "Text": "注文取消し",
+        "TemplateKey": "_RS_Gradient_Shadow_Style6",
+        "Icon": {
+          "Name": "Application/037_delete_2.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        },
+        "UIPermissions": [
+          {
+            "Scope": 2,
+            "Enabled": true,
+            "AllowRoles": [
+              "注文取消可能者"
+            ]
+          },
+          {
+            "Scope": 1,
+            "Enabled": true,
+            "AllowRoles": [
+              "注文取消可能者"
+            ]
+          }
+        ]
       }
     },
     "8,8": {
@@ -330,6 +481,30 @@
           "ColumnName": "SHAIN_NAME",
           "GUID": "30666f06-2708-4087-918c-4f48817f4e0e"
         },
+        "ItemsQuery": {
+          "$type": "ForguncyDataAccess.RelationSqlCondition, ForguncyDataAccess",
+          "SubConditions": [
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "mshain",
+                "ColumnName": "BUMON_CODE",
+                "GUID": "3b4bccfe-5067-4aa3-9619-b609e515115d"
+              },
+              "Value": "MEA030"
+            },
+            {
+              "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+              "ColumnBindingInfo": {
+                "TableName": "mshain",
+                "ColumnName": "BUMON_CODE",
+                "GUID": "26056c63-6d55-49ed-9972-72120c303d77"
+              },
+              "Value": "MEA193"
+            }
+          ],
+          "RelationType": 1
+        },
         "DropDownSubItems": [
           {
             "GUID": "3f8a906bb81641d8b778c6a15a5cf885",
@@ -356,7 +531,6 @@
       "CellType": {
         "$type": "Forguncy.RadioGroupCellType, ServerDesignerCommon",
         "Style": 1,
-        "CellDefaultValue": 0,
         "Items": [
           {
             "Value": "0",
@@ -365,6 +539,75 @@
           {
             "Value": "1",
             "DisplayValue": "済"
+          }
+        ],
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.ConditionCommand, ServerDesignerCommon",
+            "ConditionAndCommandPairList": [
+              {
+                "Condition": {
+                  "$type": "Forguncy.Model.IfCondition, ServerDesignerCommon",
+                  "param": {
+                    "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
+                    "cellLocations": [
+                      {
+                        "SerializeProperty": "=注文残確認Remacs!BJ9"
+                      }
+                    ]
+                  },
+                  "value": "1"
+                },
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+                    "TargetTableName": "ymia_v_thatchu",
+                    "SqlCondition": {
+                      "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                      "ColumnBindingInfo": {
+                        "TableName": "ymia_v_thatchu",
+                        "ColumnName": "UKEIRE_FLG",
+                        "GUID": "b2ee74b4-99f8-4a84-85ce-27652d16cf29"
+                      },
+                      "Value": "1"
+                    },
+                    "ID": "7e43597b08614e7ba98144e7c03c7f64"
+                  }
+                ],
+                "ID": "4329f7ad-c138-472b-9ed4-253516a00aa0"
+              },
+              {
+                "Condition": {
+                  "$type": "Forguncy.Model.IfCondition, ServerDesignerCommon",
+                  "param": {
+                    "$type": "Forguncy.Model.IfConditionPageElementParam, ServerDesignerCommon",
+                    "cellLocations": [
+                      {
+                        "SerializeProperty": "=注文残確認Remacs!BJ9"
+                      }
+                    ]
+                  },
+                  "value": "0"
+                },
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+                    "TargetTableName": "ymia_v_thatchu",
+                    "SqlCondition": {
+                      "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
+                      "ColumnBindingInfo": {
+                        "TableName": "ymia_v_thatchu",
+                        "ColumnName": "UKEIRE_FLG",
+                        "GUID": "3df24309-0c31-4651-aa8c-8fd29d678d28"
+                      },
+                      "Value": "0"
+                    },
+                    "ID": "178e8a2a1aca42799eb9cc45f73f4dd1"
+                  }
+                ],
+                "ID": "6460e077-101a-4dd1-8f21-fe8406671890"
+              }
+            ]
           }
         ]
       }
@@ -376,15 +619,18 @@
         "RowIndex": 11,
         "ColumnIndex": 1,
         "RowCount": 35,
-        "ColumnCount": 86,
-        "SqlCondition": {
-          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
-          "ColumnBindingInfo": {
-            "TableName": "ymia_v_thatchu",
-            "ColumnName": "UKEIRE_FLG",
-            "GUID": "59ec8258-24e2-466f-8494-b133a0a367ed"
-          },
-          "Value": "0"
+        "ColumnCount": 108,
+        "OrderByCondition": {
+          "OrderByColumns": [
+            {
+              "ColumnBindingInfo": {
+                "TableName": "ymia_v_thatchu",
+                "ColumnName": "HATCHU_NBR",
+                "GUID": "64d177d2-97d3-4db0-a455-1c79b0a14421"
+              },
+              "Order": 1
+            }
+          ]
         },
         "TopCondition": null,
         "ListViewStyleName": "_RS_Medium2",
@@ -414,43 +660,71 @@
     "12,12": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
+        "ColumnName": "KAITO_NOKI_HYOJI",
+        "GUID": "613a8bb9-c096-40c3-bd05-b248d5143754"
+      }
+    },
+    "12,17": {
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
         "ColumnName": "DENPYO_NBR_HM",
         "GUID": "17b8ee14-e137-49c4-b014-6802d41e0d13"
       }
     },
-    "12,19": {
+    "12,24": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
         "ColumnName": "HINBAN_HM",
         "GUID": "eb625edd-ddef-4e37-8be6-6a8331e80e19"
       }
     },
-    "12,27": {
+    "12,32": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
         "ColumnName": "HINMEI_HM",
         "GUID": "27a95107-b2e2-41cf-b91f-ca473d664d35"
       }
     },
-    "12,35": {
+    "12,40": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
         "ColumnName": "KIKAKU",
         "GUID": "f303b5fd-a8f6-4c4f-bde3-a320791333a8"
       }
     },
-    "12,44": {
-      "BindingInfo": {
-        "TableName": "ymia_v_thatchu",
-        "ColumnName": "TOROKUSHA_CODE_MT",
-        "GUID": "e99f3221-76ad-4f19-ad40-fea4f69e5293"
-      }
-    },
     "12,49": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
-        "ColumnName": "TOROKUSHA_CODE_MT",
-        "GUID": "0b20a012-5ddd-4eb2-8428-ff874430983c",
+        "ColumnName": "ZAIKO_KANRI_KUBUN",
+        "GUID": "de4f4269-2a12-40a5-bf97-e8549b18eb57"
+      }
+    },
+    "12,54": {
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
+        "ColumnName": "TORIHIKISAKI_CODE",
+        "GUID": "16f78d10-b463-4487-99f4-9cdf6a5530ae"
+      }
+    },
+    "12,59": {
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
+        "ColumnName": "TORIHIKISAKI_NAME_MT",
+        "GUID": "4a29c236-a609-4785-9a99-a5f458f8223b"
+      }
+    },
+    "12,68": {
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
+        "ColumnName": "TORIHIKISAKI_NAME_KATA_MT",
+        "GUID": "bfe769ca-f093-4a5f-871c-ee113a06ecfd"
+      }
+    },
+    "12,75": {
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
+        "ColumnName": "TOROKUSHA_CODE",
+        "GUID": "c73f3e82-9b65-4c5f-855e-b904bc331547",
         "RelationBinding": {
           "RelatedTable": "mshain",
           "RelatedColumn": "SHAIN_CODE",
@@ -458,14 +732,28 @@
         }
       }
     },
-    "12,52": {
+    "12,80": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
         "ColumnName": "SEIBAN",
         "GUID": "4748b9fa-cf22-4978-8ce9-fd237b521302"
       }
     },
-    "12,64": {
+    "12,86": {
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
+        "ColumnName": "SURYO_HM",
+        "GUID": "acb532a1-b884-41d6-848b-3205a3819687"
+      }
+    },
+    "12,91": {
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
+        "ColumnName": "TANKA_HM",
+        "GUID": "3d98a151-82f1-4227-a297-25197754e534"
+      }
+    },
+    "12,101": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
         "ColumnName": "UKEIRE_FLG",
@@ -488,7 +776,7 @@
         "IgnoreBlank": false
       }
     },
-    "12,67": {
+    "12,104": {
       "BindingInfo": {
         "TableName": "ymia_v_thatchu",
         "ColumnName": "UKEIRE_DATE",
@@ -518,7 +806,7 @@
                     "NewOtherName": "発注納期一覧"
                   }
                 ],
-                "ID": "6e35ca4e-0749-44c2-b919-27094f104a78"
+                "ID": "81426a2d-e470-4530-9a15-a7d5e243e3d0"
               }
             ]
           }
@@ -637,6 +925,12 @@
         "BorderRight": null
       },
       {
+        "FontFamily": 2,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
         "Background": 4,
         "FontFamily": 2,
         "HorizontalAlignment": 6,
@@ -644,9 +938,6 @@
         "BorderTop": 0,
         "BorderLeft": 0,
         "BorderRight": 0
-      },
-      {
-        "FontFamily": 2
       },
       {
         "Background": 7,
@@ -671,15 +962,13 @@
         "FontFamily": 2,
         "BorderBottom": 0,
         "BorderTop": 0,
-        "BorderLeft": 0,
-        "BorderRight": null
+        "BorderLeft": 0
       },
       {
         "Background": 4,
         "FontFamily": 2,
         "BorderBottom": 0,
         "BorderTop": null,
-        "BorderLeft": 0,
         "BorderRight": 0
       },
       {
@@ -696,6 +985,14 @@
         "BorderTop": null,
         "BorderLeft": null,
         "BorderRight": null
+      },
+      {
+        "Background": 4,
+        "FontFamily": 2,
+        "BorderBottom": 0,
+        "BorderTop": null,
+        "BorderLeft": 0,
+        "BorderRight": 0
       },
       {
         "FontFamily": 2,
@@ -716,7 +1013,19 @@
       {
         "FontFamily": 2,
         "FontSize": 21.333333333333332,
-        "Formatter": 3
+        "Formatter": 3,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 2,
+        "FontSize": 16.0,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
       },
       {
         "FontFamily": 2,
@@ -729,18 +1038,15 @@
       },
       {
         "FontFamily": 2,
-        "FontSize": 13.333333333333332,
-        "Formatter": 5,
         "BorderBottom": 0,
-        "BorderTop": null,
-        "BorderLeft": 0,
-        "BorderRight": null
+        "BorderTop": 0,
+        "BorderRight": 0
       },
       {
         "FontFamily": 2,
         "BorderBottom": 0,
-        "BorderTop": null,
-        "BorderLeft": null,
+        "BorderTop": 0,
+        "BorderLeft": 0,
         "BorderRight": null
       },
       {
@@ -766,7 +1072,7 @@
         "BorderRight": 0
       },
       {
-        "FontSize": 13.333333333333332,
+        "FontSize": 14.666666666666666,
         "BorderBottom": null,
         "BorderTop": null,
         "BorderLeft": null,
@@ -774,8 +1080,7 @@
       },
       {
         "FontFamily": 2,
-        "FontSize": 13.333333333333332,
-        "Formatter": 3,
+        "FontSize": 14.666666666666666,
         "BorderBottom": null,
         "BorderTop": null,
         "BorderLeft": null,
@@ -783,31 +1088,15 @@
       },
       {
         "FontFamily": 2,
-        "FontSize": 13.333333333333332,
-        "Formatter": 3
-      },
-      {
-        "FontFamily": 2,
-        "FontSize": 13.333333333333332,
+        "FontSize": 14.666666666666666,
         "Formatter": 3,
-        "BorderBottom": null,
-        "BorderTop": null,
-        "BorderLeft": null,
-        "BorderRight": null,
-        "ShrinkToFit": true
-      },
-      {
-        "FontFamily": 2,
-        "FontSize": 12.0,
-        "Formatter": 3,
-        "HorizontalAlignment": 6,
         "BorderBottom": null,
         "BorderTop": null,
         "BorderLeft": null,
         "BorderRight": null
       },
       {
-        "FontSize": 13.333333333333332,
+        "FontSize": 14.666666666666666,
         "Formatter": 9,
         "HorizontalAlignment": 10,
         "BorderBottom": null,
@@ -817,13 +1106,25 @@
       },
       {
         "FontFamily": 2,
-        "FontSize": 13.333333333333332,
+        "HorizontalAlignment": 10,
         "BorderBottom": null,
         "BorderTop": null,
         "BorderLeft": null,
         "BorderRight": null
       },
       {
+        "FontFamily": 2,
+        "FontSize": 14.666666666666666,
+        "Formatter": 11,
+        "HorizontalAlignment": 10,
+        "BorderBottom": null,
+        "BorderTop": null,
+        "BorderLeft": null,
+        "BorderRight": null
+      },
+      {
+        "FontFamily": 2,
+        "FontSize": 14.666666666666666,
         "HorizontalAlignment": 6,
         "BorderBottom": null,
         "BorderTop": null,
@@ -832,17 +1133,9 @@
       },
       {
         "FontFamily": 2,
-        "BorderBottom": null,
-        "BorderTop": null,
-        "BorderLeft": null,
-        "BorderRight": null,
-        "ShrinkToFit": true
-      },
-      {
-        "FontFamily": 2,
-        "FontSize": 12.0,
-        "Formatter": 9,
-        "HorizontalAlignment": 6,
+        "FontSize": 14.666666666666666,
+        "Formatter": 12,
+        "HorizontalAlignment": 10,
         "BorderBottom": null,
         "BorderTop": null,
         "BorderLeft": null,
@@ -861,7 +1154,9 @@
         "Accent 5 80",
         "Accent 1 80",
         "yyyy/m/d",
-        "Right"
+        "Right",
+        "#,##0_ ;[Red]-#,##0",
+        "yyyy/MM/dd"
       ],
       "Borders": [
         {
@@ -973,12 +1268,12 @@
       "6,26": 7,
       "6,27": 7,
       "6,28": 7,
-      "6,34": 7,
-      "6,35": 7,
-      "6,36": 7,
-      "6,37": 7,
-      "6,38": 7,
-      "6,39": 14,
+      "6,34": 14,
+      "6,35": 14,
+      "6,36": 14,
+      "6,37": 14,
+      "6,38": 14,
+      "6,39": 15,
       "6,40": 8,
       "6,41": 8,
       "6,42": 8,
@@ -1011,12 +1306,18 @@
       "6,69": 7,
       "6,70": 7,
       "6,71": 7,
-      "6,72": 15,
-      "6,73": 15,
-      "6,74": 15,
+      "6,72": 7,
+      "6,73": 7,
+      "6,74": 7,
       "6,75": 7,
       "6,76": 7,
       "6,77": 7,
+      "6,78": 7,
+      "6,79": 7,
+      "6,80": 7,
+      "6,81": 7,
+      "6,82": 7,
+      "6,83": 7,
       "7,8": 16,
       "7,9": 8,
       "7,10": 8,
@@ -1042,12 +1343,12 @@
       "7,30": 8,
       "7,31": 8,
       "7,32": 8,
-      "7,33": 18,
+      "7,33": 8,
       "7,34": 17,
       "7,35": 8,
       "7,36": 8,
       "7,37": 8,
-      "7,38": 18,
+      "7,38": 8,
       "7,39": 19,
       "7,40": 20,
       "7,41": 20,
@@ -1056,12 +1357,12 @@
       "7,44": 20,
       "7,45": 21,
       "7,46": 7,
-      "7,47": 19,
+      "7,47": 22,
       "7,48": 20,
       "7,49": 20,
       "7,50": 20,
       "7,51": 20,
-      "7,52": 22,
+      "7,52": 23,
       "7,53": 17,
       "7,54": 8,
       "7,55": 8,
@@ -1070,7 +1371,7 @@
       "7,58": 8,
       "7,59": 8,
       "7,60": 7,
-      "7,61": 23,
+      "7,61": 24,
       "7,62": 8,
       "7,63": 8,
       "7,64": 8,
@@ -1079,42 +1380,52 @@
       "7,67": 8,
       "7,68": 7,
       "7,69": 7,
-      "7,70": 24,
+      "7,70": 25,
+      "7,71": 7,
+      "7,72": 7,
+      "7,73": 7,
+      "7,74": 7,
       "7,75": 7,
       "7,76": 7,
       "7,77": 7,
-      "8,8": 25,
+      "7,78": 26,
+      "7,79": 7,
+      "7,80": 7,
+      "7,81": 7,
+      "7,82": 7,
+      "7,83": 7,
+      "8,8": 27,
       "8,9": 8,
       "8,10": 8,
       "8,11": 8,
       "8,12": 8,
       "8,13": 8,
       "8,14": 8,
-      "8,15": 25,
+      "8,15": 27,
       "8,16": 8,
       "8,17": 8,
       "8,18": 8,
       "8,19": 8,
       "8,20": 8,
       "8,21": 8,
-      "8,22": 25,
+      "8,22": 27,
       "8,23": 8,
       "8,24": 8,
       "8,25": 8,
       "8,26": 8,
       "8,27": 8,
-      "8,28": 8,
-      "8,29": 26,
-      "8,30": 27,
-      "8,31": 27,
-      "8,32": 27,
-      "8,33": 27,
-      "8,34": 26,
-      "8,35": 27,
-      "8,36": 27,
-      "8,37": 27,
-      "8,38": 27,
-      "8,39": 8,
+      "8,28": 18,
+      "8,29": 27,
+      "8,30": 8,
+      "8,31": 8,
+      "8,32": 8,
+      "8,33": 8,
+      "8,34": 27,
+      "8,35": 8,
+      "8,36": 8,
+      "8,37": 8,
+      "8,38": 8,
+      "8,39": 28,
       "8,40": 8,
       "8,41": 8,
       "8,42": 8,
@@ -1127,16 +1438,16 @@
       "8,49": 8,
       "8,50": 8,
       "8,51": 8,
-      "8,52": 18,
-      "8,53": 18,
-      "8,54": 28,
-      "8,55": 28,
-      "8,56": 28,
-      "8,57": 28,
-      "8,58": 28,
-      "8,59": 29,
+      "8,52": 29,
+      "8,53": 29,
+      "8,54": 30,
+      "8,55": 30,
+      "8,56": 30,
+      "8,57": 30,
+      "8,58": 30,
+      "8,59": 31,
       "8,60": 7,
-      "8,61": 30,
+      "8,61": 32,
       "8,62": 8,
       "8,63": 8,
       "8,64": 8,
@@ -1145,54 +1456,220 @@
       "8,67": 8,
       "8,68": 7,
       "8,69": 7,
+      "8,70": 7,
+      "8,71": 7,
+      "8,72": 7,
+      "8,73": 7,
+      "8,74": 7,
       "8,75": 7,
       "8,76": 7,
       "8,77": 7,
+      "8,78": 7,
+      "8,79": 7,
+      "8,80": 7,
+      "8,81": 7,
+      "8,82": 7,
+      "8,83": 7,
       "9,22": 6,
       "10,22": 6,
-      "11,1": 31,
-      "11,2": 31,
-      "11,3": 31,
-      "11,4": 31,
-      "11,5": 31,
-      "11,6": 31,
-      "11,7": 31,
-      "11,12": 31,
-      "11,19": 31,
-      "11,27": 32,
-      "11,35": 32,
-      "11,44": 32,
-      "11,49": 32,
-      "11,52": 32,
-      "11,64": 32,
-      "11,67": 32,
-      "11,72": 33,
-      "11,73": 33,
-      "11,74": 33,
-      "11,75": 32,
-      "11,79": 34,
+      "11,1": 33,
+      "11,2": 33,
+      "11,3": 33,
+      "11,4": 33,
+      "11,5": 33,
+      "11,6": 33,
+      "11,7": 33,
+      "11,17": 34,
+      "11,18": 7,
+      "11,19": 7,
+      "11,20": 7,
+      "11,21": 7,
+      "11,22": 7,
+      "11,23": 7,
+      "11,24": 34,
+      "11,25": 7,
+      "11,26": 7,
+      "11,27": 7,
+      "11,28": 7,
+      "11,29": 7,
+      "11,30": 7,
+      "11,31": 7,
+      "11,32": 35,
+      "11,33": 7,
+      "11,34": 7,
+      "11,35": 7,
+      "11,36": 7,
+      "11,37": 7,
+      "11,38": 7,
+      "11,39": 7,
+      "11,40": 35,
+      "11,41": 7,
+      "11,42": 7,
+      "11,43": 7,
+      "11,44": 7,
+      "11,45": 7,
+      "11,46": 7,
+      "11,47": 7,
+      "11,48": 7,
+      "11,49": 7,
+      "11,50": 7,
+      "11,51": 7,
+      "11,52": 7,
+      "11,53": 7,
+      "11,54": 35,
+      "11,55": 7,
+      "11,56": 7,
+      "11,57": 7,
+      "11,58": 7,
+      "11,59": 34,
+      "11,60": 7,
+      "11,61": 7,
+      "11,62": 7,
+      "11,63": 7,
+      "11,64": 7,
+      "11,65": 7,
+      "11,66": 7,
+      "11,67": 7,
+      "11,68": 7,
+      "11,69": 7,
+      "11,70": 7,
+      "11,71": 7,
+      "11,72": 7,
+      "11,73": 7,
+      "11,74": 7,
+      "11,75": 35,
+      "11,76": 7,
+      "11,77": 7,
+      "11,78": 7,
+      "11,79": 7,
       "11,80": 34,
-      "11,81": 35,
-      "12,1": 31,
-      "12,2": 31,
-      "12,3": 31,
-      "12,4": 31,
-      "12,5": 31,
-      "12,6": 31,
+      "11,81": 7,
+      "11,82": 7,
+      "11,83": 7,
+      "11,84": 7,
+      "11,85": 7,
+      "11,86": 34,
+      "11,87": 7,
+      "11,88": 7,
+      "11,89": 7,
+      "11,90": 7,
+      "11,91": 34,
+      "11,92": 7,
+      "11,93": 7,
+      "11,94": 7,
+      "11,95": 7,
+      "11,96": 34,
+      "11,97": 7,
+      "11,98": 7,
+      "11,99": 7,
+      "11,100": 7,
+      "11,101": 35,
+      "11,102": 7,
+      "11,103": 7,
+      "11,104": 35,
+      "11,105": 7,
+      "11,106": 7,
+      "11,107": 7,
+      "11,108": 7,
+      "12,1": 33,
+      "12,2": 33,
+      "12,3": 33,
+      "12,4": 33,
+      "12,5": 33,
+      "12,6": 33,
       "12,7": 36,
-      "12,12": 31,
-      "12,19": 31,
-      "12,27": 37,
-      "12,35": 37,
-      "12,44": 37,
+      "12,17": 34,
+      "12,18": 7,
+      "12,19": 7,
+      "12,20": 7,
+      "12,21": 7,
+      "12,22": 7,
+      "12,23": 7,
+      "12,24": 34,
+      "12,25": 7,
+      "12,26": 7,
+      "12,27": 7,
+      "12,28": 7,
+      "12,29": 7,
+      "12,30": 7,
+      "12,31": 7,
+      "12,32": 34,
+      "12,33": 7,
+      "12,34": 7,
+      "12,35": 7,
+      "12,36": 7,
+      "12,37": 7,
+      "12,38": 7,
+      "12,39": 7,
+      "12,40": 34,
+      "12,41": 7,
+      "12,42": 7,
+      "12,43": 7,
+      "12,44": 7,
+      "12,45": 7,
+      "12,46": 7,
+      "12,47": 7,
+      "12,48": 7,
       "12,49": 37,
-      "12,52": 37,
-      "12,64": 38,
-      "12,67": 31,
-      "12,75": 7,
-      "12,79": 39,
-      "12,80": 39,
-      "12,81": 40,
+      "12,50": 7,
+      "12,51": 7,
+      "12,52": 7,
+      "12,53": 7,
+      "12,54": 34,
+      "12,55": 7,
+      "12,56": 7,
+      "12,57": 7,
+      "12,58": 7,
+      "12,59": 34,
+      "12,60": 7,
+      "12,61": 7,
+      "12,62": 7,
+      "12,63": 7,
+      "12,64": 7,
+      "12,65": 7,
+      "12,66": 7,
+      "12,67": 7,
+      "12,68": 7,
+      "12,69": 7,
+      "12,70": 7,
+      "12,71": 7,
+      "12,72": 7,
+      "12,73": 7,
+      "12,74": 7,
+      "12,75": 34,
+      "12,76": 7,
+      "12,77": 7,
+      "12,78": 7,
+      "12,79": 7,
+      "12,80": 34,
+      "12,81": 7,
+      "12,82": 7,
+      "12,83": 7,
+      "12,84": 7,
+      "12,85": 7,
+      "12,86": 38,
+      "12,87": 7,
+      "12,88": 7,
+      "12,89": 7,
+      "12,90": 7,
+      "12,91": 38,
+      "12,92": 7,
+      "12,93": 7,
+      "12,94": 7,
+      "12,95": 7,
+      "12,96": 38,
+      "12,97": 7,
+      "12,98": 7,
+      "12,99": 7,
+      "12,100": 7,
+      "12,101": 39,
+      "12,102": 7,
+      "12,103": 7,
+      "12,104": 40,
+      "12,105": 7,
+      "12,106": 7,
+      "12,107": 7,
+      "12,108": 7,
       "47,8": 7,
       "47,9": 7,
       "47,10": 7,
@@ -1229,53 +1706,64 @@
     "3,21,1,5",
     "3,28,1,5",
     "3,35,1,5",
-    "6,39,1,14",
     "7,8,1,7",
     "7,15,1,7",
     "7,22,1,7",
     "7,29,1,5",
+    "8,8,1,7",
+    "8,15,1,7",
+    "8,22,1,7",
+    "8,29,1,5",
+    "11,7,1,5",
+    "12,7,1,5",
+    "47,8,2,6",
+    "13,1,33,108",
+    "11,104,1,5",
+    "12,104,1,5",
+    "6,39,1,14",
     "7,34,1,5",
     "7,39,1,6",
     "7,45,2,2",
     "7,47,1,6",
     "7,53,1,7",
     "7,61,1,7",
-    "8,8,1,7",
-    "8,15,1,7",
-    "8,22,1,7",
-    "8,29,1,5",
     "8,34,1,5",
     "8,39,1,6",
     "8,47,1,6",
     "8,53,1,7",
     "8,61,1,7",
-    "11,7,1,5",
-    "11,12,1,7",
-    "11,19,1,8",
-    "11,27,1,8",
-    "11,35,1,9",
-    "11,44,1,5",
-    "11,49,1,3",
-    "11,52,1,12",
-    "11,64,1,3",
-    "11,67,1,5",
-    "11,75,1,4",
-    "11,81,1,5",
-    "12,7,1,5",
-    "12,12,1,7",
-    "12,19,1,8",
-    "12,27,1,8",
-    "12,35,1,9",
-    "12,44,1,5",
-    "12,49,1,3",
-    "12,52,1,12",
-    "12,64,1,3",
-    "12,67,1,5",
-    "12,75,1,4",
-    "12,81,1,5",
-    "13,1,33,86",
-    "47,8,2,6",
-    "7,70,2,5"
+    "7,70,2,5",
+    "7,78,2,6",
+    "11,17,1,7",
+    "11,24,1,8",
+    "11,32,1,8",
+    "11,40,1,9",
+    "12,17,1,7",
+    "12,24,1,8",
+    "12,32,1,8",
+    "12,40,1,9",
+    "12,54,1,5",
+    "11,54,1,5",
+    "12,59,1,9",
+    "11,59,1,9",
+    "12,49,1,5",
+    "11,49,1,5",
+    "12,75,1,5",
+    "11,75,1,5",
+    "11,101,1,3",
+    "12,101,1,3",
+    "12,96,1,5",
+    "11,96,1,5",
+    "12,91,1,5",
+    "11,91,1,5",
+    "12,80,1,6",
+    "11,80,1,6",
+    "12,86,1,5",
+    "11,86,1,5",
+    "12,68,1,7",
+    "11,68,1,7",
+    "12,12,1,5",
+    "11,12,1,5"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -1296,6 +1784,7 @@
     },
     "RowBreakLines": [],
     "RepeatRangeSettings": [],
+    "RelatedDataTableName": "ymia_v_thatchu",
     "ConditionFormatRulesCollection": {
       "Rules": []
     }
@@ -1304,4 +1793,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//rtsba9UD8vf8Q2gipEAXc0EcCbHqfP0ja1Oq1ws4Qktqbg68Qb0kf6J7SpBT3XuJfRGwBNnvZM5f9AhgcgYSH8UQLcnR6PKOraUznxASjzvHeghGZ7WiLYJVMasgPObHwKBVE+aTy/4F9Gs597OLPbn2IqGaMo7ofQ8XyWKHvsT3JKmRAlgReZhxGQUhVFtGYmFaLVqomB451ROC5W+TBluAFLilf9OhWn7x02H3f7da1RTQ5btYMElChOY+YltbVcbw9RWW2CBD1AIj652yca88qRwGm1rKoCD5J/SbwUEWSd2/BIjw1jbK+X364DFUSS7/It2zkbGk7DbcqWY5mv2uia66++cvFQxjJQuMAt78PvuF2OT/5tQm+cMFhNIWtVuBdOsnrRTE4TEiS8rEHd51BtEWX3J2L3fXOd+2jH/REat5ZECKUWmUuWlyehNBqMeDN5ajAERaCPRmcFfUy/gzOFJ/GGy2vHiYZtGzd0VRmsACqW5ZQqAWuvSAjHfl8nBc/z/HNxBUXYc72MIPVUjLjsq7vzmbcM1gG5zavlb1yjJGgURzopUAo3K+Hrmv3x0Ulc9AbPJke4D4CLBan2GnHfQqtPuMtZm9MzdoTP3JlWpz4kV49c361hyypMw57gnJiChElLAZLxLMoziE3v3htAA3h4SSUeltSnPWu1wDmm5Z+PJktJU3SDgrX6RrgWKpa7UDrcmuVjYqndzxRZf5Vecn/BroJj6+35oWk81A8MH/gJjPIs1irnLzvCZ1X8YeCAdru8AaaummNJzwdSGvC/p/munqmH5kTWzLgU9zNAa5R6q66/xc3MFudakk0eIedS73qqCl6MOx4kV775gUbgYsp9gbXsgA5woS+3/QcGrqgdCx7EeDgE+rg2Sf19NU8N+ZAPXCXlQYIRK9nA==|920
+}//mqyOPeURksWfU3CewHGK76T2Ysk7YonM4KG81vvR7X8g/KHbon1jTISPJGXyOC55Ps7Zqk/iQsQiN8GwPkCkDmpnqONOP7l6Nqm2/OebSWwqRiLJ/jbgheDLbuZP9o/vSdk+DK+miGH9Hy+T2sSw9ZBMXbLtnBuSTlZelPVkKH83jc3enh4A7vTFeF+Nh5w9A8RjlPJi9XcKXGIqssXbtdMvvD37ZDCjD2oyNpWx/zU4MBuWMkCn6mZCAZgYOpc+PBvt9UDiJ4wplQ7d/pKh6I6wHqYtloNdrp88Z+oZYVjTCa3qYPA2L4GADO8ZNiWuxW3LZcUrAaWILzvJz08n+5Suoq+EdpwTs0yN7ijxxfJ9TfQO2voGYGG9vxlJp+sNbDBA+dhNlxnxSvt6/uo2LJ+MvgYYja7gFpMBUTDfsbYjhE+yUuNABJq8gcNsD0HaXY439MQumxZGLLkkqL01qiKSEV1Vv9FzY9UEb6ljEtLfq2RjXrEpU1PaeI/yRSq5YhygyH9fRvny8pEiZEKtzHZ2tkdNVaDVvrvleXDDPJ9LzF/oq6FURcfFt4rc/Vdz7Od/gm/NDx0IwH2nyEUb+es2ENiUgH1AwDJL5IL7B0tozLx0OEnTKbKsgtrKTvctOaFJDU34yhfUCu3uhUTxjauceP9bVKQmW1JE8J1vAQ6RNkxTnT0pL0DxAsORSUQlP8WFPl0ER3Tr2rGluS5eARqAWt7HE2Xy1IHU96k/Xy88D6DPPSv+NzOUtSpBIyNuMa0OyGQY2zV5AZGULn4yXmeRU3dexF1qos40GW78FlfkPO3lDqxy1uVd8NVzOG8jGylKIWWuHHOYH3gOXxvSAS08EvAA4Did1KaoxFhTTX8p1Y0V0z9Pmq2+VcSte5AFXu93Bdqt+TUb9p1a6qCDEg==|920

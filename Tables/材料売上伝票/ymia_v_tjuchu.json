@@ -56,6 +56,20 @@
     },
     {
       "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 30,
+      "Name": "注文番号",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 8,
+      "Name": "営業担当者コード",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
       "DatabaseColumnType": "longtext",
       "MaxLength": 16777216,
       "Name": "物件名",
@@ -242,6 +256,30 @@
       "MaxLength": -1,
       "Name": "代表販売金額",
       "ColumnType": "System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": false,
+      "DatabaseColumnType": "tinyint",
+      "MaxLength": -1,
+      "Name": "出荷日確定フラグ",
+      "ColumnType": "System.Boolean, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "date",
+      "MaxLength": -1,
+      "Name": "出荷日",
+      "ColumnType": "System.DateTime, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0,
+      "Required": true,
+      "DatabaseColumnType": "int",
+      "MaxLength": -1,
+      "Name": "出荷フラグ",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
     }
   ],
   "ExternalDatabaseInfo": {
@@ -249,7 +287,7 @@
     "ConnectionId": "MySql1",
     "SourceTableName": "ymia_v_tjuchu",
     "SourceTableSchema": "",
-    "CreateViewSql": "select `j`.`JUCHU_NBR` AS `受注No`,`j`.`KANRI_NBR` AS `管理No`,`j`.`SEIBAN` AS `製番`,`j`.`TEHAI_KOBAN` AS `手配工番`,`j`.`TOROKU_TIMESTAMP` AS `受注日`,`j`.`KIBO_NOKI` AS `希望納期`,`j`.`BUNRUI` AS `受注_分類区分`,trim(regexp_replace(replace(`s`.`KENMEI`,'　',' '),' +',' ')) AS `物件名`,`j`.`KIGYO_CODE` AS `企業コード`,`j`.`TORIHIKISAKI_CODE` AS `取引先コード`,trim(regexp_replace(replace(`t`.`TORIHIKISAKI_NAME`,'　',' '),' +',' ')) AS `取引先名`,trim(regexp_replace(replace(`t`.`TORIHIKISAKI_NAME_RYAKU`,'　',' '),' +',' ')) AS `取引先略名`,`t`.`EDI_KUBUN` AS `EDI区分`,trim(regexp_replace(replace(`t`.`POST_CODE`,'　',' '),' +',' ')) AS `郵便番号`,trim(regexp_replace(replace(`t`.`ADDRESS`,'　',' '),' +',' ')) AS `住所`,trim(regexp_replace(replace(`t`.`PHONE_NBR1`,'　',' '),' +',' ')) AS `電話番号`,trim(regexp_replace(replace(`j`.`NONYUSAKI`,'　',' '),' +',' ')) AS `納入先コード`,trim(regexp_replace(replace(`n`.`TORIHIKISAKI_NAME`,'　',' '),' +',' ')) AS `納入先正式名`,trim(regexp_replace(replace(`j`.`NONYUSAKI_RYAKU`,'　',' '),' +',' ')) AS `納入先略名`,trim(regexp_replace(replace(`n`.`ADDRESS`,'　',' '),' +',' ')) AS `納入先住所`,trim(regexp_replace(replace(`j`.`KOKYAKU_TANTOSHA`,'　',' '),' +',' ')) AS `顧客担当者`,trim(regexp_replace(replace(`j`.`SAISHU_USER`,'　',' '),' +',' ')) AS `最終ユーザー`,`j`.`ORDER_NO` AS `オーダーNo`,`j`.`KISHU` AS `機種`,`j`.`KIBAN` AS `機番`,`j`.`SHIYO_CODE` AS `仕様コード`,`j`.`HONTAI_KAKAKU` AS `本体価格`,`m1`.`MEISAI_NBR` AS `初回明細No`,`m1`.`BUNRUI_KUBUN` AS `分類区分`,`m1`.`HINBAN` AS `代表品番`,trim(regexp_replace(replace(`m1`.`HINMEI`,'　',' '),' +',' ')) AS `代表品名`,`m1`.`SURYO` AS `代表数量`,`m1`.`HANBAI_TANKA` AS `代表販売単価`,`m1`.`HANBAI_KINGAKU` AS `代表販売金額` from ((((`tjuchu` `j` left join `tshodan` `s` on(((`j`.`KANRI_NBR` = `s`.`KANRI_NBR`) and (`s`.`RIREKI_SEQ_NBR` = (select max(`s2`.`RIREKI_SEQ_NBR`) from `tshodan` `s2` where (`s2`.`KANRI_NBR` = `j`.`KANRI_NBR`)))))) left join `mtorihiki` `t` on(((`j`.`KIGYO_CODE` = `t`.`KIGYO_CODE`) and (`j`.`TORIHIKISAKI_CODE` = `t`.`TORIHIKISAKI_CODE`)))) left join `mtorihiki` `n` on(((`j`.`KIGYO_CODE` = `n`.`KIGYO_CODE`) and (`j`.`NONYUSAKI` = `n`.`TORIHIKISAKI_CODE`)))) left join (select `jm`.`SHAIN_CODE` AS `SHAIN_CODE`,`jm`.`JUCHU_NBR` AS `JUCHU_NBR`,`jm`.`RIREKI_SEQ_NBR` AS `RIREKI_SEQ_NBR`,`jm`.`EDABAN` AS `EDABAN`,`jm`.`BUNRUI_KUBUN` AS `BUNRUI_KUBUN`,`jm`.`SEIBAN` AS `SEIBAN`,`jm`.`KIKAI_KOBAN` AS `KIKAI_KOBAN`,`jm`.`MEISAI_NBR` AS `MEISAI_NBR`,`jm`.`KOJI_KUBUN` AS `KOJI_KUBUN`,`jm`.`HINBAN` AS `HINBAN`,`jm`.`HINMEI` AS `HINMEI`,`jm`.`BIKO` AS `BIKO`,`jm`.`KEISHIKI` AS `KEISHIKI`,`jm`.`SURYO` AS `SURYO`,`jm`.`TANI_CODE` AS `TANI_CODE`,`jm`.`YOTEI_GENKA_TANKA` AS `YOTEI_GENKA_TANKA`,`jm`.`YOTEI_GENKA_KINGAKU` AS `YOTEI_GENKA_KINGAKU`,`jm`.`GENKA_TANKA` AS `GENKA_TANKA`,`jm`.`GENKA_KINGAKU` AS `GENKA_KINGAKU`,`jm`.`HANBAI_TANKA` AS `HANBAI_TANKA`,`jm`.`HANBAI_KINGAKU` AS `HANBAI_KINGAKU`,`jm`.`TSUKA_CODE` AS `TSUKA_CODE`,`jm`.`SHUKKA_TAISHO_FLAG` AS `SHUKKA_TAISHO_FLAG`,`jm`.`SAKUZU_CHECK_FLAG` AS `SAKUZU_CHECK_FLAG`,`jm`.`SAKUZU_BIKO` AS `SAKUZU_BIKO`,`jm`.`KANRYO_FLAG` AS `KANRYO_FLAG`,`jm`.`KOJO_SHUKKA_DATE` AS `KOJO_SHUKKA_DATE`,`jm`.`TOROKU_TIMESTAMP` AS `TOROKU_TIMESTAMP`,`jm`.`TOROKUSHA_CODE` AS `TOROKUSHA_CODE`,`jm`.`KOSHIN_TIMESTAMP` AS `KOSHIN_TIMESTAMP`,`jm`.`KOSHINSHA_CODE` AS `KOSHINSHA_CODE` from (`tjuchum` `jm` join (select `tjuchum`.`JUCHU_NBR` AS `JUCHU_NBR`,min(`tjuchum`.`MEISAI_NBR`) AS `MIN_MEISAI_NBR` from `tjuchum` group by `tjuchum`.`JUCHU_NBR`) `min_m` on(((`jm`.`JUCHU_NBR` = `min_m`.`JUCHU_NBR`) and (`jm`.`MEISAI_NBR` = `min_m`.`MIN_MEISAI_NBR`))))) `m1` on((`j`.`JUCHU_NBR` = `m1`.`JUCHU_NBR`))) where (`j`.`TEHAI_KOBAN` like 'P%')",
+    "CreateViewSql": "select `j`.`JUCHU_NBR` AS `受注No`,`j`.`KANRI_NBR` AS `管理No`,`j`.`SEIBAN` AS `製番`,`j`.`TEHAI_KOBAN` AS `手配工番`,`j`.`TOROKU_TIMESTAMP` AS `受注日`,`j`.`KIBO_NOKI` AS `希望納期`,`j`.`BUNRUI` AS `受注_分類区分`,`j`.`CHUMONSHO_NBR` AS `注文番号`,`j`.`EIGYO_TANTOSHA_CODE` AS `営業担当者コード`,trim(regexp_replace(replace(`s`.`KENMEI`,'　',' '),' +',' ')) AS `物件名`,`j`.`KIGYO_CODE` AS `企業コード`,`j`.`TORIHIKISAKI_CODE` AS `取引先コード`,trim(regexp_replace(replace(`t`.`TORIHIKISAKI_NAME`,'　',' '),' +',' ')) AS `取引先名`,trim(regexp_replace(replace(`t`.`TORIHIKISAKI_NAME_RYAKU`,'　',' '),' +',' ')) AS `取引先略名`,`t`.`EDI_KUBUN` AS `EDI区分`,trim(regexp_replace(replace(`t`.`POST_CODE`,'　',' '),' +',' ')) AS `郵便番号`,trim(regexp_replace(replace(`t`.`ADDRESS`,'　',' '),' +',' ')) AS `住所`,trim(regexp_replace(replace(`t`.`PHONE_NBR1`,'　',' '),' +',' ')) AS `電話番号`,trim(regexp_replace(replace(`j`.`NONYUSAKI`,'　',' '),' +',' ')) AS `納入先コード`,trim(regexp_replace(replace(`n`.`TORIHIKISAKI_NAME`,'　',' '),' +',' ')) AS `納入先正式名`,trim(regexp_replace(replace(`j`.`NONYUSAKI_RYAKU`,'　',' '),' +',' ')) AS `納入先略名`,trim(regexp_replace(replace(`n`.`ADDRESS`,'　',' '),' +',' ')) AS `納入先住所`,trim(regexp_replace(replace(`j`.`KOKYAKU_TANTOSHA`,'　',' '),' +',' ')) AS `顧客担当者`,trim(regexp_replace(replace(`j`.`SAISHU_USER`,'　',' '),' +',' ')) AS `最終ユーザー`,`j`.`ORDER_NO` AS `オーダーNo`,`j`.`KISHU` AS `機種`,`j`.`KIBAN` AS `機番`,`j`.`SHIYO_CODE` AS `仕様コード`,`j`.`HONTAI_KAKAKU` AS `本体価格`,`m1`.`MEISAI_NBR` AS `初回明細No`,`m1`.`BUNRUI_KUBUN` AS `分類区分`,`m1`.`HINBAN` AS `代表品番`,trim(regexp_replace(replace(`m1`.`HINMEI`,'　',' '),' +',' ')) AS `代表品名`,`m1`.`SURYO` AS `代表数量`,`m1`.`HANBAI_TANKA` AS `代表販売単価`,`m1`.`HANBAI_KINGAKU` AS `代表販売金額`,`sy`.`CHUI_FLAG` AS `出荷日確定フラグ`,`sy`.`SHUKKA_DATE` AS `出荷日`,(case when (`sy`.`SHUKKA_DATE` is not null) then 1 else 0 end) AS `出荷フラグ` from (((((`tjuchu` `j` left join `tshodan` `s` on(((`j`.`KANRI_NBR` = `s`.`KANRI_NBR`) and (`s`.`RIREKI_SEQ_NBR` = (select max(`s2`.`RIREKI_SEQ_NBR`) from `tshodan` `s2` where (`s2`.`KANRI_NBR` = `j`.`KANRI_NBR`)))))) left join `mtorihiki` `t` on(((`j`.`KIGYO_CODE` = `t`.`KIGYO_CODE`) and (`j`.`TORIHIKISAKI_CODE` = `t`.`TORIHIKISAKI_CODE`)))) left join `mtorihiki` `n` on(((`j`.`KIGYO_CODE` = `n`.`KIGYO_CODE`) and (`j`.`NONYUSAKI` = `n`.`TORIHIKISAKI_CODE`)))) left join (select `jm`.`SHAIN_CODE` AS `SHAIN_CODE`,`jm`.`JUCHU_NBR` AS `JUCHU_NBR`,`jm`.`RIREKI_SEQ_NBR` AS `RIREKI_SEQ_NBR`,`jm`.`EDABAN` AS `EDABAN`,`jm`.`BUNRUI_KUBUN` AS `BUNRUI_KUBUN`,`jm`.`SEIBAN` AS `SEIBAN`,`jm`.`KIKAI_KOBAN` AS `KIKAI_KOBAN`,`jm`.`MEISAI_NBR` AS `MEISAI_NBR`,`jm`.`KOJI_KUBUN` AS `KOJI_KUBUN`,`jm`.`HINBAN` AS `HINBAN`,`jm`.`HINMEI` AS `HINMEI`,`jm`.`BIKO` AS `BIKO`,`jm`.`KEISHIKI` AS `KEISHIKI`,`jm`.`SURYO` AS `SURYO`,`jm`.`TANI_CODE` AS `TANI_CODE`,`jm`.`YOTEI_GENKA_TANKA` AS `YOTEI_GENKA_TANKA`,`jm`.`YOTEI_GENKA_KINGAKU` AS `YOTEI_GENKA_KINGAKU`,`jm`.`GENKA_TANKA` AS `GENKA_TANKA`,`jm`.`GENKA_KINGAKU` AS `GENKA_KINGAKU`,`jm`.`HANBAI_TANKA` AS `HANBAI_TANKA`,`jm`.`HANBAI_KINGAKU` AS `HANBAI_KINGAKU`,`jm`.`TSUKA_CODE` AS `TSUKA_CODE`,`jm`.`SHUKKA_TAISHO_FLAG` AS `SHUKKA_TAISHO_FLAG`,`jm`.`SAKUZU_CHECK_FLAG` AS `SAKUZU_CHECK_FLAG`,`jm`.`SAKUZU_BIKO` AS `SAKUZU_BIKO`,`jm`.`KANRYO_FLAG` AS `KANRYO_FLAG`,`jm`.`KOJO_SHUKKA_DATE` AS `KOJO_SHUKKA_DATE`,`jm`.`TOROKU_TIMESTAMP` AS `TOROKU_TIMESTAMP`,`jm`.`TOROKUSHA_CODE` AS `TOROKUSHA_CODE`,`jm`.`KOSHIN_TIMESTAMP` AS `KOSHIN_TIMESTAMP`,`jm`.`KOSHINSHA_CODE` AS `KOSHINSHA_CODE` from (`tjuchum` `jm` join (select `tjuchum`.`JUCHU_NBR` AS `JUCHU_NBR`,min(`tjuchum`.`MEISAI_NBR`) AS `MIN_MEISAI_NBR` from `tjuchum` group by `tjuchum`.`JUCHU_NBR`) `min_m` on(((`jm`.`JUCHU_NBR` = `min_m`.`JUCHU_NBR`) and (`jm`.`MEISAI_NBR` = `min_m`.`MIN_MEISAI_NBR`))))) `m1` on((`j`.`JUCHU_NBR` = `m1`.`JUCHU_NBR`))) left join (select `ranked_sy`.`JUCHU_NBR` AS `JUCHU_NBR`,`ranked_sy`.`JUCHU_MEISAI_NBR` AS `JUCHU_MEISAI_NBR`,`ranked_sy`.`CHUI_FLAG` AS `CHUI_FLAG`,`ranked_sy`.`SHUKKA_DATE` AS `SHUKKA_DATE` from (select `t_shukka_yotei`.`JUCHU_NBR` AS `JUCHU_NBR`,`t_shukka_yotei`.`JUCHU_MEISAI_NBR` AS `JUCHU_MEISAI_NBR`,`t_shukka_yotei`.`CHUI_FLAG` AS `CHUI_FLAG`,`t_shukka_yotei`.`SHUKKA_DATE` AS `SHUKKA_DATE`,row_number() OVER (PARTITION BY `t_shukka_yotei`.`JUCHU_NBR` ORDER BY `t_shukka_yotei`.`JUCHU_MEISAI_NBR` desc )  AS `rn` from `t_shukka_yotei` where (`t_shukka_yotei`.`JUCHU_MEISAI_NBR` is not null)) `ranked_sy` where (`ranked_sy`.`rn` = 1)) `sy` on((`j`.`JUCHU_NBR` = `sy`.`JUCHU_NBR`))) where (((`j`.`TEHAI_KOBAN` like 'P%') and (`j`.`DELETE_FLG` = 0)) or ((`j`.`TEHAI_KOBAN` like 'G%') and (`j`.`EIGYO_TANTOSHA_CODE` in ('ME021261','9998','ME051284'))))",
     "ViewInfo": {
       "ViewName": "ymia_v_tjuchu",
       "IsUpdatable": true,

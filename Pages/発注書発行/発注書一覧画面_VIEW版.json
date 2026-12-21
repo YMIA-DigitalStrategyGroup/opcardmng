@@ -58,9 +58,8 @@
     "0,7": "TODAY()",
     "0,17": "EDATE(H1,-1)",
     "8,76": "ODATA(\"ymia_m_opcard_pdfhdr?$select=発行回数&$filter=発注番号 eq \"&IF(ISBLANK(E9),\"null\",\"'\"&E9&\"'\"))",
-    "8,2": "IF(ISERROR(BY9),0,BY9)",
     "8,84": "ROW()-1",
-    "8,31": "ODATA(\"mtorihiki?$select=EDI_KUBUN&$filter=TORIHIKISAKI_CODE eq \"&IF(ISBLANK(P9),\"null\",\"'\"&P9&\"'\"))"
+    "8,2": "IF(ISERROR(BY9),0,BY9)"
   },
   "AttachInfos": {
     "3,39": {
@@ -569,31 +568,23 @@
     },
     "8,31": {
       "NameUsedInJavaScript": "EDI区分",
+      "BindingInfo": {
+        "TableName": "ymia_v_thatchu",
+        "ColumnName": "EDI_KUBUN_MT",
+        "GUID": "07e6c801-7f32-445b-b194-67c19f037db9"
+      },
       "CellType": {
         "$type": "Forguncy.DropDownListCellType, ServerDesignerCommon",
-        "IsBounding": true,
-        "DataSource": "mname",
-        "ValueColumnBindingInfo": {
-          "TableName": "mname",
-          "ColumnName": "MEISHO_CODE",
-          "GUID": "91b8be5f-a45d-4440-bdc0-ce3733bfedfb"
-        },
-        "DisplayColumnBindingInfo": {
-          "TableName": "mname",
-          "ColumnName": "MEISHO",
-          "GUID": "b0f1d885-e04f-4fcd-8ec0-d53a750d121f"
-        },
-        "ItemsQuery": {
-          "$type": "ForguncyDataAccess.GeneralCESqlCondition, ForguncyDataAccess",
-          "ColumnBindingInfo": {
-            "TableName": "mname",
-            "ColumnName": "MEISHO_KUBUN",
-            "GUID": "1bdd30dc-ef90-4962-8ec8-a902ac759c39"
+        "Items": [
+          {
+            "Value": "0",
+            "DisplayValue": "しない"
           },
-          "Value": "117"
-        },
-        "AddNullItemWhenBinding": true,
-        "NoneItemText": "しない"
+          {
+            "Value": "2",
+            "DisplayValue": "する"
+          }
+        ]
       },
       "RulesGuidList": [
         "4c2c07d2-c283-40d8-ab9d-e895e6518f63"
@@ -1143,7 +1134,6 @@
     "0,7,1,4",
     "0,17,1,4",
     "6,1,1,4",
-    "9,1,29,85",
     "0,23,1,3",
     "0,26,1,3",
     "6,5,1,4",
@@ -1152,34 +1142,6 @@
     "4,2,1,11",
     "3,13,1,10",
     "4,13,1,10",
-    "7,2,1,2",
-    "8,10,1,5",
-    "7,10,1,5",
-    "8,15,1,5",
-    "7,15,1,5",
-    "8,31,1,3",
-    "7,31,1,3",
-    "8,34,1,7",
-    "7,34,1,7",
-    "8,41,1,8",
-    "7,41,1,8",
-    "8,20,1,11",
-    "7,20,1,11",
-    "8,4,1,6",
-    "7,4,1,6",
-    "8,2,1,2",
-    "8,58,1,3",
-    "7,58,1,3",
-    "8,61,1,6",
-    "7,61,1,6",
-    "8,74,1,2",
-    "7,74,1,2",
-    "8,67,1,7",
-    "7,67,1,7",
-    "8,78,1,6",
-    "7,78,1,6",
-    "8,49,1,9",
-    "7,49,1,9",
     "3,29,1,8",
     "4,29,1,8",
     "3,39,2,5",
@@ -1188,7 +1150,36 @@
     "3,64,1,7",
     "4,64,1,7",
     "3,71,1,11",
-    "4,71,1,11"
+    "4,71,1,11",
+    "7,2,1,2",
+    "8,2,1,2",
+    "7,4,1,6",
+    "8,4,1,6",
+    "7,10,1,5",
+    "8,10,1,5",
+    "7,15,1,5",
+    "8,15,1,5",
+    "7,20,1,11",
+    "8,20,1,11",
+    "7,34,1,7",
+    "8,34,1,7",
+    "7,41,1,8",
+    "8,41,1,8",
+    "7,49,1,9",
+    "8,49,1,9",
+    "7,58,1,3",
+    "8,58,1,3",
+    "7,61,1,6",
+    "8,61,1,6",
+    "7,67,1,7",
+    "8,67,1,7",
+    "7,74,1,2",
+    "8,74,1,2",
+    "7,78,1,6",
+    "8,78,1,6",
+    "9,1,29,85",
+    "8,31,1,3",
+    "7,31,1,3"
   ],
   "PageInfo": {
     "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
@@ -1230,4 +1221,4 @@
     "PaperSize": {},
     "Margin": {}
   }
-}//53jvWDRCmRPKE2gSryjiUec9XacC1LF1qHOC+XNwLgJcZDPNkai+gY7+rrxwvt5sVR4mDwL/MBbCkOYZOUCBhJT8fSx79qJ87p64IBi04Y3KYUUKrsAuHuHZOOOGtWCRT15yv8lDmDsJ8Wri5ZjCRqKHX9jhYcdnF3UNaFrE6w1XvSiCpJta6tUe8RsSvJETIz476at1diNdjGYUZeLVYL+NA83w156CZfWXG/NPLrj3XXrbumLmr6fUAvL/8NorWPv7Or1diYm8+N4wGwufhlhdRA5uNkPDreb1sTeEhxxGXaaMjKQvQnN+lCgw1bMJsPPWLopU6basfI+5M1+1IhgRxB2+AGzHaEW2CqaWjUeOCaST2wDtODAyNLqFtf44u2rhyIdX7fioIutjUSUye+kWt/b7GSTwoQE2Rv18C53Fyze+Uux9uAlrjAR4ntFz+IJo0Z6MFTrpo7ha/x6pN2xOnPOGgYjRJ0bbhm5HIvl/BH32UB3L8mb6nyR8vJ1sLdWEugr4Yj9ZltOu6x3heXfEo+sOcyUuQ4uNt0Hh2TVnnZcHWrY9UcHpL9iLeF7idM3KRb3QY+x84sM65mCMPXGjyaM4B11nOPQqyRMcUp8ZwCGHPyJsGZ1Z7BAMbwJLwKtX+m94aAV+mKAmKgIIgYlRf2nQjn3tX1Q/X/BP37Ipn7QLF6r7GC99OGVLrfGRN8xVQO4NeE8gupoNq9KJ0X/VduhJNQuKKNlnyR1wcW/5LskhMw7+RH4ejugVFI3mWQXLiHH7nOEQaVw8QaPWoRRRqBZLCUDYCmZNuwSaVUT8KBfhgezb9xuZZkKlcpahPCER6IWEtGWqNWbgWQPlWniO+HYeMWDKJNuQ0pRrFZ7CNWy2K+qJLqB6rUEl6s0pGkSYD0Zve8L67v5hfrK23g==|920
+}//mjqGkg3/YyzV+/LxEkmujO+kgvPDx+kmaSTMkS7vc/E58pBAtdEwStefIZ/5/w1KuH77A3hoUvyscIEEMhb2iKKunqwmD1dOJqpzRHost/iNwoFkihBApZMvV0VJ2/gZZ9F3wjssAX40oaethrksl3hIMlE1OKBjQk7rS7ss7mt6aAQjVx4MybbllHg15cmi8AQn1WPmXH989NcBGRMQhkAlmGFDFaQjJAavQZiMqJdLwDlf8pQQLvdGHWtiHZTXNqHNpiVhgc9VvBm3qJ6CzreV/u44HZUwcrq0y6HkyU7htiREoIfvGj1aYdFU3TNzPmxu8X3LxVh2IPJMrbVV3p68IlVaVkJnN4MXDDq/9rhRb+t0ig5s1fZQAZVIhnu6xEpZ9ufVUqPJETOY+YMJD0ArnUaI31heXOhVw1uW6jxKLtfC8BgBL8BR07Iv8EbqzIqzukUYPAWkPcP5mLla7aAWP9+cMPc63F3gnOJ6qqPVcQrD1oaOEh9epdDm06gaj+s7bRYuXS8Ldz+pMkX5DaS/60Aivcgpy1LisMd4EtwLDxsG6fde2EYDVFNxr+MPMRtMV2mwxSwC0S7VBaBwy9M7poyKJ2FrSt8mnNKw25KUdD6Sr4TwQXNe0XqBKmv0HjQ9sKgxmkxToqQXcKB9W698BXH1DiXEY+jZ5mktgMGvrTExw3lvdlSi7wrctDomUCsKDOoAXN7je/2c+6m2yASyySgHavnA3ZOsOIpV+6x5XfER1tVu2bGJ/OHVAPLKSWSczL7AmS0Zxjhz8A/OzOqwQQXtMuzhmcxY8mZUQhNSs6qWR1b9kvK/injdgKLKzx+oCcOjoFW8wXCF5d2InknyPbVuEgIDLgCLqVjRIHwgfCzWbRTDkSaCJrc9fiCcHSBxwgRjVON5h/rkQUhhxA==|920
