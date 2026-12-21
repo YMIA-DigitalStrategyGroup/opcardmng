@@ -565,5 +565,15 @@
   {
     "ModuleName": "TableView/ymia_v_kojishonin",
     "ModuleType": 23
+  },
+  {
+    "ModuleName": "MasterPCPage/マスターページ1",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\999D4610",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-21T11:32:33.2757169+09:00",
+    "ModuleType": 3
   }
 ]
