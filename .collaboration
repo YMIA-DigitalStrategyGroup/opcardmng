@@ -258,17 +258,7 @@
   },
   {
     "ModuleName": "MasterPCPage/発注管理画面",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\999D4610",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-21T11:31:42.8917773+09:00",
-    "ModuleType": 3,
-    "ToRemoveFiles": [
-      "MasterPages\\発注管理画面.json",
-      "MasterPages\\発注管理画面.rd"
-    ]
+    "ModuleType": 3
   },
   {
     "ModuleName": "ServerCommand/PDFTEMP2PDF",
