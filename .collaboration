@@ -49,7 +49,16 @@
   },
   {
     "ModuleName": "Table/ymia_t_opcard_param",
-    "ModuleType": 7
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\AA121806",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-23T11:59:19.9657859+09:00",
+    "ModuleType": 7,
+    "ToRemoveFiles": [
+      "Tables\\SQLServer\\ymia_t_opcard_param.json"
+    ]
   },
   {
     "ModuleName": "Tables/生産管理システム",
