@@ -366,7 +366,17 @@
   },
   {
     "ModuleName": "PCPage/発注書一覧画面_VIEW版",
-    "ModuleType": 1
+    "State": 1,
+    "LockedBy": {
+      "UserName": "UNITY\\AA121806",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-23T11:27:17.3473766+09:00",
+    "ModuleType": 1,
+    "ToRemoveFiles": [
+      "Pages\\発注書発行\\発注書一覧画面_VIEW版.json",
+      "Pages\\発注書発行\\発注書一覧画面_VIEW版.rd"
+    ]
   },
   {
     "ModuleName": "TableView/ymia_v_thatchu",
