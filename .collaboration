@@ -624,5 +624,15 @@
     },
     "LockDateTime": "2026-12-24T07:53:37.6980932+09:00",
     "ModuleType": 23
+  },
+  {
+    "ModuleName": "Pages/祖先子孫検索",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\AA121806",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-24T11:30:43.5614912+09:00",
+    "ModuleType": 6
   }
 ]
