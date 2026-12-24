@@ -349,6 +349,74 @@
                 ]
               }
             ]
+          },
+          {
+            "Value": "マスタ参照機能",
+            "Text": "マスタ参照機能",
+            "IconPath": "Navigation/181_cart_1.svg",
+            "SelectedIconColor": "Background 1",
+            "SelectedIconColorUseItemColor": true,
+            "IconColorUseItemColor": true,
+            "IsOldMenuPath": false,
+            "CanVisitRoleList": [
+              "FGC_Anonymous"
+            ],
+            "SubItems": [
+              {
+                "Value": "仕切価格参照",
+                "Text": "仕切価格参照",
+                "IconPath": "Navigation/181_cart_1.svg",
+                "SelectedIconColor": "Background 1",
+                "SelectedIconColorUseItemColor": true,
+                "IconColorUseItemColor": true,
+                "IsOldMenuPath": false,
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+                    "PageName": "仕入仕切価格確認"
+                  }
+                ],
+                "CanVisitRoleList": [
+                  "FGC_Anonymous"
+                ]
+              },
+              {
+                "Value": "YGCS部品マスタ",
+                "Text": "YGCS部品マスタ",
+                "IconPath": "Application/131_list_3.svg",
+                "SelectedIconColor": "Background 1",
+                "SelectedIconColorUseItemColor": true,
+                "IconColorUseItemColor": true,
+                "IsOldMenuPath": false,
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+                    "PageName": "YGCS部品表マスタメンテ"
+                  }
+                ],
+                "CanVisitRoleList": [
+                  "FGC_Anonymous"
+                ]
+              },
+              {
+                "Value": "先祖子孫参照",
+                "Text": "先祖子孫参照",
+                "IconPath": "Mobile/391_user_group_1.svg",
+                "SelectedIconColor": "Background 1",
+                "SelectedIconColorUseItemColor": true,
+                "IconColorUseItemColor": true,
+                "IsOldMenuPath": false,
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.NavigateCommand, ServerDesignerCommon",
+                    "PageName": "祖先子孫検索"
+                  }
+                ],
+                "CanVisitRoleList": [
+                  "FGC_Anonymous"
+                ]
+              }
+            ]
           }
         ],
         "Orientation": 0,
@@ -441,4 +509,4 @@
       "Size": "1900,100"
     }
   ]
-}//bw3NMx5dptK4eYLG4CcvlAkgqP6YFFOLQmg3fcKLMGgivVE1/fE49A1Lc9yt7d17BGfz3m6aO8qVmtamJ6TtwBP2B/PQAb3VoMsQGg07Wypq9OR7Tjweq7DUwlRApyaTdoNFgURgWun06DBG7DJyijVJi4aInr2cf4qF8hSdax6cHtXpdnalxxLRBIWXT44K2N3E5BiwIH+wDu8e1nmmOX3VOrpItGUexljJeNsXsfxBlhhueHVm4wZIHOIyULW9Ph4W6z0E+Ung6GonRRghBz+YcChWsj+ZYZGkeJ3ROtz1fo1PnCaXEMRb7nykhE1CIPPE5k2Tym/FmAs829hYFshzS3+RqRWs9rrWOnLyjl1cStc9mP0foN2unqUC+szwBrtnpVDerUBR9BQzRvGfuNmbp60jePf8g8bP8gH94rFXq+1PmBuBgXaCedg+mSez9xzu5mmM4mwGouE2ak0aALQ20Drz2oipLExIQfAWHfIoK0S7xxMQNpVNjyhi9r3lDa7I2pqpr+VoJ23Igfu6HuhQj4q0hydjKGnyNpYvXspEC6RK++NegFXdQD3Z5m4PiqK5bgN99nF1Z4G91oWOALqHfu4RsaXfyKcPV0yF78mxaAH0uutGlua3Vw/oWLaSanna8C++VBQx7T2owbDWcXANtt6mPwHwlilIN2AXhd4JILCwcFdkZrlJ7K0nVY6mVURlH2x7TVvzpeVOH/byJpHmqnvmgOvoAneUmTdNe6ng6Y5WSGPJ8fNrea4ZSqmfb+SGZJXs1wXmF1NIyYLIB2C0W5myYSRHw9LKJq3fNzrB/9t6xANQWVuIZtV5DW7SA4N9W9ArN8wkg2SaYnkQjalQPm0kU41BxCOIFhK5I+2KDjdEon8yMWHZ6gR+XTwpcfkxYcQtTFAXZ7Q3hp35RQ==|920
+}//JdhINQ//86FiOZ9i57nIGaz3WJqUuA6mkcxtXXC8l0BB8ReQ2NZXmDfjcy03Gk7tY2yJRGMINEhrvakHWM4Fl/q0vYPOhaQ4LUn5oVFf4w7FRXO8BZ2nZM8fZqhWM4m2GZkkKAXNgEJwW/knSrq8IZ8DIhsMpnW6qgF5DImS0XQ+JfiHBNTNniJdCHxa7CS7Q8t8A2eNO7UnIt1XOzlhSf0BH8EZMa4OJfcNjfMjbXRx2pDRFVQEKnyB0vjU9rI5KFS1E+DNs9iLeWxuV+fyJ5NJlabM1NBndnyD15HlFmBeuaeVTzc08EcsJskNP6ffZCdfIq/mcjls+w1pKPAS4k2ei8dvBQUVXEFh/yHCoa3zWaBALudAXtotmEreWENkx9lrJi1fjQBIKVkyJxeWD10lr88r3y81IlyD7NgeYIxVjFrSzEBeTHYomn6xehQFTA+W1NEY8AkbBSyKAJeNeDtMbuCKUqOd2XwtkT3+7ubLPGfWnLBsw4hOktuV6j8z5yj4zDJJc/uSm+0zMzc0CZCODGf+KsTrqyFb0y5sZzQbrcIz1VqbwrJ38nQQqPSFsfHWZVGeJjJQcOyNbej5qrKLuERkGle/7y5SuBAOMOC6NXKJsRTzHOQ83IKBN5qDJZ2O77ptEqqrVAazIZs8pqDK1XOwYMWPhqx/0AO099jJCW75dp7yYDjhRbHrkx3CHZjzd0OC4ETmMk6YyEfTLr2w960lCujBzKYTY6E9kTUtxH6PGCTjJYBonBE5XqrdXF3dEBb2DBsR7DKq3zWKJ4B97GdZwDOt/viM9vs0UOgndniD4TKx/t38IYo7Iw7QmbT7l5jH0eKVHkE5qSA3GQXKUzlghzvi333QjVYIVJwEawL+VXOA3hhw7TrSass7RrrkzJzIrBhkcJEIdJz/QQ==|920

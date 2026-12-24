@@ -49,16 +49,7 @@
   },
   {
     "ModuleName": "Table/ymia_t_opcard_param",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-23T11:59:19.9657859+09:00",
-    "ModuleType": 7,
-    "ToRemoveFiles": [
-      "Tables\\SQLServer\\ymia_t_opcard_param.json"
-    ]
+    "ModuleType": 7
   },
   {
     "ModuleName": "Tables/生産管理システム",
@@ -267,17 +258,7 @@
   },
   {
     "ModuleName": "MasterPCPage/発注管理画面",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T07:51:25.4844286+09:00",
-    "ModuleType": 3,
-    "ToRemoveFiles": [
-      "MasterPages\\発注管理画面.json",
-      "MasterPages\\発注管理画面.rd"
-    ]
+    "ModuleType": 3
   },
   {
     "ModuleName": "ServerCommand/PDFTEMP2PDF",
@@ -385,17 +366,7 @@
   },
   {
     "ModuleName": "PCPage/発注書一覧画面_VIEW版",
-    "State": 1,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-23T11:27:17.3473766+09:00",
-    "ModuleType": 1,
-    "ToRemoveFiles": [
-      "Pages\\発注書発行\\発注書一覧画面_VIEW版.json",
-      "Pages\\発注書発行\\発注書一覧画面_VIEW版.rd"
-    ]
+    "ModuleType": 1
   },
   {
     "ModuleName": "TableView/ymia_v_thatchu",
@@ -587,112 +558,46 @@
   },
   {
     "ModuleName": "PCPage/発注書画面_複数_単価有",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-23T11:55:12.173761+09:00",
     "ModuleType": 1
   },
   {
     "ModuleName": "Pages/仕入仕切価格",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T07:52:31.7827899+09:00",
     "ModuleType": 6
   },
   {
     "ModuleName": "PCPage/仕入仕切価格確認",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T07:52:47.7928124+09:00",
     "ModuleType": 1
   },
   {
     "ModuleName": "TableView/ymia_v_pban_option_tanka",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T07:53:37.6980932+09:00",
     "ModuleType": 23
   },
   {
     "ModuleName": "Pages/祖先子孫検索",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T11:30:43.5614912+09:00",
     "ModuleType": 6
   },
   {
     "ModuleName": "PCPage/祖先子孫検索",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T11:31:02.8244373+09:00",
     "ModuleType": 1
   },
   {
     "ModuleName": "TableView/ymia_v_mkosei_ancestors",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T11:40:10.3940005+09:00",
     "ModuleType": 23
   },
   {
     "ModuleName": "TableView/ymia_v_mkosei_descendants",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T11:40:10.3940076+09:00",
     "ModuleType": 23
   },
   {
     "ModuleName": "Table/mkosei",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T12:46:57.1505885+09:00",
     "ModuleType": 7
   },
   {
     "ModuleName": "Table/ymia_t_ygcs_buhin",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T13:44:55.7861362+09:00",
     "ModuleType": 7
   },
   {
     "ModuleName": "PCPage/YGCS部品表マスタメンテ",
-    "State": 3,
-    "LockedBy": {
-      "UserName": "UNITY\\AA121806",
-      "Email": "example@example.com"
-    },
-    "LockDateTime": "2026-12-24T13:49:16.7926611+09:00",
     "ModuleType": 1
   }
 ]

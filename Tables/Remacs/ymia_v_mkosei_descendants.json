@@ -1,0 +1,149 @@
+{
+  "Name": "ymia_v_mkosei_descendants",
+  "Columns": [
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 20,
+      "Name": "ROOT_HINBAN",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 20,
+      "Name": "HINBAN",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 255,
+      "Name": "TARGET_PATH",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0,
+      "Required": true,
+      "DatabaseColumnType": "bigint",
+      "MaxLength": -1,
+      "Name": "TARGET_ID",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "int",
+      "MaxLength": -1,
+      "Name": "TARGET_KAITEI_SEQ_NBR",
+      "ColumnType": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0,
+      "Required": true,
+      "DatabaseColumnType": "bigint",
+      "MaxLength": -1,
+      "Name": "TARGET_DEPTH",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0.0000,
+      "Required": true,
+      "DatabaseColumnType": "decimal",
+      "MaxLength": -1,
+      "Name": "TARGET_SURYO",
+      "ColumnType": "System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 20,
+      "Name": "DESCENDANT_HINBAN",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "Required": true,
+      "DatabaseColumnType": "varchar",
+      "MaxLength": 255,
+      "Name": "DESCENDANT_PATH",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0,
+      "Required": true,
+      "DatabaseColumnType": "bigint",
+      "MaxLength": -1,
+      "Name": "DESCENDANT_ID",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "int",
+      "MaxLength": -1,
+      "Name": "DESCENDANT_KAITEI_SEQ_NBR",
+      "ColumnType": "System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0,
+      "Required": true,
+      "DatabaseColumnType": "bigint",
+      "MaxLength": -1,
+      "Name": "DESCENDANT_DEPTH",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0.0000,
+      "Required": true,
+      "DatabaseColumnType": "decimal",
+      "MaxLength": -1,
+      "Name": "DESCENDANT_SURYO",
+      "ColumnType": "System.Decimal, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DefaultValue": 0,
+      "Required": true,
+      "DatabaseColumnType": "bigint",
+      "MaxLength": -1,
+      "Name": "LEVEL_DIFF",
+      "ColumnType": "System.Int64, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "text",
+      "MaxLength": 16384,
+      "Name": "DESCENDANT_HINBAN_PATH",
+      "ColumnType": "System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    },
+    {
+      "$type": "Forguncy.SaveLoad.BindingColumnSaveData, ServerDesignerCommon",
+      "DatabaseColumnType": "double",
+      "MaxLength": -1,
+      "Name": "CUMULATIVE_SURYO_FROM_TARGET",
+      "ColumnType": "System.Double, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e"
+    }
+  ],
+  "ExternalDatabaseInfo": {
+    "DataBaseType": "6db454c0-531c-4395-9122-921a18942902",
+    "ConnectionId": "MySql1",
+    "SourceTableName": "ymia_v_mkosei_descendants",
+    "SourceTableSchema": "",
+    "CreateViewSql": "with `parsed` as (select `m`.`ID` AS `ID`,`m`.`ROOT_HINBAN` AS `ROOT_HINBAN`,`m`.`HINBAN` AS `HINBAN`,`m`.`KAITEI_SEQ_NBR` AS `KAITEI_SEQ_NBR`,`m`.`PATH` AS `PATH`,`m`.`SURYO` AS `SURYO`,((char_length(`m`.`PATH`) - char_length(replace(`m`.`PATH`,'~',''))) - 1) AS `DEPTH` from `mkosei` `m`) select `t`.`ROOT_HINBAN` AS `ROOT_HINBAN`,`t`.`HINBAN` AS `HINBAN`,`t`.`PATH` AS `TARGET_PATH`,`t`.`ID` AS `TARGET_ID`,`t`.`KAITEI_SEQ_NBR` AS `TARGET_KAITEI_SEQ_NBR`,`t`.`DEPTH` AS `TARGET_DEPTH`,`t`.`SURYO` AS `TARGET_SURYO`,`desc_node`.`HINBAN` AS `DESCENDANT_HINBAN`,`desc_node`.`PATH` AS `DESCENDANT_PATH`,`desc_node`.`ID` AS `DESCENDANT_ID`,`desc_node`.`KAITEI_SEQ_NBR` AS `DESCENDANT_KAITEI_SEQ_NBR`,`desc_node`.`DEPTH` AS `DESCENDANT_DEPTH`,`desc_node`.`SURYO` AS `DESCENDANT_SURYO`,(`desc_node`.`DEPTH` - `t`.`DEPTH`) AS `LEVEL_DIFF`,(select group_concat(`mid`.`HINBAN` order by `mid`.`DEPTH` ASC separator ' > ') from `parsed` `mid` where ((`mid`.`ROOT_HINBAN` = `t`.`ROOT_HINBAN`) and (`mid`.`PATH` like concat(`t`.`PATH`,'%')) and (`desc_node`.`PATH` like concat(`mid`.`PATH`,'%')))) AS `DESCENDANT_HINBAN_PATH`,(select exp(sum(ln(nullif(`mid`.`SURYO`,0)))) from `parsed` `mid` where ((`mid`.`ROOT_HINBAN` = `t`.`ROOT_HINBAN`) and (`mid`.`PATH` like concat(`t`.`PATH`,'%')) and (`desc_node`.`PATH` like concat(`mid`.`PATH`,'%')))) AS `CUMULATIVE_SURYO_FROM_TARGET` from (`parsed` `t` join `parsed` `desc_node` on(((`desc_node`.`ROOT_HINBAN` = `t`.`ROOT_HINBAN`) and (`desc_node`.`PATH` <> `t`.`PATH`) and (`desc_node`.`PATH` like concat(`t`.`PATH`,'%')))))",
+    "ViewInfo": {
+      "ViewName": "ymia_v_mkosei_descendants",
+      "IsUpdatable": true,
+      "QueryColumns": []
+    }
+  },
+  "Indexes": []
+}

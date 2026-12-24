@@ -1,0 +1,498 @@
+{
+  "Rows": {
+    "Count": 43
+  },
+  "Cols": {
+    "Count": 72
+  },
+  "Values": {
+    "1,1": "部品番号",
+    "1,8": "検索",
+    "4,1": "部品番号",
+    "4,7": "部品名和文",
+    "4,17": "仕入先",
+    "4,21": "調達担当",
+    "4,25": "形式",
+    "4,29": "機種区分",
+    "4,33": "商品内訳",
+    "4,37": "部品内訳",
+    "4,41": "発生日",
+    "4,45": "品目区分",
+    "4,49": "現仕入価格",
+    "4,53": "現小売価格",
+    "4,57": "現受渡し価格",
+    "4,61": "現仕入価格適用日",
+    "4,67": "リードタイム",
+    "5,1": "品番",
+    "5,7": "品名",
+    "39,1": "データ更新",
+    "39,11": "Excel 出力",
+    "39,20": "Excel 取込"
+  },
+  "AttachInfos": {
+    "1,8": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.QueryCommand, ServerDesignerCommon",
+            "TargetTableName": "ymia_t_ygcs_buhin",
+            "SqlCondition": {
+              "$type": "ForguncyDataAccess.TextCESqlCondition, ForguncyDataAccess",
+              "CompareType": 6,
+              "ColumnBindingInfo": {
+                "TableName": "ymia_t_ygcs_buhin",
+                "ColumnName": "HINBAN",
+                "GUID": "0e70c467-a413-4570-a5a5-ab8d21dd0440"
+              },
+              "Value": {
+                "$type": "Forguncy.Model.FormulaReferObject, ServerDesignerCommon",
+                "SerializeProperty": "=YGCS部品表マスタメンテ!B3"
+              }
+            },
+            "ID": "653de16478b0474a86c015f372d01cc9"
+          }
+        ],
+        "Text": "検索",
+        "TemplateKey": "_RS_Normal_Style2"
+      }
+    },
+    "2,1": {
+      "CellType": {
+        "$type": "Forguncy.TextCellType, ServerDesignerCommon",
+        "SavedValidators": [
+          {
+            "$type": "Forguncy.CellTypes.Models.UniqueValidadator, ServerDesignerCommon"
+          }
+        ],
+        "TemplateKey": "_RS_LightLine_Translucent_SmallRoundCorner_Normal1"
+      }
+    },
+    "4,1": {
+      "ListViewInfo": {
+        "Name": "リストビュー1",
+        "TableName": "ymia_t_ygcs_buhin",
+        "RowIndex": 4,
+        "ColumnIndex": 1,
+        "RowCount": 34,
+        "ColumnCount": 70,
+        "TopCondition": {
+          "$type": "ForguncyDataAccess.TopCESqlCondition, ForguncyDataAccess",
+          "TopCount": 100
+        },
+        "TableLoadOnDemandInfo": {
+          "IsEnabled": true
+        },
+        "ListViewStyleName": "_RS_Medium2",
+        "ShowColumnHeaderInDesigner": true,
+        "ShowEditStatusIcon": true,
+        "UseSimpleBar": true,
+        "ColumnOperation": 2,
+        "CommitType": 1
+      }
+    },
+    "5,1": {
+      "NameUsedInJavaScript": "HINBAN",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "HINBAN",
+        "GUID": "d66baab2-a667-4842-b5b8-cc97ce1b5856"
+      }
+    },
+    "5,7": {
+      "NameUsedInJavaScript": "HINMEI",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "HINMEI",
+        "GUID": "63ceb3a4-f0fc-4822-8ffc-deaf9e98151d"
+      }
+    },
+    "5,17": {
+      "NameUsedInJavaScript": "SHIIRE",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "SHIIRE",
+        "GUID": "e13fd6c1-228a-4362-b278-d7d9aac9649a"
+      }
+    },
+    "5,21": {
+      "NameUsedInJavaScript": "TANTO",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "TANTO",
+        "GUID": "8f79775b-e3de-4d70-b290-2f24ce697bf0"
+      }
+    },
+    "5,25": {
+      "NameUsedInJavaScript": "KEISHIKI",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "KEISHIKI",
+        "GUID": "b7fa411a-8fb3-4503-95a4-7014f7b9468a"
+      }
+    },
+    "5,29": {
+      "NameUsedInJavaScript": "KUBUN",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "KUBUN",
+        "GUID": "3e68c769-1143-4e9f-9701-8ff6156ee2b4"
+      }
+    },
+    "5,33": {
+      "NameUsedInJavaScript": "S_UCHIWAKE",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "S_UCHIWAKE",
+        "GUID": "f559623c-9dba-470a-b442-dafd6b312197"
+      }
+    },
+    "5,37": {
+      "NameUsedInJavaScript": "B_UCHIWAKE",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "B_UCHIWAKE",
+        "GUID": "5fec503b-424d-41cb-b880-caa828de007e"
+      }
+    },
+    "5,41": {
+      "NameUsedInJavaScript": "HASSEIBI",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "HASSEIBI",
+        "GUID": "aa9c80ce-e775-4e9f-9862-32684ecadb46"
+      }
+    },
+    "5,45": {
+      "NameUsedInJavaScript": "HIMOKU",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "HIMOKU",
+        "GUID": "afd319e9-8749-45b4-8907-394d2502b442"
+      }
+    },
+    "5,49": {
+      "NameUsedInJavaScript": "SHIIRE_KAKAKU",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "SHIIRE_KAKAKU",
+        "GUID": "e3e86ddf-25ac-4195-83e3-a9c4a4726c70"
+      }
+    },
+    "5,53": {
+      "NameUsedInJavaScript": "KOURI_KAKAKU",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "KOURI_KAKAKU",
+        "GUID": "8764fdb2-01fa-4a44-abf5-bd49a7576312"
+      }
+    },
+    "5,57": {
+      "NameUsedInJavaScript": "UKEWATASHI_KAKAKU",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "UKEWATASHI_KAKAKU",
+        "GUID": "dc22f024-3990-444e-b906-433ca4d4f2c5"
+      }
+    },
+    "5,61": {
+      "NameUsedInJavaScript": "TEKIYOUBI",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "TEKIYOUBI",
+        "GUID": "6df52aad-6b35-4d0b-af07-b57d9ba2016d"
+      }
+    },
+    "5,67": {
+      "NameUsedInJavaScript": "LEAD_TIME",
+      "BindingInfo": {
+        "TableName": "ymia_t_ygcs_buhin",
+        "ColumnName": "LEAD_TIME",
+        "GUID": "3e04fcea-31f7-4367-9d99-bac0ea73c180"
+      }
+    },
+    "39,1": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "CommandList": [
+          {
+            "$type": "Forguncy.Model.ConditionCommand, ServerDesignerCommon",
+            "ConditionAndCommandPairList": [
+              {
+                "ConfirmDialogSettings": {
+                  "Title": "確認",
+                  "FormulaText": "データを更新してもいいですか？",
+                  "YesButtonText": "はい",
+                  "NoButtonText": "いいえ",
+                  "ConfirmIcon": 1
+                },
+                "CommandList": [
+                  {
+                    "$type": "Forguncy.Model.UpdateListviewCommand, ServerDesignerCommon",
+                    "ListviewName": "リストビュー1",
+                    "UpdateType": 3
+                  },
+                  {
+                    "$type": "Forguncy.Model.ShowMessageCommand, ServerDesignerCommon",
+                    "MessageFormula": "マスタを更新しました！！"
+                  }
+                ],
+                "ID": "dc32f5e7-7d6a-42b5-8d09-0a2d5ec4364e"
+              }
+            ]
+          }
+        ],
+        "Text": "データ更新",
+        "TemplateKey": "_RS_Normal_Style2",
+        "Icon": {
+          "Name": "Application/063_refresh_7.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    },
+    "39,11": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "Excel 出力",
+        "IsInvisible": true,
+        "TemplateKey": "_RS_Normal_Style2",
+        "Icon": {
+          "Name": "Application/111_download_6.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    },
+    "39,20": {
+      "CellType": {
+        "$type": "Forguncy.ButtonCellType, ServerDesignerCommon",
+        "Text": "Excel 取込",
+        "IsInvisible": true,
+        "TemplateKey": "_RS_Normal_Style2",
+        "Icon": {
+          "Name": "Application/102_upload_2.svg",
+          "BuiltIn": true,
+          "Color": "Background 1",
+          "UseCellTypeForeColor": true
+        }
+      }
+    }
+  },
+  "StyleDatas": {
+    "Styles": [
+      {
+        "Background": 0,
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "Formatter": 2,
+        "BorderBottom": 0,
+        "BorderTop": 0,
+        "BorderLeft": 0,
+        "BorderRight": 0
+      },
+      {
+        "FontSize": 13.333333333333332
+      },
+      {
+        "FontSize": 13.333333333333332,
+        "HorizontalAlignment": 3
+      },
+      {
+        "FontSize": 13.333333333333332,
+        "Formatter": 4,
+        "HorizontalAlignment": 5
+      },
+      {
+        "FontSize": 13.333333333333332,
+        "HorizontalAlignment": 5
+      },
+      {
+        "Background": 6,
+        "FontFamily": 7,
+        "Formatter": 8
+      },
+      {
+        "FontFamily": 7
+      }
+    ],
+    "Types": {
+      "Strs": [
+        "Accent 1 80",
+        "black",
+        "@",
+        "Center",
+        "#,##0_);[Red](#,##0)",
+        "Right",
+        "Accent 2 -50",
+        "Body",
+        "[AUTO]General"
+      ],
+      "Borders": [
+        {
+          "Color": 1
+        }
+      ]
+    },
+    "CellStyles": {
+      "1,1": 0,
+      "1,2": 1,
+      "1,3": 1,
+      "1,4": 1,
+      "1,5": 1,
+      "1,6": 1,
+      "2,1": 2,
+      "2,2": 1,
+      "2,3": 1,
+      "2,4": 1,
+      "2,5": 1,
+      "2,6": 1,
+      "4,1": 3,
+      "4,7": 3,
+      "4,17": 3,
+      "4,21": 3,
+      "4,25": 3,
+      "4,29": 3,
+      "4,33": 3,
+      "4,37": 3,
+      "4,41": 3,
+      "4,45": 3,
+      "4,49": 3,
+      "4,53": 3,
+      "4,57": 3,
+      "4,61": 3,
+      "4,67": 3,
+      "5,1": 3,
+      "5,7": 3,
+      "5,8": 3,
+      "5,9": 3,
+      "5,10": 3,
+      "5,11": 3,
+      "5,12": 3,
+      "5,13": 3,
+      "5,17": 3,
+      "5,21": 3,
+      "5,25": 3,
+      "5,29": 3,
+      "5,33": 3,
+      "5,37": 3,
+      "5,41": 4,
+      "5,45": 4,
+      "5,49": 5,
+      "5,53": 5,
+      "5,57": 5,
+      "5,61": 4,
+      "5,62": 4,
+      "5,63": 4,
+      "5,67": 6,
+      "5,68": 3,
+      "5,69": 3,
+      "39,11": 7,
+      "39,12": 8,
+      "39,13": 8,
+      "39,14": 8,
+      "39,15": 8,
+      "39,16": 8,
+      "39,17": 8,
+      "39,20": 7,
+      "39,21": 8,
+      "39,22": 8,
+      "39,23": 8,
+      "39,24": 8,
+      "39,25": 8,
+      "39,26": 8,
+      "40,11": 8,
+      "40,12": 8,
+      "40,13": 8,
+      "40,14": 8,
+      "40,15": 8,
+      "40,16": 8,
+      "40,17": 8,
+      "40,20": 8,
+      "40,21": 8,
+      "40,22": 8,
+      "40,23": 8,
+      "40,24": 8,
+      "40,25": 8,
+      "40,26": 8
+    },
+    "SheetStyle": {
+      "FontFamily": 7
+    }
+  },
+  "Spans": [
+    "4,1,1,6",
+    "5,1,1,6",
+    "4,7,1,10",
+    "5,7,1,10",
+    "4,17,1,4",
+    "5,17,1,4",
+    "4,21,1,4",
+    "5,21,1,4",
+    "4,25,1,4",
+    "5,25,1,4",
+    "4,29,1,4",
+    "5,29,1,4",
+    "4,33,1,4",
+    "5,33,1,4",
+    "4,37,1,4",
+    "5,37,1,4",
+    "4,41,1,4",
+    "5,41,1,4",
+    "4,45,1,4",
+    "5,45,1,4",
+    "4,49,1,4",
+    "5,49,1,4",
+    "4,53,1,4",
+    "5,53,1,4",
+    "4,57,1,4",
+    "5,57,1,4",
+    "4,61,1,6",
+    "5,61,1,6",
+    "4,67,1,4",
+    "5,67,1,4",
+    "6,1,32,70",
+    "1,1,1,6",
+    "2,1,1,6",
+    "1,8,2,4",
+    "39,1,2,7",
+    "39,11,2,7",
+    "39,20,2,7"
+  ],
+  "PageInfo": {
+    "$type": "Forguncy.Model.Pages.NormalPage, ServerDesignerCommon",
+    "MasterPageName": "発注管理画面",
+    "PermissionData": {
+      "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionData, Forguncy.RbacPermission.Core",
+      "permissionResource": {
+        "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionResource, Forguncy.RbacPermission.Core"
+      },
+      "permissionBindings": [
+        {
+          "$type": "Forguncy.RbacPermission.Core.Impl.Page.PagePermissionBinding, Forguncy.RbacPermission.Core",
+          "roleNames": [
+            "FGC_LoginUser"
+          ]
+        }
+      ]
+    },
+    "RowBreakLines": [],
+    "RepeatRangeSettings": []
+  },
+  "PrintInfo": {
+    "PaperSize": {},
+    "Margin": {}
+  }
+}//GQiWaGwdzGDeILvp63QIBn7qpLnpn4ioKzL2DkNpslacEkwKBZRqsInQ9SlaKzbMFtCCbd1N6r3ZjD1ULCQq4dw1UK4h5X3CEnFy2rAgtndYagowP91pwp4ES9yQb8913VRtJWK3EhiecNCVXl+oTntFV7pZYOi2di5+ULnzlmd1M6+ODyuZou0x0YYhxzaxlF3PVFSHff+SF6xKx4RDYmp/ZdtNT16IG92fnh5iw0JaP1tgsw1sJA6pssndXY0qTGtN+HR3EAmrmkqTupt7RubIY2sypobPoAN8YJ5jkroFAHrdes9pv3ANscEZHcKMxfYKv6XYy2snjRvuY7dAb0N3NAOTdQclCH964i58EcB+0mlzDW5jr/q4X2bSKlk/ID7xp6JP7Av7+UK8HBIxhk4CkJhRnCv1hiK5fiw3zsXze2HQ86C4qX4xZu+PeE2JHRriG3hN3a+zViYVrCHmVLNkFVj9GH4WGmop47FaeIStgImDMrUcBa7KMNZr6LFol+rJhNBZZQiQqtzWdwp+VLpRs4vhzjjNnxK7hQ5sw4V0HSetG4ZOAmgVS25Ji+ga+nXCPmpxw5CwrX4IkbMuKvSj/lT/gb9KQaTPqHAu0ONBS0o5/+uMvgsALZUBdhgfANo+V/qkAaYc2deUefw/aCNUYB+gs2kt/Y2jq8i6zyizxc0XeVDZhXzSMIvR2mFwCUFwxlzzuBYtgF4FUG4/ipBQxPAdIDe01kn0uQsBQxxgNZxRNz1WjSirMpsBKysRwkQmSKQDvQwG58smxrLW0r490z/r6h39thcJGbShan9FptQoGTkoR78DJpablxu9MOcOlIlCW3kDRQWfg/zpzgZVJ7VtuGV3Fp7xJrjO0SkldPOpDRTPRKxjh5R0KKJCIe3MUj8bzAUh7ei0Ah1Fyw==|920

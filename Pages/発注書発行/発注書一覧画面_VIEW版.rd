@@ -1,12 +1,12 @@
 {
   "PageType": 0,
-  "ColumnCount": 87,
+  "ColumnCount": 99,
   "RowCount": 47,
   "Formulas": {
     "0,7": "TODAY()",
     "0,17": "EDATE(H1,-1)",
-    "8,76": "ODATA(\"ymia_m_opcard_pdfhdr?$select=発行回数&$filter=発注番号 eq \"&IF(ISBLANK(E9),\"null\",\"'\"&E9&\"'\"))",
-    "8,84": "ROW()-1",
-    "8,2": "IF(ISERROR(BY9),0,BY9)"
+    "8,96": "ROW()-1",
+    "8,86": "ODATA(\"ymia_m_opcard_pdfhdr?$select=発行回数&$filter=発注番号 eq \"&IF(ISBLANK(E9),\"null\",\"'\"&E9&\"'\"))",
+    "8,2": "IF(ISERROR(CI9),0,CI9)"
   }
 }
