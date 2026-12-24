@@ -684,5 +684,15 @@
     },
     "LockDateTime": "2026-12-24T13:44:55.7861362+09:00",
     "ModuleType": 7
+  },
+  {
+    "ModuleName": "PCPage/YGCS部品表マスタメンテ",
+    "State": 3,
+    "LockedBy": {
+      "UserName": "UNITY\\AA121806",
+      "Email": "example@example.com"
+    },
+    "LockDateTime": "2026-12-24T13:49:16.7926611+09:00",
+    "ModuleType": 1
   }
 ]
